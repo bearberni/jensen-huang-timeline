@@ -2,7 +2,7 @@
 """Build both static editions from one set of audited editorial data. Python 3 only."""
 from pathlib import Path
 from html import escape
-import json,re
+import json,re,hashlib
 from collections import Counter
 from social import render_social
 from visuals import render_portrait, render_progress, render_grade_bar, render_network, render_t4_followup, render_doc_previews
@@ -118,6 +118,11 @@ def render(short=False):
     html+=f'<title>{title}</title><meta name="description" content="黄仁勋事件的公开记录与信源审计：区分官方文件、媒体报道与待核判断。2026-11-29更新人物图与社交原帖；完整时间线与TLDR同源。"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%2314675c%27/%3E%3Ctext x=%2732%27 y=%2745%27 text-anchor=%27middle%27 fill=%27white%27 font-size=%2740%27 font-family=%27Georgia%27%3EN%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/market.css"><link rel="stylesheet" href="assets/visuals.css"><link rel="stylesheet" href="assets/social.css"><script defer src="assets/site.js"></script><script defer src="assets/visuals.js"></script><script defer src="assets/market.js"></script></head>'
     html+=f'<body class="{"short" if short else "full"}"><a class="skip" href="#main">跳到正文</a><header class="frame"><div class="topbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span><span>事件档案<br>PUBLIC RECORD</span></a><nav class="edition-tabs" aria-label="阅读版本"><a href="index.html" {"aria-current=page" if not short else ""}>完整版</a><a href="tldr.html" {"aria-current=page" if short else ""}>TL;DR 速读</a></nav></div><div class="hero"><div><p class="eyebrow">NVIDIA · GOVERNANCE · EVIDENCE</p><h1>{h1}</h1><p class="hero-dek">从公开报道到董事会去留，再到出口管制与国会问询。把已经发生的动作，与仍待证实的判断分开读。</p></div>{render_portrait()}</div><div class="audit-stamp"><span>社交原帖更新 <b>2026-11-29 · 北京时间</b></span><span>其他信源审计 <b>2026-11-27</b></span><span>价格截至 <b>2026-11-25 美股收盘</b></span><span>资料日期按原文标注</span></div></header><div class="nav-shell"><nav class="frame section-nav" aria-label="章节导航">'+''.join(f'<a href="#{id}">{label}</a>' for id,label in nav)+'</nav></div>'
     html+='<main class="frame" id="main">'+body+'</main><footer class="frame page-footer"><p>黄仁勋事件档案 · 2026-11-29 修订<br>等级反映命题的证据状态。官方声明、媒体转述及独立核实程度分别呈现；来源受限与待核内容不作确定结论。</p><div class="footer-links"><a href="index.html">完整版</a><a href="tldr.html">速读版</a><a href="https://github.com/bearberni/jensen-huang-timeline" target="_blank" rel="noopener noreferrer">GitHub</a></div></footer><button id="backTop" class="back-top js-only" hidden aria-label="返回页面顶部">顶部</button></body></html>'
+    # A new HTML edition must load the matching assets even when Pages or a
+    # visitor's browser still holds the previous edition in its cache.
+    for asset in ['assets/site.css','assets/market.css','assets/visuals.css','assets/social.css','assets/site.js','assets/visuals.js','assets/market.js']:
+        version=hashlib.sha256((ROOT/asset).read_bytes()).hexdigest()[:12]
+        html=html.replace('"'+asset+'"','"'+asset+'?v='+version+'"')
     return html
 
 for file,short in [('index.html',False),('tldr.html',True)]:
