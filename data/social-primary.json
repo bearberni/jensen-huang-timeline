@@ -18,7 +18,7 @@
       "title": "Musk：我也在签署复职请愿",
       "quote": "I’m signing it too",
       "summary": "回复 Yun-Ta Tsai 关于员工支持的帖子时，Musk 明确表示自己也在签署一份要求黄仁勋复职的请愿。",
-      "context": "原帖没有点名请愿网站；这条表态与他只写“Jensen”的另一帖不同。",
+      "context": "未点名请愿网站；与只写“Jensen”的声援帖是两条不同帖子。",
       "text_complete": true,
       "metrics": {
         "likes": 228708,
@@ -57,7 +57,7 @@
       "title": "Musk 引用总部视频回应回归",
       "quote": "Everyone I know at Nvidia wanted Jensen back and it shows",
       "summary": "Musk 引用 Gavin Baker 发布的视频，称自己认识的 NVIDIA 员工都希望黄仁勋回来。",
-      "context": "描述的是他认识的人，不是全体员工的调查结果。",
+      "context": "所述范围为他认识的 NVIDIA 员工。",
       "text_complete": true,
       "metrics": {
         "likes": 201040,
@@ -96,7 +96,7 @@
       "title": "Musk 引用 a16z 视频，只写“Jensen”",
       "quote": "Jensen",
       "summary": "这条引用帖只写“Jensen”，没有说明签署请愿。",
-      "context": "说明传播动作与具体承诺应区分：单词声援帖、签署请愿帖、复职后视频反应是三条不同帖子。",
+      "context": "只写“Jensen”，没有签署请愿的表述。",
       "text_complete": true,
       "metrics": {
         "likes": 152512,
@@ -135,7 +135,7 @@
       "title": "黄仁勋：感谢朋友、同行与陌生人的支持",
       "quote": "I’ve been overwhelmed by the love and support",
       "summary": "黄仁勋在本人长帖开头感谢过去一周来自朋友、业界同仁和陌生人的支持。",
-      "context": "原平台返回长帖开头；下文未读到的内容不扩写。",
+      "context": "摘录为长帖开头。",
       "text_complete": false,
       "metrics": {
         "likes": 1186742,
@@ -174,7 +174,7 @@
       "title": "NVIDIA：董事会宣布恢复三项职务",
       "quote": "NVIDIA Board reinstates Jensen Huang as President, CEO and Board Director.",
       "summary": "官方账号宣布黄仁勋恢复总裁、CEO 和董事职务，并直接链接公司完整公告。",
-      "context": "此帖与公司公告属于同一发布方；人事决定和调查结论分别阅读。",
+      "context": "公司公告同时说明独立调查继续。",
       "text_complete": true,
       "metrics": {
         "likes": 368408,
@@ -215,7 +215,7 @@
       "title": "NVIDIA：发布 CEO 交接公告",
       "quote": "NVIDIA announces CEO transition. Read the release:",
       "summary": "NVIDIA Newsroom发布CEO交接公告入口。链接原文宣布黄仁勋辞任，并由Colette Kress担任临时CEO。",
-      "context": "社交传播的官方起点之一，可与随后请愿及复职官帖对照，而不是只看转述报道。",
+      "context": "",
       "text_complete": true,
       "metrics": {
         "likes": 76512,
@@ -256,7 +256,7 @@
       "title": "Catanzaro：流传的这封信是假的",
       "quote": "This letter is obviously fake",
       "summary": "Catanzaro 称流传的这封联名信明显是假的，并表示即使它是真的，自己也不会签署。",
-      "context": "这是否认特定信件与本人参与，不能推成所有请愿都是伪造。",
+      "context": "他否认的是流传的这封信。",
       "text_complete": false,
       "metrics": {
         "likes": 2148,
@@ -295,7 +295,7 @@
       "title": "宣布决定离开",
       "quote": "I’ve decided to leave NVIDIA.",
       "summary": "Darrell Dai直接宣布决定离开NVIDIA，并以机器人工程师身份解释对黄仁勋的认同。",
-      "context": "以本人公开自述记录。",
+      "context": "",
       "text_complete": false,
       "metrics": {
         "likes": 134032,
@@ -334,7 +334,7 @@
       "title": "自述已办理离职",
       "quote": "Yesterday was my last day at NVIDIA.",
       "summary": "Dai 自述前一天是最后工作日，已交还设备、工牌并签署文件。",
-      "context": "这是本人的后续叙述，未代替公司确认。",
+      "context": "离职经过为本人自述。",
       "text_complete": false,
       "metrics": {
         "likes": 5641,
@@ -373,7 +373,7 @@
       "title": "欢迎复职，反思行动过快",
       "quote": "Looking back, I may have moved too quickly",
       "summary": "Dai 欢迎黄仁勋回归，承认自己可能行动太快，表示暂时不想仓促作另一个重大决定。",
-      "context": "原帖可读部分没有确认他已重返 NVIDIA。",
+      "context": "未确认本人重新入职。",
       "text_complete": false,
       "metrics": {
         "likes": 6765,
@@ -412,7 +412,7 @@
       "title": "Altman 用“Jensen!”回应复职",
       "quote": "Jensen!",
       "summary": "复职当天发出一句简短回应；原帖没有进一步说明调查或政策立场。",
-      "context": "可与Musk及NVIDIA公告并列呈现复职后的具名反应；信息量有限，不宜扩展成政策立场。",
+      "context": "",
       "text_complete": true,
       "metrics": {
         "likes": 93443,
@@ -451,7 +451,7 @@
       "title": "CZ：让黄仁勋辞职是错误",
       "quote": "It's a mistake for Nvidia to let Jensen resign.",
       "summary": "CZ明确认为让黄仁勋辞职是NVIDIA的错误。",
-      "context": "辞任当日的直接反对意见，可显示商业人物反应而无需新闻转述。",
+      "context": "",
       "text_complete": true,
       "metrics": {
         "likes": 93171,
@@ -490,7 +490,7 @@
       "title": "Garry Tan：应有正当程序",
       "quote": "Jensen deserves due process, not whatever is happening right now. I signed.",
       "summary": "Garry Tan要求正当程序，并明确写下自己已签署；帖中引用了@TheJensenLetter的公开信帖。",
-      "context": "原帖明确写出“I signed”，并引用 @TheJensenLetter 的公开信帖子。",
+      "context": "引用 @TheJensenLetter 发布的公开信动员帖。",
       "text_complete": true,
       "metrics": {
         "likes": 15076,
@@ -529,7 +529,7 @@
       "title": "Tobi：创始人难以替代",
       "quote": "there is no replacing a founder like Jensen.",
       "summary": "Tobi在回复一条关于接班安排的评论时，强调像黄仁勋这样的创始人无法被简单替代。",
-      "context": "这是关于接班和企业文化的判断，不能当成他已签署某份请愿的证据。",
+      "context": "未提及签署请愿。",
       "text_complete": false,
       "metrics": {
         "likes": 14872,
@@ -568,7 +568,7 @@
       "title": "Sweeney：强调创新与开发者生态",
       "quote": "A sad day for NVIDIA, developers, America, and all humanity.",
       "summary": "Tim Sweeney对离任表示遗憾，赞扬黄仁勋让企业在规模扩大后仍保持创新及广泛可用性。该帖引用自己2024年赞扬NVIDIA开发者生态的旧帖。",
-      "context": "具体说明支持来自开发者与开放生态视角，保留引用旧帖的语境。",
+      "context": "引用此前关于开发者与开放生态的讨论。",
       "text_complete": true,
       "metrics": {
         "likes": 15358,
@@ -607,7 +607,7 @@
       "title": "Blake Scholl：读过公开信，明确支持",
       "quote": "I read the details of this letter carefully and emphatically support it.",
       "summary": "Scholl 表示仔细读过这封信并支持，原帖附有联署网站链接。",
-      "context": "此帖确认支持表态，不把“支持”自动改写为已完成签署。",
+      "context": "表态支持，未确认已经签署。",
       "text_complete": true,
       "metrics": {
         "likes": 1067,
@@ -648,7 +648,7 @@
       "title": "Amjad Masad：邀请读者阅读并考虑签署",
       "quote": "Read the Stand with Jensen letter and consider adding your name.",
       "summary": "Masad 转发 Stand with Jensen 公开信入口，邀请读者考虑加入。",
-      "context": "此帖没有说自己已经签署。",
+      "context": "未提及本人已签署。",
       "text_complete": true,
       "metrics": {
         "likes": 3666,
@@ -689,7 +689,7 @@
       "title": "Tianyin Xu：公开表示已签署",
       "quote": "I signed the letter",
       "summary": "Xu 明确写出已签署公开信，并附联署链接；他说来自科技和 AI 从业者的支持令人感动。",
-      "context": "用户此前提供的原帖，可保留在技术从业者声援分组中。",
+      "context": "",
       "text_complete": false,
       "metrics": {
         "likes": 70,
@@ -730,7 +730,7 @@
       "title": "Ro Khanna：规则应一视同仁",
       "quote": "Rules should apply to everyone.",
       "summary": "Khanna 主张同等问责，反对为了维护股价而免除富有和有权势者的出口管制责任。",
-      "context": "议员的批评立场，不等于司法机关已认定违法。",
+      "context": "这项表态未涉及司法责任认定。",
       "text_complete": true,
       "metrics": {
         "likes": 1237,
@@ -769,7 +769,7 @@
       "title": "Gavin Baker 发布总部欢迎视频",
       "quote": "Scenes from Nvidia headquarters as Jensen comes back.",
       "summary": "Gavin 将视频描述为黄仁勋返回总部的场景；随后被 Musk 引用。",
-      "context": "引用关系由原平台 quoted_tweet 字段确认；互动量各归属自己的帖子。",
+      "context": "被 Musk 引用的总部视频。",
       "text_complete": false,
       "metrics": {
         "likes": 44845,
@@ -809,7 +809,7 @@
       "title": "a16z 发布黄仁勋相关视频",
       "quote": "You're gonna be remembered forever because some things are eternal.",
       "summary": "a16z 发布一段视频；Musk 引用时只写下“Jensen”。",
-      "context": "引用关系由原平台 quoted_tweet 字段确认；互动量各归属自己的帖子。",
+      "context": "被 Musk 引用的 a16z 视频。",
       "text_complete": true,
       "metrics": {
         "likes": 23376,
