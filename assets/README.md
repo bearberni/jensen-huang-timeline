@@ -1,6 +1,6 @@
 # 共享页面资源
 
-完整版与 TLDR 共用 site.css、site.js、market.css、market.js、visuals.css、visuals.js 和 social.css。
+完整版与 TLDR 共用 site.css、site.js、market.css、market.js、visuals.css、visuals.js、social.css 和 social.js。
 
 site.js 提供事件和来源筛选、历史锚点兼容与章节导航；market.js 提供收盘价格比较。所有页面内容及静态数据表在禁用 JavaScript 时仍可阅读。
 
@@ -119,3 +119,7 @@ social.css 为原帖内容、互动快照、HN 讨论与评论，以及折叠旧
 - 权利：Commons 标记 PD-PRC-exempt、公有领域；国旗另有不依版权产生的使用规范。
 
 未具名的中方情报机构仅显示国旗作为报道所称国家范围标识，节点与关系仍明确标为未证实；未添加国家安全部等具体机关徽章。
+
+## 原帖互动控件
+
+`social.js` 控制4个指标视图的切换与展开，支持左右方向键及Home/End切换标签。阅读量保留历史T4状态，缺失指标不填零。各视图在生成时按自身指标降序排列；无脚本与打印模式可阅读所有记录。
