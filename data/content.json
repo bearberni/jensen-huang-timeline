@@ -1632,25 +1632,21 @@
     {
       "stable_id": "F-057",
       "date": "2026-11-14",
-      "title": "Musk公开支持回归；名单身份与内部评论另行区分",
-      "body_html": "Benzinga 与 Yahoo 所载 Stocktwits 稿记录了支持黄仁勋回归的表态。Musk公开表示正在签署请愿，但当时报道未确认是哪一份。Tom Lee、Tobi Lütke 等网站名单身份未获独立核验；WIRED所报内部呼吁逾1600条评论也不等于1600名已核实签署者。",
-      "note_html": "Musk公开表态为T2；具体请愿归属、网站自填身份与内部评论所代表的人数为T3。Benzinga初发11月13日美东，亚洲记录为11月14日。",
-      "grade": "T2",
-      "grade_detail": "T2：公开表态；T3：具体请愿归属、名单身份及内部人数",
+      "title": "Musk原帖称正在签署要求黄仁勋复职的请愿",
+      "body_html": "Musk在回复Yun-Ta Tsai时明确表示，一份要求黄仁勋复职的请愿正在进行，他也正在签署。原帖未给出请愿名称或网址。",
+      "note_html": "原帖发表于11月13日20:51:25 UTC（北京时间11月14日04:51:25）。T1只确认Musk公开作出该表态；具体请愿归属、实际签署完成情况、网站自填身份和内部评论所代表的人数仍需分别核验。这条回复与11月13日只写“Jensen”、引用a16z视频的旧榜帖是两条不同帖子。 旧报道涉及的Tom Lee、Tobi Lütke等网站名单身份及内部评论人数仍未由这条原帖核验，不再作为本条公开表态的已确认内容。",
+      "grade": "T1",
+      "grade_detail": "T1：公开表态；不认证签名完成或具体请愿归属",
       "links": [
         {
-          "label": "Yahoo Finance（转载 Stocktwits） 2026-11-13",
-          "href": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html",
-          "access": "Yahoo索引正文已读；直接页429。另一同站报道提醒未找到Lütke名列签名，宜保守处理。",
-          "source_id": "G029",
-          "link_audit_id": "G029"
+          "label": "Musk原帖｜11-13 UTC／11-14北京时间",
+          "href": "https://x.com/elonmusk/status/2121345211959804234",
+          "access": "2026-11-29已读取X官方oEmbed及syndication响应；原站页面直接访问403。"
         },
         {
-          "label": "Benzinga 2026-11-13",
-          "href": "https://www.benzinga.com/markets/tech/26/11/63273186/elon-musk-jensen-huang-nvidia",
-          "access": "Benzinga原站正文已读；去除?nid追踪参数。",
-          "source_id": "G030",
-          "link_audit_id": "G030"
+          "label": "所回复的Yun-Ta Tsai原帖",
+          "href": "https://x.com/yunta_tsai/status/2121242163644412202",
+          "access": "父帖语境由Musk原帖官方syndication响应的parent字段确认；未独立重新读取整篇父帖。"
         }
       ],
       "original_indices": [
@@ -1661,16 +1657,17 @@
       ],
       "claims": [
         {
-          "text": "媒体记录Musk公开表示正在签署请愿。",
-          "grade": "T2",
-          "href": "https://www.benzinga.com/markets/tech/26/11/63273186/elon-musk-jensen-huang-nvidia"
+          "text": "Musk公开表示一份要求黄仁勋复职的请愿正在进行，他也正在签署。",
+          "grade": "T1",
+          "href": "https://x.com/elonmusk/status/2121345211959804234"
         },
         {
-          "text": "网站名单身份、员工归属及具体请愿归属未经独立核实。",
-          "grade": "T3",
-          "href": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html"
+          "text": "该帖未指明请愿名称或网址，不能据此核验某网站的签名身份或签署完成情况。",
+          "grade": "T1",
+          "href": "https://x.com/elonmusk/status/2121345211959804234"
         }
-      ]
+      ],
+      "social_primary_update": "2026-11-29"
     },
     {
       "stable_id": "F-058",
@@ -2208,19 +2205,27 @@
     },
     {
       "stable_id": "F-075",
-      "date": "2026-11-16",
-      "title": "Darrell Dai公开自述将离开Nvidia并表达不满",
-      "body_html": "India Today 11月16日报道，机器人工程师 Darrell Dai 公开表示将离开 Nvidia，并称缺乏解释及意见未被倾听令他失望；这是个人自述，尚非公司对离职原因的确认。",
-      "note_html": "具名公开自述经媒体报道为T2；实际劳动关系、离职时点与原因尚未经公司确认，原条主等级保留T3。不能据单人自述推断全体员工态度。",
-      "grade": "T3",
-      "grade_detail": "T3：实际离职及原因；T2：Darrell Dai的公开自述被报道",
+      "date": "2026-11-15",
+      "title": "Darrell Dai原帖宣布决定离开NVIDIA",
+      "body_html": "Darrell Dai在X自述决定离开NVIDIA。后续，他于11月21日称前一天为最后工作日，已交还设备和工牌、签署文件；11月23日欢迎黄仁勋复职，反思自己可能行动太快，暂不想仓促作出另一个重大决定。",
+      "note_html": "最初原帖发表于11月15日03:16:43 UTC（北京时间11:16:43）；11月16日是India Today报道日。T1只确认本人公开自述，不替代劳动关系或离职原因的独立证明。11月23日欢迎黄仁勋复职，不证明Dai本人重新入职。三篇长文官方嵌入均有截断，仅采用返回部分。",
+      "grade": "T1",
+      "grade_detail": "T1：具名原帖自述；实际劳动关系及原因不在此等级确认范围",
       "links": [
         {
-          "label": "India Today 2026-11-16",
-          "href": "https://www.indiatoday.in/amp/technology/news/story/nvidia-engineer-quits-after-jensen-huang-controversy-says-lack-of-being-heard-was-more-painful-3039831-2026-11-16",
-          "access": "India Today 原站 AMP 正文可读。",
-          "source_id": "G017",
-          "link_audit_id": "G017"
+          "label": "Dai原帖｜11-15宣布决定离开",
+          "href": "https://x.com/darrell_dai/status/2121804561996448005",
+          "access": "2026-11-29已读取X官方oEmbed及syndication响应；原站页面直接访问403。长文仅返回开头。"
+        },
+        {
+          "label": "Dai原帖｜11-21自述最后工作日",
+          "href": "https://x.com/darrell_dai/status/2124009669102551357",
+          "access": "2026-11-29已读取X官方oEmbed及syndication响应；原站页面直接访问403。长文仅返回开头；保留本人“前一天”的表述，不作HR时点认证。"
+        },
+        {
+          "label": "Dai原帖｜11-23欢迎黄仁勋复职并反思",
+          "href": "https://x.com/darrell_dai/status/2124888806168080611",
+          "access": "2026-11-29已读取X官方oEmbed及syndication响应；原站页面直接访问403。长文仅返回开头；没有确认本人重新入职。"
         }
       ],
       "original_indices": [
@@ -2229,7 +2234,24 @@
       "audit_revision_ids": [
         "FOLLOWUP-2026-11-27"
       ],
-      "claims": []
+      "claims": [
+        {
+          "text": "Dai于11月15日公开宣布决定离开NVIDIA。",
+          "grade": "T1",
+          "href": "https://x.com/darrell_dai/status/2121804561996448005"
+        },
+        {
+          "text": "Dai于11月21日自述前一天为最后工作日，并称已交还设备、工牌和签署文件。",
+          "grade": "T1",
+          "href": "https://x.com/darrell_dai/status/2124009669102551357"
+        },
+        {
+          "text": "Dai于11月23日欢迎黄仁勋复职，反思自己可能行动太快，暂缓另一个重大决定。",
+          "grade": "T1",
+          "href": "https://x.com/darrell_dai/status/2124888806168080611"
+        }
+      ],
+      "social_primary_update": "2026-11-29"
     },
     {
       "stable_id": "F-076",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27",
-  "method": "按人物或机构查看有来源的直接关系。每条保留真实主语与对象、日期、具体命题、分级及证据边界；未公开情报判断独立标注。",
+  "updated": "2026-11-29",
+  "method": "人物与机构的直接关系总览。每条连线保留具体动作、历史时点、证据等级和原始出处；图形位置不编码强度或因果，未公开情报判断使用虚线并单独标注。",
   "nodes": [
     {
       "id": "board",
@@ -167,7 +167,7 @@
       "grade": "T2",
       "date": "2026-11-16",
       "body": "AFP记录特朗普向记者表示不介意黄仁勋回归NVIDIA。",
-      "boundary": "公开表态与匿名报道中的幕后施压、具体电话内容是不同命题；此关系卡只表达这一公开表态。",
+      "boundary": "公开表态与匿名报道中的幕后施压、具体电话内容是不同命题；此连线只表达这一公开表态。",
       "sources": [
         {
           "label": "AFP/RTL 2026-11-16",
@@ -259,7 +259,7 @@
       "grade": "T1",
       "date": "2026-11-23 生效；11-25 刊登",
       "body": "最终规则发表于《联邦公报》91 FR 76148–76150，文件号2026-23999。",
-      "boundary": "行政列单、许可证要求与刑事定罪不同；此关系卡仅表达已经生效的行政动作。",
+      "boundary": "行政列单、许可证要求与刑事定罪不同；此连线仅表达已经生效的行政动作。",
       "sources": [
         {
           "label": "BIS · 最终列单规则",
@@ -410,31 +410,325 @@
     }
   ],
   "presentation": {
-    "type": "actor-explorer",
-    "default_actor": "huang",
-    "featured_actors": [
-      "huang",
-      "alice",
-      "board",
-      "mega",
-      "nvidia"
-    ],
-    "actor_order": [
-      "huang",
-      "alice",
+    "type": "node-link-network",
+    "width": 1280,
+    "height": 840,
+    "node_order": [
       "kress",
       "jones",
-      "trump",
-      "cotton",
       "board",
+      "trump",
+      "huang",
+      "alice",
+      "intelligence",
       "nvidia",
       "mega",
-      "bis",
-      "doj",
       "mha",
       "congress",
-      "intelligence"
+      "cotton",
+      "bis",
+      "doj"
     ],
-    "note": "仅显示所选对象的直接关系。关系数量是收录数量；不表示影响力、责任或独立来源数。"
-  }
+    "nodes": {
+      "huang": {
+        "x": 590,
+        "y": 275,
+        "radius": 61,
+        "image": "assets/jensen-portrait.jpg",
+        "labels": [
+          "黄仁勋"
+        ],
+        "subtitle": "NVIDIA 创始人 · 已复职",
+        "image_box": [
+          -1,
+          -1.08,
+          2,
+          2.67
+        ]
+      },
+      "board": {
+        "x": 300,
+        "y": 275,
+        "radius": 43,
+        "symbol": "董事会",
+        "labels": [
+          "NVIDIA 董事会"
+        ],
+        "subtitle": "公司治理"
+      },
+      "kress": {
+        "x": 130,
+        "y": 100,
+        "radius": 34,
+        "labels": [
+          "Colette Kress"
+        ],
+        "subtitle": "11/12–23 临时 CEO",
+        "image": "assets/portrait-kress.png",
+        "image_box": [
+          -1.17,
+          -1,
+          2.7,
+          3.747
+        ]
+      },
+      "jones": {
+        "x": 130,
+        "y": 445,
+        "radius": 34,
+        "labels": [
+          "Harvey C. Jones"
+        ],
+        "subtitle": "11/12 获任董事长"
+      },
+      "trump": {
+        "x": 590,
+        "y": 80,
+        "radius": 34,
+        "labels": [
+          "Donald Trump"
+        ],
+        "subtitle": "美国总统",
+        "image": "assets/portrait-trump.jpg",
+        "image_box": [
+          -1,
+          -1,
+          2,
+          2.503
+        ]
+      },
+      "alice": {
+        "x": 880,
+        "y": 275,
+        "radius": 43,
+        "labels": [
+          "黄乐 / Alice Huang"
+        ],
+        "subtitle": "Megaspeed 历史任职"
+      },
+      "mega": {
+        "x": 880,
+        "y": 550,
+        "radius": 46,
+        "symbol": "M",
+        "labels": [
+          "Megaspeed"
+        ],
+        "subtitle": "芯片相关企业"
+      },
+      "intelligence": {
+        "x": 1120,
+        "y": 80,
+        "radius": 34,
+        "symbol": "?",
+        "labels": [
+          "中方情报机构"
+        ],
+        "subtitle": "报道中的未证实对象"
+      },
+      "mha": {
+        "x": 1120,
+        "y": 390,
+        "radius": 38,
+        "symbol": "MHA",
+        "labels": [
+          "新加坡内政部"
+        ],
+        "subtitle": "本国调查程序"
+      },
+      "doj": {
+        "x": 1120,
+        "y": 710,
+        "radius": 38,
+        "symbol": "DOJ",
+        "labels": [
+          "美国司法部"
+        ],
+        "subtitle": "刑事调查"
+      },
+      "bis": {
+        "x": 650,
+        "y": 710,
+        "radius": 38,
+        "symbol": "BIS",
+        "labels": [
+          "商务部 / BIS"
+        ],
+        "subtitle": "出口管制"
+      },
+      "cotton": {
+        "x": 420,
+        "y": 710,
+        "radius": 34,
+        "labels": [
+          "Tom Cotton"
+        ],
+        "subtitle": "美国参议员",
+        "image": "assets/portrait-cotton.jpg",
+        "image_box": [
+          -1.1,
+          -1,
+          2.2,
+          2.787
+        ]
+      },
+      "nvidia": {
+        "x": 440,
+        "y": 540,
+        "radius": 41,
+        "symbol": "NVDA",
+        "labels": [
+          "NVIDIA"
+        ],
+        "subtitle": "芯片企业"
+      },
+      "congress": {
+        "x": 160,
+        "y": 710,
+        "radius": 36,
+        "symbol": "国会",
+        "labels": [
+          "美国国会委员会"
+        ],
+        "subtitle": "监督与问询"
+      }
+    },
+    "edges": {
+      "board-huang": {
+        "path": "M 348 275 L 522 275",
+        "label": [
+          435,
+          240
+        ],
+        "text": "11/23 恢复职务"
+      },
+      "board-kress": {
+        "path": "M 271 240 Q 225 169 162 125",
+        "label": [
+          286,
+          180
+        ],
+        "text": "任命临时 CEO"
+      },
+      "board-jones": {
+        "path": "M 269 307 Q 223 373 161 417",
+        "label": [
+          240,
+          395
+        ],
+        "text": "任命董事长"
+      },
+      "trump-huang": {
+        "path": "M 622 96 C 684 139 685 177 632 225",
+        "label": [
+          711,
+          169
+        ],
+        "text": "表示不介意回归"
+      },
+      "huang-alice": {
+        "path": "M 657 275 L 831 275",
+        "label": [
+          744,
+          252
+        ],
+        "text": "媒体报道的关系"
+      },
+      "alice-mega": {
+        "path": "M 921 297 C 1003 361 1004 451 919 515",
+        "label": [
+          960,
+          435
+        ],
+        "text": "2025/06 时任 CEO"
+      },
+      "alice-intelligence": {
+        "path": "M 915 244 C 976 196 1025 135 1094 107",
+        "label": [
+          1002,
+          199
+        ],
+        "text": "匿名情报指控"
+      },
+      "mha-alice": {
+        "path": "M 1085 369 C 1038 307 993 269 929 269",
+        "label": [
+          1060,
+          305
+        ],
+        "text": "说明本国调查范围"
+      },
+      "mha-mega": {
+        "path": "M 1098 425 C 1055 493 978 539 932 548",
+        "label": [
+          1050,
+          510
+        ],
+        "text": "本地调查继续"
+      },
+      "doj-mega": {
+        "path": "M 1088 686 C 1021 622 980 584 931 565",
+        "label": [
+          1055,
+          619
+        ],
+        "text": "牵头刑事调查"
+      },
+      "bis-mega": {
+        "path": "M 680 681 C 740 628 774 602 836 578",
+        "label": [
+          729,
+          638
+        ],
+        "text": "列入实体清单"
+      },
+      "cotton-bis": {
+        "path": "M 459 710 L 606 710",
+        "label": [
+          532,
+          670
+        ],
+        "text": "发信要求调查"
+      },
+      "nvidia-mega": {
+        "path": "M 486 540 L 828 550",
+        "label": [
+          652,
+          517
+        ],
+        "text": "2025/06 不再销售"
+      },
+      "congress-nvidia": {
+        "path": "M 190 686 C 239 644 307 592 400 563",
+        "label": [
+          267,
+          610
+        ],
+        "text": "要求简报与证词"
+      }
+    },
+    "note": "总览默认展示全部关系；点击人物只高亮相邻关系，点击连线查看日期、原始出处和关键限定。"
+  },
+  "image_credits": [
+    {
+      "file": "assets/jensen-portrait.jpg",
+      "label": "黄仁勋：Anders Eidesvik，2026-04-30，CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_(cropped).jpg"
+    },
+    {
+      "file": "assets/portrait-kress.png",
+      "label": "Colette Kress：SiliconANGLE theCUBE，CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Colette_Kress_(1).png"
+    },
+    {
+      "file": "assets/portrait-trump.jpg",
+      "label": "Donald Trump：Daniel Torok / White House，2025 官方肖像，公有领域",
+      "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+    },
+    {
+      "file": "assets/portrait-cotton.jpg",
+      "label": "Tom Cotton：U.S. Senate Photo Office，2015 官方肖像，公有领域",
+      "url": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg"
+    }
+  ]
 }
