@@ -73,7 +73,7 @@ def _table(caption, headings, rows, klass=''):
 
 
 def _voices(data):
-    out = '<div class="social-block" id="social-voices"><div class="social-block-head"><div><p class="social-kicker">PUBLIC RESPONSES</p><h3>15 条公开回应与历史表态</h3></div><span class="social-context-label">摘录与译述</span></div><p class="social-block-intro">请结合发言者当时的身份与日期阅读；官方声明、媒体转述与个人表态的证明范围不同。</p>'
+    out = '<div class="social-block" id="social-voices"><div class="social-block-head"><div><p class="social-kicker">PUBLIC RESPONSES</p><h3>15 条公开回应与历史表态</h3></div><span class="social-context-label">摘录与译述</span></div>'
 
     def cards(items):
         result = '<div class="social-voice-grid">'
@@ -131,7 +131,7 @@ def _post(p, compact=False, anchor=True):
     portrait = '<img src="assets/jensen-portrait.jpg" alt="" loading="lazy">' if p['key'] == 'jensen-letter' else _e(p['initials'])
     out = f'<article{pid} class="primary-post tone-{p["tone"]}{" compact-post" if compact else ""}"><div class="post-top"><span class="post-avatar" aria-hidden="true">{portrait}</span><div class="post-author"><strong>{_e(p["author"])}</strong><span>{_e(p["handle"])} · X</span></div><span class="post-topic">{_e(p["topic"])}</span></div>'
     out += f'<time class="post-date" datetime="{p["posted_at"]}" title="{_e(p["posted_at"])} UTC">{_date(p["posted_at"])} 北京时间</time><h3>{_e(p["title"])}</h3><blockquote lang="en">“{_e(p["quote"])}”</blockquote><p class="post-summary">{_e(p["summary"])}</p>'
-    if not compact:
+    if not compact and p.get('context'):
         out += f'<p class="post-context">{_e(p["context"])}</p>'
     out += _metrics(p)
     out += f'<div class="post-bottom">{_external("查看 X 原帖",p["url"])}<small title="{_e(p["captured_at"])}">数据截至 {_date(p["captured_at"])}</small></div></article>'
@@ -140,24 +140,84 @@ def _post(p, compact=False, anchor=True):
     return out
 
 
+def _axis_number(value):
+    if value >= 10000:
+        return f'{value / 10000:g}万'
+    return f'{value:,}'
+
+
+def _metric_axis(value):
+    from math import log10
+    magnitude = 10 ** int(log10(max(value, 1)))
+    return int(next(n for n in [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 9, 10] if n * magnitude >= value) * magnitude)
+
+
 def _primary_chart(data, posts, short):
-    keys = data['chart'][:6] if short else data['chart']
-    maximum = max(posts[k]['metrics']['likes'] for k in keys)
-    prefix = 'index.html' if short else ''
-    labels = {'jensen-letter':('黄仁勋','感谢支持'), 'nvidia-return':('NVIDIA','复职公告'), 'musk-petition':('Musk','请愿表态'), 'musk-return':('Musk','引用欢迎视频'), 'dai-leave':('Darrell Dai','决定离开'), 'altman-return':('Sam Altman','回应复职'), 'cz-resignation':('CZ','批评辞任决定'), 'sweeney-innovation':('Tim Sweeney','创新与开发者')}
-    out = '<figure class="social-chart" id="social-engagement"><figcaption><p class="social-kicker">ENGAGEMENT · ORIGINAL POSTS</p><h3>哪些具体帖子获得了更多互动？</h3><p>精选原帖的点赞快照。柱长采用同一线性尺度；点击查看对应内容。</p></figcaption><div class="social-chart-scale" aria-hidden="true"><span>0</span><span>60 万</span><span>120 万赞</span></div><div class="social-bar-list">'
-    # Fixed 1.2M axis keeps the same scale in the full and TLDR editions.
-    for key in keys:
-        p = posts[key]; who, what = labels[key]; likes = p['metrics']['likes']
-        present_in_short = data['featured'] + data['positions'] + data['employee_sequence'] + ['musk-return','gavin-video']
-        destination = '#post-'+key if not short or key in present_in_short else prefix+'#post-'+key
-        out += f'<a class="social-bar-row tone-{p["tone"]}" href="{destination}" aria-label="{_e(who)}，{_e(what)}，{likes}赞"><span class="social-bar-label"><b>{_e(who)}</b><small>{_e(what)}</small></span><span class="social-bar-track"><span class="social-bar-fill" style="width:{likes/1200000*100:.4f}%"></span></span><strong>{_number(likes)}</strong></a>'
-    out += '</div><p class="social-chart-note">数据记录时间：11/29 21:55–22:01 北京时间。仅比较这些具体帖子，不代表全平台热度排名、独立人数或支持率。</p></figure>'
-    return out
+    comparison = json.loads((ROOT / 'data/social-engagement.json').read_text())
+    labels = {'views': '阅读量', 'likes': '点赞', 'discussions': '讨论', 'reposts': '转帖'}
+    units = {'views': '次阅读', 'likes': '赞', 'discussions': '次讨论', 'reposts': '次转帖'}
+    subsets = {
+        metric: sorted(
+            [p for p in (comparison['historical_records'] if metric == 'views' else comparison['primary_records'])
+             if p['metrics'][metric]['value'] is not None],
+            key=lambda p: (-p['metrics'][metric]['value'], p['id'])
+        ) for metric in labels
+    }
+    out = '<figure class="social-chart engagement-chart" id="social-engagement"><figcaption><p class="social-kicker">ENGAGEMENT</p><h3>原帖互动</h3></figcaption>'
+    out += '<div class="engagement-tabs js-only" role="tablist" aria-label="原帖排序指标">'
+    for metric, label in labels.items():
+        selected = metric == 'likes'
+        out += f'<button type="button" role="tab" id="engagement-tab-{metric}" data-engagement-tab="{metric}" aria-controls="engagement-{metric}" aria-selected="{str(selected).lower()}" tabindex="{0 if selected else -1}">{label}<span>{len(subsets[metric])}</span></button>'
+    out += '</div><p id="engagementStatus" class="sr-only" role="status" aria-live="polite"></p>'
+    short_keys = set(data['featured'] + data['positions'] + data['employee_sequence'] + ['musk-return', 'gavin-video'])
+    for metric, label in labels.items():
+        records = subsets[metric]
+        total = len(records)
+        limit = 6 if short else 8
+        historical = metric == 'views'
+        axis = _metric_axis(records[0]['metrics'][metric]['value'])
+        timing = '采集时点待核' if historical else comparison['primary_window']['label']
+        status = f'{label}，{total} 条原帖，' + ('历史数据，T4，采集时点待核' if historical else timing)
+        active = ' is-active' if metric == 'likes' else ''
+        out += f'<div id="engagement-{metric}" class="engagement-panel{active}" data-engagement-panel="{metric}" data-count="{total}" data-status="{_e(status)}" role="tabpanel" aria-labelledby="engagement-tab-{metric}" tabindex="0"><div class="engagement-meta"><h4>{label}<span>{total} 条原帖</span></h4><div>'
+        if historical:
+            out += '<span class="badge t4">历史数据 · T4</span>'
+        out += f'<span class="engagement-time">{_e(timing)}</span></div></div>'
+        out += f'<div class="engagement-scale" aria-hidden="true"><span>0</span><span>{_axis_number(axis // 2)}</span><span>{_axis_number(axis)}</span></div><ol id="engagement-list-{metric}" class="engagement-list">'
+        for i, p in enumerate(records, 1):
+            value = p['metrics'][metric]['value']
+            key = p.get('key')
+            primary = posts.get(key)
+            overflow = ' engagement-overflow' if i > limit else ''
+            tone = primary['tone'] if primary else 'support'
+            destination = ('index.html' if short and key not in short_keys else '') + '#post-' + key if primary else p['url']
+            target = '' if primary else ' target="_blank" rel="noopener noreferrer"'
+            title = p.get('short_title', p['title'])
+            if '：' in title:
+                title = title.split('：', 1)[1]
+            author = '黄仁勋' if p['author'] == 'Jensen Huang' else p['author']
+            out += f'<li class="engagement-row tone-{_e(tone)}{overflow}" data-post-id="{_e(p["id"])}" data-metric-value="{value}"><span class="engagement-rank" aria-hidden="true">{i:02d}</span><div class="engagement-copy"><strong>{_e(author)}</strong><a class="engagement-title" href="{_e(destination)}"{target}>{_e(title)}</a><div class="engagement-post-links">{_external("原帖", p["url"])}'
+            if not primary and not historical:
+                context_key = p.get('context_primary_key')
+                if context_key:
+                    prefix = 'index.html' if short and context_key not in short_keys else ''
+                    context_label = 'Musk 回复的原帖' if context_key == 'musk-petition' else 'Garry Tan 引用的原帖'
+                    out += f'<a href="{prefix}#post-{_e(context_key)}">{context_label}</a>'
+            out += f'</div></div><div class="engagement-quant"><strong aria-label="{_number(value)}{units[metric]}">{_number(value)}</strong><span class="engagement-track" aria-hidden="true"><span style="width:{value/axis*100:.4f}%"></span></span><div class="engagement-other">'
+            for other, other_label in [('likes', '赞'), ('discussions', '讨论'), ('replies', '回复'), ('reposts', '转帖')]:
+                other_value = p['metrics'].get(other, {}).get('value')
+                if other != metric and other_value is not None:
+                    out += f'<span>{_number(other_value)} {other_label}</span>'
+            out += '</div></div></li>'
+        out += '</ol>'
+        if total > limit:
+            out += f'<button class="engagement-expand js-only" type="button" data-engagement-expand aria-expanded="false" aria-controls="engagement-list-{metric}">展开全部 {total} 条</button>'
+        out += '</div>'
+    return out + '<p class="engagement-source-link"><a href="#social-source-method">数据与来源</a></p></figure>'
 
 
 def _positions(data, posts, short=False):
-    out = '<div class="social-block" id="social-positions"><div class="social-block-head"><div><p class="social-kicker">WHAT PEOPLE DISAGREED ABOUT</p><h3>争论的理由是什么？</h3></div></div><div class="social-position-grid">'
+    out = '<div class="social-block" id="social-positions"><div class="social-block-head"><div><p class="social-kicker">WHAT PEOPLE DISAGREED ABOUT</p><h3>争论焦点</h3></div></div><div class="social-position-grid">'
     for key in data['positions']:
         p=posts[key]
         if short:
@@ -168,7 +228,7 @@ def _positions(data, posts, short=False):
 
 
 def _employee(data, posts, short):
-    out = '<div class="social-block employee-story" id="social-employee"><div class="social-block-head"><div><p class="social-kicker">ONE PERSON · THREE STATEMENTS</p><h3>Darrell Dai：一次离职决定的后续</h3></div></div><p class="social-block-intro">从宣布离开，到自述办理离职，再到欢迎黄仁勋回归并反思自己的决定。三个原帖连起来看，才保留了立场变化。</p><div class="employee-sequence">'
+    out = '<div class="social-block employee-story" id="social-employee"><div class="social-block-head"><div><p class="social-kicker">ONE PERSON · THREE STATEMENTS</p><h3>Darrell Dai：一次离职决定的后续</h3></div></div><p class="social-block-intro">从宣布离开，到自述办理离职，再到欢迎黄仁勋回归并反思自己的决定。</p><div class="employee-sequence">'
     for key in data['employee_sequence']:
         p=posts[key]
         out += f'<div class="employee-step"><span class="employee-date">{_date(p["posted_at"])} 北京时间</span>'
@@ -182,7 +242,7 @@ def _employee(data, posts, short):
 
 
 def _chains(data, posts, short):
-    out = '<div class="social-block" id="social-propagation"><div class="social-block-head"><div><p class="social-kicker">FOLLOW THE QUOTE</p><h3>一段视频，怎样进入另一位人物的帖子？</h3></div></div><p class="social-block-intro">原平台保留了明确的引用对象，可以沿原帖回看传播路径。</p>'
+    out = '<div class="social-block" id="social-propagation"><div class="social-block-head"><div><p class="social-kicker">FOLLOW THE QUOTE</p><h3>视频的引用传播</h3></div></div>'
     chains=data['quote_chains'][:1] if short else data['quote_chains']
     for chain in chains:
         first,last=posts[chain['original']],posts[chain['quoted_by']]
@@ -190,7 +250,7 @@ def _chains(data, posts, short):
         delay_label=(f'{hours} 小时 ' if hours else '')+f'{minutes} 分 {seconds} 秒后'
         out += f'<div class="quote-chain"><article id="post-{_e(first["key"])}" class="quote-origin"><span class="video-mark" aria-hidden="true">▶</span><div><p class="post-topic">原视频帖 · {int(first["video_seconds"])} 秒</p><h4>{_e(first["author"])}</h4><time datetime="{first["posted_at"]}">{_date(first["posted_at"],True)} 北京时间</time><p>{_e(first["summary"])}</p>{_metrics(first)}{_external("在 X 查看原视频",first["url"])}</div></article><div class="quote-connector"><span>{delay_label}</span><b>引用此帖</b></div>'
         out += _post(last,compact=True)+'</div>'
-    return out+'<p class="social-caption">连线只表示实际引用关系；两帖互动不能相加为独立触达人数，也不能把点赞差额解释为引用带来的净增量。</p></div>'
+    return out+'</div>'
 
 
 def _hn_discussion(short):
@@ -198,13 +258,13 @@ def _hn_discussion(short):
     if not path.exists():
         return ''
     data=json.loads(path.read_text())
-    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>技术社区具体在争论什么？</h3></div></div><p class="social-block-intro">三个讨论楼里的不同观点；链接直接到原评论。分数与评论数为 11/29 22:04–22:05 北京时间的平台数据快照。</p><div class="hn-stories">'
+    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>Hacker News 讨论</h3></div></div><p class="social-block-intro">11/29 22:04–22:05 北京时间</p><div class="hn-stories">'
     for thread in data['selected_threads']:
         out+=f'<article class="hn-story"><div class="hn-story-top"><span class="hn-mark" aria-hidden="true">Y</span><div><h4>{_external(thread["label"],thread["discussion_url"])}</h4><span>{_number(thread["score"])} 分 · {_number(thread["comment_count"])} 条评论</span></div></div>'
         for c in thread['comments'][:1 if short else 2]:
             out+=f'<div class="hn-comment"><p class="hn-angle">{_e(c["angle"])}</p><p>{_e(c["summary_zh"])}</p><div class="hn-comment-by">{_external("@"+c["author"]+" · 原评论",c["permalink"])}<time datetime="{c["created_at_utc"]}">{_date(c["created_at_utc"])}</time></div></div>'
         out+='</article>'
-    return out+'</div><p class="social-caption">精选评论展示不同论点，不代表社区整体立场。HN 分数与 X 点赞采用不同机制，分别呈现。</p></div>'
+    return out+'</div></div>'
 
 
 def _legacy_archive(data):
@@ -217,7 +277,7 @@ def _legacy_archive(data):
 def render_social(short=False):
     data=json.loads((ROOT/'data/social-primary.json').read_text())
     posts={p['key']:p for p in data['posts']}
-    out='<section class="section social-section'+(' social-short' if short else '')+'" id="reactions"><span id="gossip" class="social-anchor" aria-hidden="true"></span><div class="section-head"><div><p class="eyebrow">SOCIAL CONVERSATION · PRIMARY SOURCES</p><h2>社交现场：支持、澄清与回归</h2><p class="section-intro">读本人说了什么，看讨论如何变化。原帖、互动数据和前后语境放在一起。</p></div></div>'
+    out='<section class="section social-section'+(' social-short' if short else '')+'" id="reactions"><span id="gossip" class="social-anchor" aria-hidden="true"></span><div class="section-head"><div><p class="eyebrow">SOCIAL CONVERSATION · PRIMARY SOURCES</p><h2>社交现场：支持、澄清与回归</h2><p class="section-intro">行业表态、员工动向与社区讨论。</p></div></div>'
     out+='<nav class="social-story-nav" aria-label="社交内容导航"><a href="#social-featured"><span>关键原帖</span><b>表态与澄清</b></a><a href="#social-employee"><span>11/15–23</span><b>员工决定的后续</b></a><a href="#social-propagation"><span>引用路径</span><b>视频如何传播</b></a><a href="#social-hn-primary"><span>社区讨论</span><b>具体分歧与理由</b></a></nav>'
     out+='<div class="primary-post-grid" id="social-featured">'+''.join(_post(posts[key],compact=short) for key in data['featured'])+'</div>'
     out+=_primary_chart(data,posts,short)
@@ -227,7 +287,7 @@ def render_social(short=False):
     if not short:
         out+='<div class="social-block" id="social-more-posts"><div class="social-block-head"><div><p class="social-kicker">MORE PRIMARY VOICES</p><h3>更多行业表态与联署原帖</h3></div></div><div class="primary-post-grid more-posts">'+''.join(_post(posts[key],compact=True) for key in data['additional'])+'</div></div>'
     out+=_hn_discussion(short)
-    out+='<details class="social-method" id="social-source-method"><summary>怎样理解原帖与互动数据？</summary><div class="social-method-content"><p>每张卡片提供本人或官方账号的原帖链接。X 原站可能要求登录；长帖只引用能够直接读取的部分。</p><p>互动数字为标注时刻的平台快照，可能存在缓存。“讨论”与“回复”按平台提供的类别区分；未提供的转帖数或浏览量不显示。</p><p>原帖是“该账号发布这项表态”的直接证据，不自动证明帖内涉及的所有外部事实。精选不等于完整平台样本；不把点赞或评论相加为人数、支持率或因果贡献。</p><p><a href="data/social-primary.json" download>原帖与数据明细</a> · <a href="data/social-hn.json" download>HN 讨论与评论明细</a></p></div></details>'
+    out+='<details class="social-method" id="social-source-method"><summary>数据与来源</summary><div class="social-method-content"><p>X 原站可能要求登录；长帖摘录限于可读取部分。</p><p>点赞、讨论和转帖来自 11/29 21:55–22:01 北京时间的原平台记录，覆盖 23 条原帖。讨论量可得 19 条，转帖量可得 4 条；未返回的数值不计为零。四条关联原帖的回复数另列，不与讨论数混排。</p><p>阅读量来自 16 条历史记录，记为 T4：采集标签同时出现 11/16 19:31 UTC 与 11/26 12:54 UTC，前者却包含 11/23 之后的帖子，因此无法确认统一采集时点。阅读量视图中的点赞也来自同一份历史记录，未拼入 11/29 的数值。</p><p>原帖可确认账号的公开表态；帖内事实须另行举证。收录帖文和 HN 评论不代表全平台排名或整体立场。阅读量不是独立读者数；原帖、引用帖的互动分别统计，不合并计算人数或支持率。</p><p><a href="data/social-engagement.json" download>互动数据明细</a> · <a href="data/social-primary.json" download>原帖内容</a> · <a href="data/social-hn.json" download>HN 讨论与评论明细</a></p></div></details>'
     if short:
         out+='<p class="social-full-link"><a class="secondary-button" href="index.html#social-more-posts">继续读行业原帖与完整社交档案</a></p>'
     else:

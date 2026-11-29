@@ -19,12 +19,12 @@ def render_doc_previews():
       ('document-entity-list.png','实体清单最终规则','2026-11-23 生效 · 11-25 刊登','原PDF公报76148页；BIS标题在中栏下部，同页保留前项FAA规则。共三页。','https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf')]
     out='<div class="document-previews">'
     for file,title,date,body,url in docs:
-        out+=f'<figure class="document-preview"><a class="document-image" href="{E(url)}" target="_blank" rel="noopener noreferrer" aria-label="打开{E(title)}原始PDF"><img src="assets/{E(file)}" width="600" height="777" alt="{E(title)}的真实PDF首页预览" loading="lazy"></a><figcaption><p class="doc-type">{E(date)}</p><h3>{E(title)}</h3><p>{E(body)}</p>{ext("打开官方 PDF ↗",url)}</figcaption></figure>'
-    return out+'</div><p class="visual-caption">点击文件预览阅读完整原文。调查请求、调查启动和责任认定分别以文件中的具体表述为准。</p>'
+        out+=f'<figure class="document-preview"><a class="document-image" href="{E(url)}" target="_blank" rel="noopener noreferrer" aria-label="打开{E(title)}原始PDF"><img src="assets/{E(file)}" width="600" height="777" alt="{E(title)}的真实PDF首页预览" loading="lazy"></a><figcaption><p class="doc-type">{E(date)}</p><h3>{E(title)}</h3><p>{E(body)}</p>{ext("官方 PDF",url)}</figcaption></figure>'
+    return out+'</div>'
 
 def render_progress():
     v = json.loads((ROOT/'data/visuals.json').read_text())
-    out = '<section class="section" id="overview"><div class="section-head"><div><p class="eyebrow">THREE PARALLEL RECORDS</p><h2>三条线，看清进展</h2><p class="section-intro">公司治理、出口监管与情报说法并行发展。沿每一行阅读，点击节点查看日期、来源和证据边界。</p></div><p class="section-note">日期按区段排列，间距不代表时长；三条线不表示因果关系。</p></div><div class="track-scroll" tabindex="0" aria-label="三轨事件图；小屏可横向滚动"><div class="track-chart"><div class="track-axis"><span>记录类型</span>'
+    out = '<section class="section" id="overview"><div class="section-head"><div><p class="eyebrow">THREE PARALLEL RECORDS</p><h2>三条进展线</h2><p class="section-intro">公司治理、出口监管与情报说法并行发展。</p></div><p class="section-note">按日期区段排列，间距不代表时长。</p></div><div class="track-scroll" tabindex="0" aria-label="三轨事件图；小屏可横向滚动"><div class="track-chart"><div class="track-axis"><span>记录类型</span>'
     out += ''.join(f'<span>{E(p)}</span>' for p in v['periods'])+'</div>'
     for lane in v['lanes']:
         out += f'<div class="track-lane {E(lane["id"])}"><div class="track-label"><span aria-hidden="true">{E(lane["number"])}</span><h3>{E(lane["label"])}</h3><p>{E(lane["scope"])}</p></div>'
@@ -36,14 +36,14 @@ def render_progress():
                 out += f'<details class="track-point"><summary><time>{E(point["date"])}</time><span class="track-point-title">{E(point["title"])}</span><span class="track-grade {E(point["grade"].lower())}">{E(point["grade"])}</span><span class="track-expand" aria-hidden="true">+</span></summary><div class="track-detail"><p>{E(point["body"])}</p>{ext(point["source_label"],point["url"])}</div></details>'
             out += '</div>'
         out += '</div>'
-    return out+'</div></div><p class="visual-caption">实线边框表示文件或公开动作；虚线边框涉及媒体转述的未公开判断。展开后可直接查看原始出处。</p></section>'
+    return out+'</div></div><p class="visual-caption">实线：公开动作／文件　·　虚线：未公开判断</p></section>'
 
 def render_grade_bar(counts, total):
     labels={'T1':'原始材料','T2':'可归属报道','T3':'未独立核实','T4':'待核实'}
     out='<div class="grade-distribution" role="img" aria-label="'+E('，'.join(f'{g} {counts[g]}条' for g in labels))+'">'
     for g,label in labels.items():
         out+=f'<div class="grade-segment {g.lower()}" style="flex:{counts[g]}" title="{g} {label}：{counts[g]}条"><span>{g}</span></div>'
-    out+='</div><p class="visual-caption">色带面积按记录条数计算，反映资料构成，不代表某项指控成立的概率。</p>'
+    out+='</div>'
     return out
 
 def render_network(short=False):
@@ -54,7 +54,7 @@ def render_network(short=False):
     relations = v['relations']
     layout = v['presentation']
     width, height = layout['width'], layout['height']
-    out = '<section class="section relationship-section" id="network"><div class="section-head"><div><p class="eyebrow">PEOPLE &amp; RELATIONSHIPS</p><h2>人物关系图</h2><p class="section-intro">从黄仁勋出发，连起董事会、公开表态、Megaspeed 与调查机构。点人物看关联，点连线看原始出处。</p></div><p class="section-note">实线表示公开动作或文件记载；虚线保留报道与未证实指控的区别。</p></div><div class="network-frame" id="networkFrame"><div class="network-toolbar"><div class="network-legend"><span><i class="network-line t1"></i>T1 原始材料</span><span><i class="network-line t2"></i>T2 报道</span><span><i class="network-line t3"></i>T3 未独立核实</span></div><div class="network-controls js-only" role="group" aria-label="关系图显示控制"><button type="button" data-map-zoom="out" aria-label="缩小关系图">−</button><output id="networkZoom" aria-label="关系图缩放比例">100%</output><button type="button" data-map-zoom="in" aria-label="放大关系图">+</button><button type="button" id="networkReset">全图</button><button type="button" id="networkFullscreen" aria-pressed="false">全屏</button></div></div>'
+    out = '<section class="section relationship-section" id="network"><div class="section-head"><div><p class="eyebrow">PEOPLE &amp; RELATIONSHIPS</p><h2>人物关系图</h2><p class="section-intro">黄仁勋、董事会、Megaspeed 与监管调查机构的关联。</p></div></div><div class="network-frame" id="networkFrame"><div class="network-toolbar"><div class="network-legend"><span><i class="network-line t1"></i>T1 原始材料</span><span><i class="network-line t2"></i>T2 报道</span><span><i class="network-line t3"></i>T3 未独立核实</span></div><div class="network-controls js-only" role="group" aria-label="关系图显示控制"><button type="button" data-map-zoom="out" aria-label="缩小关系图">−</button><output id="networkZoom" aria-label="关系图缩放比例">100%</output><button type="button" data-map-zoom="in" aria-label="放大关系图">+</button><button type="button" id="networkReset">全图</button><button type="button" id="networkFullscreen" aria-pressed="false">全屏</button></div></div>'
     out = out.replace('<button type="button" id="networkReset">全图</button>', '<button type="button" id="networkReset">全图</button><button type="button" id="networkCenter" aria-label="放大黄仁勋周围的主要关系">中心</button>')
     out += f'<div class="network-stage" id="networkStage" tabindex="0" aria-label="人物关系图画布；拖动或用方向键移动，双指或加减号缩放"><svg class="relationship-map" id="relationshipMap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="group" aria-label="14个人物与机构，14段直接关系" data-width="{width}" data-height="{height}"><title>黄仁勋事件人物关系总览</title><desc>黄仁勋居中，董事会和过渡管理者在左侧；Alice Huang与Megaspeed在右侧，监管与调查机构在下方。每段关系可打开来源。匿名情报指控使用虚线，不表示已确认隶属关系。</desc><defs><pattern id="networkDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="network-dot"/></pattern>'
     for grade in ['t1','t2','t3']:
@@ -96,16 +96,16 @@ def render_network(short=False):
         for index, label in enumerate(pos['labels']):
             out += f'<text class="network-node-label" x="{x}" y="{first_label_y+index*23}" text-anchor="middle">{E(label)}</text>'
         out += f'<text class="network-node-role" x="{x}" y="{first_label_y+len(pos["labels"])*23}" text-anchor="middle">{E(pos["subtitle"])}</text></a>'
-    out += '</svg></div><div class="network-bottom"><p class="network-gesture js-only">拖动看关系 · 双指或 + / − 缩放 · 全图看总览</p><div class="network-locate js-only"><label for="networkLocate">定位人物／机构</label><select id="networkLocate"><option value="all">全部关系</option>'
+    out += '</svg></div><div class="network-bottom"><div class="network-locate js-only"><label for="networkLocate">定位人物／机构</label><select id="networkLocate"><option value="all">全部关系</option>'
     for n in v['nodes']:
         out += f'<option value="{E(n["id"])}">{E(n["label"])}</option>'
-    out += '</select></div></div></div><div class="network-selection js-only"><p id="networkSelection" role="status" aria-live="polite">14 个人物与机构 · 14 段关系</p><button type="button" id="networkClear" hidden>清除高亮</button></div><div id="networkRelated" class="network-related js-only" aria-label="高亮对象的直接关系"></div><div class="network-evidence" id="networkEvidence"><p class="network-evidence-empty js-only" id="networkEvidenceEmpty">点击图中连线，查看这段关系的日期、原始出处与关键限定。</p>'
+    out += '</select></div></div></div><div class="network-selection js-only"><p id="networkSelection" role="status" aria-live="polite">14 个人物与机构 · 14 段关系</p><button type="button" id="networkClear" hidden>清除高亮</button></div><div id="networkRelated" class="network-related js-only" aria-label="高亮对象的直接关系"></div><div class="network-evidence" id="networkEvidence"><p class="network-evidence-empty js-only" id="networkEvidenceEmpty">关系出处</p>'
     for r in relations:
         out += f'<details class="network-record relationship-evidence" id="relation-{E(r["id"])}" data-relation-record="{E(r["id"])}"><summary><span class="badge {E(r["grade"].lower())}">{E(r["grade"])}</span><span>{E(r["title"])}</span></summary><div class="network-record-content"><div><p class="network-record-date">{E(r["date"])}</p><p>{E(r["body"])}</p><p class="network-record-boundary"><strong>证据边界：</strong>{E(r["boundary"])}</p></div><div class="network-record-sources"><h3>原始出处</h3>' + ''.join(ext(s['label'], s['url']) for s in r['sources']) + f'<a class="network-permalink" href="#relation-{E(r["id"])}">此关系永久链接</a></div></div></details>'
-    out += '</div><p class="visual-caption">图中关系分开举证；复职、私人关系、调查和法律责任不能相互替代。人物使用资料照片，组织使用官方标识或机构照片；国旗仅标明报道所称国家，不指认具体情报机关。<a href="data/relationships.json" download>下载关系与出处数据</a></p>'
-    out += '<details class="network-credits"><summary>照片与机构图片来源</summary><ul>' + ''.join('<li>'+ext(c["label"],c["url"])+'</li>' for c in v.get("image_credits",[])) + '</ul><p>资料图片用于识别人和机构，不表示图中关系已获图片权利人确认。</p></details>'
+    out += '</div><p class="visual-caption">国旗仅表示报道所称国家，具体情报机构未具名。<a href="data/relationships.json" download>下载关系与出处数据</a></p>'
+    out += '<details class="network-credits"><summary>照片与机构图片来源</summary><ul>' + ''.join('<li>'+ext(c["label"],c["url"])+'</li>' for c in v.get("image_credits",[])) + '</ul></details>'
     if short:
-        out += '<p class="short-cta"><a href="index.html#evidence-questions">查看四项核心问题的证据边界</a></p>'
+        out += '<p class="short-cta"><a href="index.html#evidence-questions">核心问题与证据</a></p>'
     return out + '</section>'
 
 
