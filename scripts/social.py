@@ -29,14 +29,14 @@ def _inventory(data, short):
     prefix = 'index.html' if short else ''
     records = [
         ('public_responses', '公开回应', 'social-voices', '公司、本人及各方表态'),
-        ('x_posts', 'X 原帖', 'social-x', '旧版热帖索引'),
+        ('x_posts', 'X 原帖', 'social-x', '历史讨论入口'),
         ('hacker_news', 'HN 讨论楼', 'social-hn', '原讨论链接'),
         ('youtube', 'YouTube 视频', 'social-videos', '原视频链接'),
     ]
-    out = '<div class="social-inventory" aria-label="完整档案当前收录数量">'
+    out = '<div class="social-inventory" aria-label="社交资料收录数量">'
     for key, label, anchor, caption in records:
         out += f'<a class="social-count" href="{prefix}#{anchor}"><strong>{data["inventory"][key]}</strong><span>{label}</span><small>{caption}</small></a>'
-    return out + '</div><p class="social-caption">以上是完整档案可逐项查看的条目数；下方点赞、浏览和平台语料数量是旧版快照，两者的证据状态不同。</p>'
+    return out + '</div><p class="social-caption">以上为资料条目数；历史互动量另有时间与核实程度的限制。</p>'
 
 
 def _featured(data, short):
@@ -51,23 +51,15 @@ def _featured(data, short):
 
 def _platforms(data, short):
     total = sum(item['count'] for item in data['platforms'])
-    out = '<div class="social-block" id="social-platforms"><div class="social-block-head"><div><p class="social-kicker">ARCHIVED COUNTS</p><h3>六个平台的旧版数量</h3></div><span class="badge t4">T4 · 旧快照未复算</span></div>'
-    out += f'<p class="social-block-intro">六行算术合计 <strong>{_number(total)}</strong> 条。这是旧表所列数字的加总，不是本次新增采集，也不能换算为平台舆论份额。</p><div class="social-platform-grid">'
+    out = '<div class="social-block" id="social-platforms"><div class="social-block-head"><div><p class="social-kicker">HISTORICAL COUNTS</p><h3>平台历史统计</h3></div><span class="badge t4">T4 · 历史数据待核</span></div>'
+    out += f'<p class="social-block-intro">六个平台合计 <strong>{_number(total)}</strong> 条。缺少可复算的采样与去重明细，不能据此比较平台舆论份额。</p><div class="social-platform-grid">'
     for item in data['platforms']:
-        status = '旧称刷新 396/400' if item['name'] == 'X' else '沿用旧快照'
-        out += f'<div class="social-platform"><span>{_e(item["name"])}</span><strong>{_number(item["count"])}</strong><small>{status}</small></div>'
-    out += '</div><div class="social-snapshot-warning"><strong>时间标签冲突，互动指标继续待核。</strong><p>旧平台表标注 11-26 12:54 UTC，X 热帖榜标注 11-16 19:31 UTC，却收录了 11-23 复职帖。公开仓库未附采集明细；点赞、浏览、分数和播放量均不是当前数值。</p></div>'
+        out += f'<div class="social-platform"><span>{_e(item["name"])}</span><strong>{_number(item["count"])}</strong><small>统计时点待核</small></div>'
+    out += '</div><div class="social-snapshot-warning"><strong>时间标签不一致，互动数据仍待核。</strong><p>平台统计标注 2026 年 11 月 26 日 12:54 UTC；X 讨论表标注 11 月 16 日 19:31 UTC，却包含 11 月 23 日的复职帖。缺少对应的采集明细，无法将这些数值归入同一时点；它们不是当前热度。</p></div>'
     if short:
-        out += '<p class="social-caption">旧版另记“15,182 条旧帖 + 268 条新帖”，采集和去重方法未复核。</p><p class="social-full-link"><a href="index.html#gossip">查看完整平台表、原帖和口径说明</a></p>'
+        out += '<p class="social-full-link"><a href="index.html#social-archive">查看回应、原帖和数据说明</a></p>'
     else:
-        out += _table('旧版平台采集表', ['平台', '旧表条数', '旧版刷新说明'], [
-            [_e(item['name']), _number(item['count']), _e(item['legacy_status'])]
-            for item in data['platforms']
-        ], 'social-platform-table')
-        out += '<details class="social-method"><summary>查看时间、采样及汇总口径的未决问题</summary><div class="social-method-content">'
-        for limit in data['limitations']:
-            out += f'<p><strong>{_e(limit["title"])}：</strong>{_e(limit["text"])}</p>'
-        out += '<p>旧版另记“15,182 条旧帖 + 268 条新帖”。此处保留该档案注释，未据此确认增量采集或去重结果。</p></div></details>'
+        out += '<details class="social-method"><summary>统计口径与证据限制</summary><div class="social-method-content"><p>历史统计另列“原有 15,182 条、新增 268 条”，但未提供可核实的采样区间及去重明细，不能确认两组记录的覆盖范围。</p><p>账号汇总记 Musk 为 1 帖、152,826 赞；讨论表却有两帖，分别为 200,970 和 152,621 赞。这些数值不能合并为同一时点的总量。</p><p>收录数量受采样范围影响。个人公开表态不代表全体员工或股东；表达支持也不能代替本人签署联名信的证据。帖文与视频标题中涉及的指控，需要另行核实。</p></div></details>'
     return out + '</div>'
 
 
@@ -81,7 +73,7 @@ def _table(caption, headings, rows, klass=''):
 
 
 def _voices(data):
-    out = '<div class="social-block" id="social-voices"><div class="social-block-head"><div><p class="social-kicker">PUBLIC RESPONSES</p><h3>15 条公开回应与历史表态</h3></div><span class="social-context-label">摘录与译述</span></div><p class="social-block-intro">保留旧版全部 15 条回应。按当时身份和日期阅读；官方声明、媒体转述与个人表态的证明范围不同。</p>'
+    out = '<div class="social-block" id="social-voices"><div class="social-block-head"><div><p class="social-kicker">PUBLIC RESPONSES</p><h3>15 条公开回应与历史表态</h3></div><span class="social-context-label">摘录与译述</span></div><p class="social-block-intro">请结合发言者当时的身份与日期阅读；官方声明、媒体转述与个人表态的证明范围不同。</p>'
 
     def cards(items):
         result = '<div class="social-voice-grid">'
@@ -95,23 +87,23 @@ def _voices(data):
 
 
 def _post_tables(data):
-    out = '<div class="social-block" id="social-x"><div class="social-block-head"><div><p class="social-kicker">X · ORIGINAL POSTS</p><h3>16 条 X 热帖原始索引</h3></div><span class="badge t4">互动量 · T4</span></div><p class="social-block-intro">保留旧榜顺序、截断帖文和原链接。下列标题包含评论、玩笑或未经证实的指控，仅用于辨认原帖；本页不据此确认指控。所有互动数字均为未复算的旧快照。</p>'
-    out += _table('X 热帖旧榜：点赞与浏览均未复算', ['旧排名', '账号', '原索引帖文', '旧点赞', '旧浏览'], [
+    out = '<div class="social-block" id="social-x"><div class="social-block-head"><div><p class="social-kicker">X · ORIGINAL POSTS</p><h3>更多 X 讨论</h3></div><span class="badge t4">历史互动量 · T4</span></div><p class="social-block-intro">以下为历史收录的讨论入口。帖文摘录可能包含评论、玩笑或未经证实的指控；互动数字缺少可核实的采集时点，不代表当前热度。</p>'
+    out += _table('X 讨论历史统计：互动量尚未核实', ['原排名', '账号', '帖文摘录', '历史点赞', '历史浏览'], [
         [str(item['rank']), _e(item['account_label']), _external(item['excerpt'], item['url']), _number(item['likes']), _number(item['views'])]
         for item in data['posts']
     ], 'social-post-table') + '</div>'
-    out += '<div class="social-block" id="social-accounts"><div class="social-block-head"><div><p class="social-kicker">ACCOUNT INDEX</p><h3>公众账号的旧版汇总</h3></div><span class="badge t4">汇总口径 · T4</span></div><p class="social-block-intro">旧版称覆盖 136 个账号，展示前 12 行。当前保留这 12 行；覆盖范围、分类与累计点赞未独立复算。Musk 汇总与上方热帖榜口径不一致，不能合并比较。</p><details class="social-more"><summary>展开 12 行账号汇总</summary>'
-    out += _table('旧版公众账号汇总：不可与热帖榜视作同一快照', ['人物／账号名', '账号', '旧版类别', '旧帖数', '旧累计点赞'], [
+    out += '<div class="social-block" id="social-accounts"><div class="social-block-head"><div><p class="social-kicker">ACCOUNT INDEX</p><h3>公众账号历史汇总</h3></div><span class="badge t4">汇总口径 · T4</span></div><p class="social-block-intro">历史统计声称覆盖 136 个账号，但仅有 12 行明细；覆盖范围、分类与累计点赞未独立复算。Musk 账号汇总与上方讨论表的统计口径不一致，不能合并比较。</p><details class="social-more"><summary>展开 12 行账号汇总</summary>'
+    out += _table('公众账号历史汇总：与讨论表的统计范围不同', ['人物／账号名', '账号', '历史类别', '历史帖数', '历史累计点赞'], [
         [_e(item['name']), _e(item['handle']), _e(item['category']), _number(item['posts']), _number(item['likes'])]
         for item in data['accounts']
     ]) + '</details></div>'
-    out += '<div class="social-block" id="social-hn"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS</p><h3>8 个讨论楼</h3></div><span class="badge t4">旧分数 · T4</span></div><p class="social-block-intro">保留旧版所列的讨论链接与提交日期；分数沿用旧快照，不是当前值。</p>'
-    out += _table('Hacker News 讨论索引', ['讨论楼', '旧分数', '旧录提交日期'], [
+    out += '<div class="social-block" id="social-hn"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS</p><h3>8 个讨论楼</h3></div><span class="badge t4">历史分数 · T4</span></div><p class="social-block-intro">讨论链接及提交日期如下；分数来自未核实采集时点的历史记录，不代表当前数值。</p>'
+    out += _table('Hacker News 讨论索引', ['讨论楼', '历史分数', '记录提交日期'], [
         [_external(item['title'], item['url']), _number(item['score']), _e(item['submission_date'])]
         for item in data['hacker_news']
     ]) + '</div>'
-    out += '<div class="social-block" id="social-videos"><div class="social-block-head"><div><p class="social-kicker">YOUTUBE</p><h3>6 条视频原始索引</h3></div><span class="badge t4">旧播放量 · T4</span></div><p class="social-block-intro">保留旧版搜索结果中的截断标题及链接。标题的断言不构成本页结论；播放量沿用旧快照。</p>'
-    out += _table('YouTube 视频旧版索引', ['原索引视频标题', '频道', '旧播放量'], [
+    out += '<div class="social-block" id="social-videos"><div class="social-block-head"><div><p class="social-kicker">YOUTUBE</p><h3>更多视频资料</h3></div><span class="badge t4">历史播放量 · T4</span></div><p class="social-block-intro">视频标题为检索时摘录，标题观点不代表本页结论；播放量来自未核实采集时点的历史记录，不代表当前数值。</p>'
+    out += _table('YouTube 视频资料索引', ['标题摘录', '频道', '历史播放量'], [
         [_external(item['title'], item['url']), _e(item['channel']), _number(item['views'])]
         for item in data['youtube']
     ]) + '</div>'
@@ -126,7 +118,7 @@ def _date(iso, seconds=False):
 def _metrics(p, compact=False):
     m = p['metrics']
     discussion = '回复' if p['metric_fields']['conversation_count'] == 'reply_count' else '讨论'
-    out = f'<div class="post-metrics" aria-label="采集时的互动数据"><span><b>{_number(m["likes"])}</b> 赞</span>'
+    out = f'<div class="post-metrics" aria-label="标注时刻的互动数据"><span><b>{_number(m["likes"])}</b> 赞</span>'
     if not compact:
         out += f'<span><b>{_number(m["conversation_count"])}</b> {discussion}</span>'
     if m.get('reposts') is not None and not compact:
@@ -142,7 +134,7 @@ def _post(p, compact=False, anchor=True):
     if not compact:
         out += f'<p class="post-context">{_e(p["context"])}</p>'
     out += _metrics(p)
-    out += f'<div class="post-bottom">{_external("查看 X 原帖",p["url"])}<small title="{_e(p["captured_at"])}">采集 {_date(p["captured_at"])}</small></div></article>'
+    out += f'<div class="post-bottom">{_external("查看 X 原帖",p["url"])}<small title="{_e(p["captured_at"])}">数据截至 {_date(p["captured_at"])}</small></div></article>'
     if p['key'].startswith('nvidia-') and p.get('links'):
         out = out.replace('</article>', '<p class="post-official-document">'+_external('公司公告全文',p['links'][0])+'</p></article>')
     return out
@@ -160,7 +152,7 @@ def _primary_chart(data, posts, short):
         present_in_short = data['featured'] + data['positions'] + data['employee_sequence'] + ['musk-return','gavin-video']
         destination = '#post-'+key if not short or key in present_in_short else prefix+'#post-'+key
         out += f'<a class="social-bar-row tone-{p["tone"]}" href="{destination}" aria-label="{_e(who)}，{_e(what)}，{likes}赞"><span class="social-bar-label"><b>{_e(who)}</b><small>{_e(what)}</small></span><span class="social-bar-track"><span class="social-bar-fill" style="width:{likes/1200000*100:.4f}%"></span></span><strong>{_number(likes)}</strong></a>'
-    out += '</div><p class="social-chart-note">数据采集：11/29 21:55–22:01 北京时间。仅比较这些具体帖子，不代表全平台热度排名、独立人数或支持率。</p></figure>'
+    out += '</div><p class="social-chart-note">数据记录时间：11/29 21:55–22:01 北京时间。仅比较这些具体帖子，不代表全平台热度排名、独立人数或支持率。</p></figure>'
     return out
 
 
@@ -176,7 +168,7 @@ def _positions(data, posts, short=False):
 
 
 def _employee(data, posts, short):
-    out = '<div class="social-block employee-story" id="social-employee"><div class="social-block-head"><div><p class="social-kicker">ONE PERSON · THREE UPDATES</p><h3>Darrell Dai：一次离职决定的后续</h3></div></div><p class="social-block-intro">从宣布离开，到自述办理离职，再到欢迎黄仁勋回归并反思自己的决定。三个原帖连起来看，才保留了立场变化。</p><div class="employee-sequence">'
+    out = '<div class="social-block employee-story" id="social-employee"><div class="social-block-head"><div><p class="social-kicker">ONE PERSON · THREE STATEMENTS</p><h3>Darrell Dai：一次离职决定的后续</h3></div></div><p class="social-block-intro">从宣布离开，到自述办理离职，再到欢迎黄仁勋回归并反思自己的决定。三个原帖连起来看，才保留了立场变化。</p><div class="employee-sequence">'
     for key in data['employee_sequence']:
         p=posts[key]
         out += f'<div class="employee-step"><span class="employee-date">{_date(p["posted_at"])} 北京时间</span>'
@@ -206,26 +198,26 @@ def _hn_discussion(short):
     if not path.exists():
         return ''
     data=json.loads(path.read_text())
-    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>技术社区具体在争论什么？</h3></div></div><p class="social-block-intro">三个讨论楼里的不同观点；链接直接到原评论。分数与评论数为 11/29 22:04–22:05 北京时间的官方接口快照。</p><div class="hn-stories">'
+    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>技术社区具体在争论什么？</h3></div></div><p class="social-block-intro">三个讨论楼里的不同观点；链接直接到原评论。分数与评论数为 11/29 22:04–22:05 北京时间的平台数据快照。</p><div class="hn-stories">'
     for thread in data['selected_threads']:
         out+=f'<article class="hn-story"><div class="hn-story-top"><span class="hn-mark" aria-hidden="true">Y</span><div><h4>{_external(thread["label"],thread["discussion_url"])}</h4><span>{_number(thread["score"])} 分 · {_number(thread["comment_count"])} 条评论</span></div></div>'
         for c in thread['comments'][:1 if short else 2]:
             out+=f'<div class="hn-comment"><p class="hn-angle">{_e(c["angle"])}</p><p>{_e(c["summary_zh"])}</p><div class="hn-comment-by">{_external("@"+c["author"]+" · 原评论",c["permalink"])}<time datetime="{c["created_at_utc"]}">{_date(c["created_at_utc"])}</time></div></div>'
         out+='</article>'
-    return out+'</div><p class="social-caption">评论为编辑精选，不是抽样调查；没有评论分数的字段，不称“最高赞”。HN 分数与 X 点赞采用不同机制，分别呈现。</p></div>'
+    return out+'</div><p class="social-caption">精选评论展示不同论点，不代表社区整体立场。HN 分数与 X 点赞采用不同机制，分别呈现。</p></div>'
 
 
 def _legacy_archive(data):
-    out='<details class="social-legacy" id="social-archive"><summary>历史回应、旧榜与视频索引</summary><div class="social-legacy-content"><p class="social-caption">以下保留此前网页收录的材料，便于追溯。正文上方采用本次读取的原帖与数据；旧表的数值保留其历史属性，不覆盖为新值。</p>'
+    out='<details class="social-legacy" id="social-archive"><summary>更多回应与讨论资料</summary><div class="social-legacy-content"><p class="social-caption">其他公开回应、讨论及视频入口。表内未核实采集时点的历史互动数据标为 T4，不代表当前热度。</p>'
     out+=_voices(data)+_post_tables(data)
-    out+='<details class="social-more"><summary>展开旧平台采集表与口径说明</summary>'+_platforms(data,False)+'</details>'
+    out+='<details class="social-more"><summary>平台历史统计与数据说明</summary>'+_platforms(data,False)+'</details>'
     return out+'</div></details>'
 
 
 def render_social(short=False):
     data=json.loads((ROOT/'data/social-primary.json').read_text())
     posts={p['key']:p for p in data['posts']}
-    out='<section class="section social-section'+(' social-short' if short else '')+'" id="reactions"><span id="gossip" class="social-anchor" aria-hidden="true"></span><div class="section-head"><div><p class="eyebrow">SOCIAL CONVERSATION · PRIMARY SOURCES</p><h2>社交现场：支持、澄清与回归</h2><p class="section-intro">读本人说了什么，看讨论如何变化。原帖、互动数据和前后语境放在一起。</p></div><p class="section-note">原帖核读与互动采集<br><b>2026-11-29 · 北京时间</b></p></div>'
+    out='<section class="section social-section'+(' social-short' if short else '')+'" id="reactions"><span id="gossip" class="social-anchor" aria-hidden="true"></span><div class="section-head"><div><p class="eyebrow">SOCIAL CONVERSATION · PRIMARY SOURCES</p><h2>社交现场：支持、澄清与回归</h2><p class="section-intro">读本人说了什么，看讨论如何变化。原帖、互动数据和前后语境放在一起。</p></div></div>'
     out+='<nav class="social-story-nav" aria-label="社交内容导航"><a href="#social-featured"><span>关键原帖</span><b>表态与澄清</b></a><a href="#social-employee"><span>11/15–23</span><b>员工决定的后续</b></a><a href="#social-propagation"><span>引用路径</span><b>视频如何传播</b></a><a href="#social-hn-primary"><span>社区讨论</span><b>具体分歧与理由</b></a></nav>'
     out+='<div class="primary-post-grid" id="social-featured">'+''.join(_post(posts[key],compact=short) for key in data['featured'])+'</div>'
     out+=_primary_chart(data,posts,short)
@@ -235,7 +227,7 @@ def render_social(short=False):
     if not short:
         out+='<div class="social-block" id="social-more-posts"><div class="social-block-head"><div><p class="social-kicker">MORE PRIMARY VOICES</p><h3>更多行业表态与联署原帖</h3></div></div><div class="primary-post-grid more-posts">'+''.join(_post(posts[key],compact=True) for key in data['additional'])+'</div></div>'
     out+=_hn_discussion(short)
-    out+='<details class="social-method" id="social-source-method"><summary>原帖与互动数据怎样核对？</summary><div class="social-method-content"><p>每张卡片提供本人或官方账号的原帖链接。X 原站可能要求登录；本次正文、作者、时间与指标通过其官方公开嵌入接口读取。长帖截断时，仅摘录实际返回的部分。</p><p>点赞取自 favorite_count，主帖的“讨论”对应 conversation_count；视频原帖引用对象返回 reply_count 时单列为“回复”。它们是采集时返回的快照，可能存在平台缓存。主帖未返回转帖数或浏览量的字段保持为空。</p><p>原帖是“该账号发布这项表态”的直接证据，不自动证明帖内涉及的所有外部事实。精选不等于完整平台样本；不把点赞或评论相加为人数、支持率或因果贡献。</p><p><a href="data/social-primary.json" download>下载原帖摘录、逐条采集时间与证据元数据</a> · <a href="data/social-hn.json" download>下载 HN 讨论与原评论索引</a></p></div></details>'
+    out+='<details class="social-method" id="social-source-method"><summary>怎样理解原帖与互动数据？</summary><div class="social-method-content"><p>每张卡片提供本人或官方账号的原帖链接。X 原站可能要求登录；长帖只引用能够直接读取的部分。</p><p>互动数字为标注时刻的平台快照，可能存在缓存。“讨论”与“回复”按平台提供的类别区分；未提供的转帖数或浏览量不显示。</p><p>原帖是“该账号发布这项表态”的直接证据，不自动证明帖内涉及的所有外部事实。精选不等于完整平台样本；不把点赞或评论相加为人数、支持率或因果贡献。</p><p><a href="data/social-primary.json" download>原帖与数据明细</a> · <a href="data/social-hn.json" download>HN 讨论与评论明细</a></p></div></details>'
     if short:
         out+='<p class="social-full-link"><a class="secondary-button" href="index.html#social-more-posts">继续读行业原帖与完整社交档案</a></p>'
     else:

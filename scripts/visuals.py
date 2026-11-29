@@ -20,7 +20,7 @@ def render_doc_previews():
     out='<div class="document-previews">'
     for file,title,date,body,url in docs:
         out+=f'<figure class="document-preview"><a class="document-image" href="{E(url)}" target="_blank" rel="noopener noreferrer" aria-label="打开{E(title)}原始PDF"><img src="assets/{E(file)}" width="600" height="777" alt="{E(title)}的真实PDF首页预览" loading="lazy"></a><figcaption><p class="doc-type">{E(date)}</p><h3>{E(title)}</h3><p>{E(body)}</p>{ext("打开官方 PDF ↗",url)}</figcaption></figure>'
-    return out+'</div><p class="visual-caption">预览直接由官方PDF完整首页生成；点击图片打开原文件。图片帮助识别文件，结论仍以完整文本支持的命题为限。</p>'
+    return out+'</div><p class="visual-caption">点击文件预览阅读完整原文。调查请求、调查启动和责任认定分别以文件中的具体表述为准。</p>'
 
 def render_progress():
     v = json.loads((ROOT/'data/visuals.json').read_text())
@@ -55,13 +55,16 @@ def render_network(short=False):
     layout = v['presentation']
     width, height = layout['width'], layout['height']
     out = '<section class="section relationship-section" id="network"><div class="section-head"><div><p class="eyebrow">PEOPLE &amp; RELATIONSHIPS</p><h2>人物关系图</h2><p class="section-intro">从黄仁勋出发，连起董事会、公开表态、Megaspeed 与调查机构。点人物看关联，点连线看原始出处。</p></div><p class="section-note">实线表示公开动作或文件记载；虚线保留报道与未证实指控的区别。</p></div><div class="network-frame" id="networkFrame"><div class="network-toolbar"><div class="network-legend"><span><i class="network-line t1"></i>T1 原始材料</span><span><i class="network-line t2"></i>T2 报道</span><span><i class="network-line t3"></i>T3 未独立核实</span></div><div class="network-controls js-only" role="group" aria-label="关系图显示控制"><button type="button" data-map-zoom="out" aria-label="缩小关系图">−</button><output id="networkZoom" aria-label="关系图缩放比例">100%</output><button type="button" data-map-zoom="in" aria-label="放大关系图">+</button><button type="button" id="networkReset">全图</button><button type="button" id="networkFullscreen" aria-pressed="false">全屏</button></div></div>'
-    out += f'<div class="network-stage" id="networkStage" tabindex="0" aria-label="人物关系图画布；可用加减号缩放，方向键移动"><svg class="relationship-map" id="relationshipMap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="group" aria-label="14个人物与机构，14段直接关系" data-width="{width}" data-height="{height}"><title>黄仁勋事件人物关系总览</title><desc>黄仁勋居中，董事会和过渡管理者在左侧；Alice Huang与Megaspeed在右侧，监管与调查机构在下方。每段关系可打开来源。匿名情报指控使用虚线，不表示已确认隶属关系。</desc><defs><pattern id="networkDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="network-dot"/></pattern>'
+    out = out.replace('<button type="button" id="networkReset">全图</button>', '<button type="button" id="networkReset">全图</button><button type="button" id="networkCenter" aria-label="放大黄仁勋周围的主要关系">中心</button>')
+    out += f'<div class="network-stage" id="networkStage" tabindex="0" aria-label="人物关系图画布；拖动或用方向键移动，双指或加减号缩放"><svg class="relationship-map" id="relationshipMap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="group" aria-label="14个人物与机构，14段直接关系" data-width="{width}" data-height="{height}"><title>黄仁勋事件人物关系总览</title><desc>黄仁勋居中，董事会和过渡管理者在左侧；Alice Huang与Megaspeed在右侧，监管与调查机构在下方。每段关系可打开来源。匿名情报指控使用虚线，不表示已确认隶属关系。</desc><defs><pattern id="networkDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="network-dot"/></pattern>'
     for grade in ['t1','t2','t3']:
         out += f'<marker id="networkArrow-{grade}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" class="network-arrow {grade}"/></marker>'
     huang = layout['nodes']['huang']
     for ident, pos in layout['nodes'].items():
         if pos.get('image'):
-            out += f'<clipPath id="networkPortraitClip-{E(ident)}"><circle cx="{pos["x"]}" cy="{pos["y"]}" r="{pos["radius"]-3}"/></clipPath>'
+            x, y, r = pos['x'], pos['y'], pos['radius'] - 3
+            shape = f'<rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" rx="15"/>' if nodes[ident]['kind'] == 'institution' else f'<circle cx="{x}" cy="{y}" r="{r}"/>'
+            out += f'<clipPath id="networkPortraitClip-{E(ident)}">{shape}</clipPath>'
     out += f'</defs><rect class="network-paper" x="-2000" y="-2000" width="5300" height="4800"/><rect class="network-dot-field" x="0" y="0" width="{width}" height="{height}" fill="url(#networkDots)"/><circle class="network-center-halo" cx="{huang["x"]}" cy="{huang["y"]}" r="83"/>'
     for r in relations:
         edge = layout['edges'][r['id']]
@@ -74,14 +77,17 @@ def render_network(short=False):
     for ident in layout['node_order']:
         n, pos = nodes[ident], layout['nodes'][ident]
         x, y, radius = pos['x'], pos['y'], pos['radius']
-        out += f'<a href="#actor-{E(ident)}" id="actor-{E(ident)}" class="network-node {E(n["kind"])} {"central" if ident == "huang" else ""}" data-map-node="{E(ident)}" data-label="{E(n["label"])}" data-role="{E(n["role"])}" data-x="{x}" data-y="{y}" aria-label="{E(n["label"])}，{E(pos["subtitle"])}，高亮直接关系"><title>{E(n["label"])} · {E(pos["subtitle"])}</title><circle class="network-node-ring" cx="{x}" cy="{y}" r="{radius+5}"/>'
+        image_class = 'has-logo' if pos.get('image_fit') == 'contain' else 'has-photo'
+        out += f'<a href="#actor-{E(ident)}" id="actor-{E(ident)}" class="network-node {E(n["kind"])} {image_class} {"central" if ident == "huang" else ""}" data-map-node="{E(ident)}" data-label="{E(n["label"])}" data-role="{E(n["role"])}" data-x="{x}" data-y="{y}" aria-label="{E(n["label"])}，{E(pos["subtitle"])}，高亮直接关系"><title>{E(n["label"])} · {E(pos["subtitle"])}</title><circle class="network-node-ring" cx="{x}" cy="{y}" r="{radius+5}"/>'
         if n['kind'] == 'institution':
             out += f'<rect class="network-node-body" x="{x-radius}" y="{y-radius}" width="{radius*2}" height="{radius*2}" rx="18"/>'
         else:
             out += f'<circle class="network-node-body" cx="{x}" cy="{y}" r="{radius}"/>'
         if pos.get('image'):
-            ix, iy, iw, ih = pos.get('image_box', [-1, -1, 2, 2])
-            out += f'<image href="{E(pos["image"])}" x="{x+radius*ix:.2f}" y="{y+radius*iy:.2f}" width="{radius*iw:.2f}" height="{radius*ih:.2f}" preserveAspectRatio="xMidYMid slice" clip-path="url(#networkPortraitClip-{E(ident)})"/>'
+            contain = pos.get('image_fit') == 'contain'
+            ix, iy, iw, ih = pos.get('image_box', [-.88, -.88, 1.76, 1.76] if contain else [-1, -1, 2, 2])
+            aspect = pos.get('image_position', 'xMidYMid') + (' meet' if contain else ' slice')
+            out += f'<image href="{E(pos["image"])}" x="{x+radius*ix:.2f}" y="{y+radius*iy:.2f}" width="{radius*iw:.2f}" height="{radius*ih:.2f}" preserveAspectRatio="{E(aspect)}" clip-path="url(#networkPortraitClip-{E(ident)})"/>'
         elif n['kind'] == 'person':
             out += f'<g class="network-person-symbol" transform="translate({x},{y})" aria-hidden="true"><circle cx="0" cy="-10" r="11"/><path d="M -22 20 C -23 -4 23 -4 22 20 Z"/></g>'
         else:
@@ -90,14 +96,14 @@ def render_network(short=False):
         for index, label in enumerate(pos['labels']):
             out += f'<text class="network-node-label" x="{x}" y="{first_label_y+index*23}" text-anchor="middle">{E(label)}</text>'
         out += f'<text class="network-node-role" x="{x}" y="{first_label_y+len(pos["labels"])*23}" text-anchor="middle">{E(pos["subtitle"])}</text></a>'
-    out += '</svg></div><div class="network-bottom"><p class="network-gesture">拖动画布 · 按 + / − 缩放 · 全屏查看</p><div class="network-locate js-only"><label for="networkLocate">定位人物／机构</label><select id="networkLocate"><option value="all">全部关系</option>'
+    out += '</svg></div><div class="network-bottom"><p class="network-gesture js-only">拖动看关系 · 双指或 + / − 缩放 · 全图看总览</p><div class="network-locate js-only"><label for="networkLocate">定位人物／机构</label><select id="networkLocate"><option value="all">全部关系</option>'
     for n in v['nodes']:
         out += f'<option value="{E(n["id"])}">{E(n["label"])}</option>'
-    out += '</select></div></div></div><div class="network-selection js-only"><p id="networkSelection" role="status" aria-live="polite">全图 · 14 个对象 · 14 段关系</p><button type="button" id="networkClear" hidden>清除高亮</button></div><div id="networkRelated" class="network-related js-only" aria-label="高亮对象的直接关系"></div><div class="network-evidence" id="networkEvidence"><p class="network-evidence-empty js-only" id="networkEvidenceEmpty">点击图中连线，查看这段关系的日期、原始出处与关键限定。</p>'
+    out += '</select></div></div></div><div class="network-selection js-only"><p id="networkSelection" role="status" aria-live="polite">14 个人物与机构 · 14 段关系</p><button type="button" id="networkClear" hidden>清除高亮</button></div><div id="networkRelated" class="network-related js-only" aria-label="高亮对象的直接关系"></div><div class="network-evidence" id="networkEvidence"><p class="network-evidence-empty js-only" id="networkEvidenceEmpty">点击图中连线，查看这段关系的日期、原始出处与关键限定。</p>'
     for r in relations:
         out += f'<details class="network-record relationship-evidence" id="relation-{E(r["id"])}" data-relation-record="{E(r["id"])}"><summary><span class="badge {E(r["grade"].lower())}">{E(r["grade"])}</span><span>{E(r["title"])}</span></summary><div class="network-record-content"><div><p class="network-record-date">{E(r["date"])}</p><p>{E(r["body"])}</p><p class="network-record-boundary"><strong>证据边界：</strong>{E(r["boundary"])}</p></div><div class="network-record-sources"><h3>原始出处</h3>' + ''.join(ext(s['label'], s['url']) for s in r['sources']) + f'<a class="network-permalink" href="#relation-{E(r["id"])}">此关系永久链接</a></div></div></details>'
-    out += '</div><p class="visual-caption">图中关系分开举证；复职、私人关系、调查和法律责任不能相互替代。黄仁勋、Colette Kress、Donald Trump 与 Tom Cotton 使用真实资料照片，其余人物使用示意图标。图片来源见页面署名。<a href="data/relationships.json" download>下载关系与出处数据</a></p>'
-    out += '<details class="network-credits"><summary>资料照片署名与许可</summary><ul>' + ''.join('<li>'+ext(c["label"],c["url"])+'</li>' for c in v.get("image_credits",[])) + '</ul><p>照片用于识别人，均为资料照片；原文件未编辑，页面只做圆形裁切显示。</p></details>'
+    out += '</div><p class="visual-caption">图中关系分开举证；复职、私人关系、调查和法律责任不能相互替代。人物使用资料照片，组织使用官方标识或机构照片；国旗仅标明报道所称国家，不指认具体情报机关。<a href="data/relationships.json" download>下载关系与出处数据</a></p>'
+    out += '<details class="network-credits"><summary>照片与机构图片来源</summary><ul>' + ''.join('<li>'+ext(c["label"],c["url"])+'</li>' for c in v.get("image_credits",[])) + '</ul><p>资料图片用于识别人和机构，不表示图中关系已获图片权利人确认。</p></details>'
     if short:
         out += '<p class="short-cta"><a href="index.html#evidence-questions">查看四项核心问题的证据边界</a></p>'
     return out + '</section>'
