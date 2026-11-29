@@ -4,7 +4,9 @@
 
 site.js 提供事件和来源筛选、历史锚点兼容与章节导航；market.js 提供收盘价格比较。所有页面内容及静态数据表在禁用 JavaScript 时仍可阅读。
 
-visuals.js 提供人物／机构筛选、直接关系浏览及深链接恢复。卡片由 `data/relationships.json` 构建，保持真实动作方向和常显的证据限定；数量仅表示收录条目。social.css 为可见的社交档案、回应卡片及历史统计表提供响应式样式。
+visuals.js 控制2026-11-29更新的真实 SVG 节点连线图，提供人物与连线高亮、原始出处详情、缩放、拖动、双指缩放、全屏、定位、键盘操作及深链接恢复。图谱由 `data/relationships.json` 构建，保留14个节点、14条关系及其证据边界；此前按人物筛选的卡片浏览器已被该图替代。全屏时出处详情进入图框，打印时恢复全图。
+
+social.css 为原帖内容、互动快照、HN 讨论与评论，以及折叠旧档提供响应式样式。当前主内容来自 `data/social-primary.json` 的21条精选 X 原帖（含2条 `quoted_tweet` 视频对象）和 `data/social-hn.json` 的3楼6评论；原帖内容与数据以平台官方接口为依据。`data/social.json` 保留旧档追溯。
 
 ## 照片授权
 
@@ -13,6 +15,14 @@ visuals.js 提供人物／机构筛选、直接关系浏览及深链接恢复。
 - 来源：https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_(cropped).jpg
 - 许可：https://creativecommons.org/licenses/by/4.0/
 - 页面说明这是资料照片，不能作为11月事件现场影像。
+
+2026-11-29新增三张关系图头像，来源与页面署名同步保存在 `data/relationships.json` 的 `image_credits`。图片作为人物识别用的资料照片，通过 SVG 圆形裁切适配节点，不作为事件现场影像。
+
+| 文件 | 摄影者／机构与用途 | 许可 | 来源 |
+| --- | --- | --- | --- |
+| `portrait-kress.png` | Colette Kress；SiliconANGLE theCUBE | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons：Colette Kress (1).png](https://commons.wikimedia.org/wiki/File:Colette_Kress_(1).png) |
+| `portrait-trump.jpg` | Donald Trump；Daniel Torok / White House，2025官方肖像 | 公有领域 | [Wikimedia Commons：2025官方肖像](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg) |
+| `portrait-cotton.jpg` | Tom Cotton；U.S. Senate Photo Office，2015官方肖像 | 公有领域 | [Wikimedia Commons：Tom Cotton official Senate photo.jpg](https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg) |
 
 ## 官方文件预览
 
