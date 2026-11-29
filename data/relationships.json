@@ -83,7 +83,7 @@
     {
       "id": "intelligence",
       "label": "中方情报机构",
-      "role": "报道中的未证实对象",
+      "role": "报道所指机构未具名，关联未证实",
       "kind": "unverified"
     }
   ],
@@ -450,11 +450,12 @@
         "x": 300,
         "y": 275,
         "radius": 43,
-        "symbol": "董事会",
         "labels": [
           "NVIDIA 董事会"
         ],
-        "subtitle": "公司治理"
+        "subtitle": "公司治理",
+        "image": "assets/org-nvidia.png",
+        "image_fit": "contain"
       },
       "kress": {
         "x": 130,
@@ -479,7 +480,9 @@
         "labels": [
           "Harvey C. Jones"
         ],
-        "subtitle": "11/12 获任董事长"
+        "subtitle": "11/12 获任董事长",
+        "image": "assets/portrait-jones.jpeg",
+        "image_fit": "cover"
       },
       "trump": {
         "x": 590,
@@ -504,57 +507,65 @@
         "labels": [
           "黄乐 / Alice Huang"
         ],
-        "subtitle": "Megaspeed 历史任职"
+        "subtitle": "Megaspeed 历史任职",
+        "image": "assets/portrait-alice.png",
+        "image_fit": "cover",
+        "image_position": "xMinYMid"
       },
       "mega": {
         "x": 880,
         "y": 550,
         "radius": 46,
-        "symbol": "M",
         "labels": [
           "Megaspeed"
         ],
-        "subtitle": "芯片相关企业"
+        "subtitle": "芯片相关企业",
+        "image": "assets/org-megaspeed-mark.png",
+        "image_fit": "contain"
       },
       "intelligence": {
         "x": 1120,
         "y": 80,
         "radius": 34,
-        "symbol": "?",
         "labels": [
           "中方情报机构"
         ],
-        "subtitle": "报道中的未证实对象"
+        "subtitle": "未具名 · 未证实",
+        "image": "assets/org-china-flag.svg",
+        "image_fit": "contain"
       },
       "mha": {
         "x": 1120,
         "y": 390,
         "radius": 38,
-        "symbol": "MHA",
         "labels": [
           "新加坡内政部"
         ],
-        "subtitle": "本国调查程序"
+        "subtitle": "本国调查程序",
+        "image": "assets/org-mha.png",
+        "image_fit": "contain"
       },
       "doj": {
         "x": 1120,
         "y": 710,
         "radius": 38,
-        "symbol": "DOJ",
         "labels": [
           "美国司法部"
         ],
-        "subtitle": "刑事调查"
+        "subtitle": "刑事调查",
+        "image": "assets/org-doj.png",
+        "image_fit": "contain"
       },
       "bis": {
         "x": 650,
         "y": 710,
         "radius": 38,
-        "symbol": "BIS",
         "labels": [
           "商务部 / BIS"
         ],
-        "subtitle": "出口管制"
+        "subtitle": "出口管制",
+        "image": "assets/org-bis.png",
+        "image_fit": "contain"
       },
       "cotton": {
         "x": 420,
@@ -576,21 +587,23 @@
         "x": 440,
         "y": 540,
         "radius": 41,
-        "symbol": "NVDA",
         "labels": [
           "NVIDIA"
         ],
-        "subtitle": "芯片企业"
+        "subtitle": "芯片企业",
+        "image": "assets/org-nvidia.png",
+        "image_fit": "contain"
       },
       "congress": {
         "x": 160,
         "y": 710,
         "radius": 36,
-        "symbol": "国会",
         "labels": [
           "美国国会委员会"
         ],
-        "subtitle": "监督与问询"
+        "subtitle": "监督与问询",
+        "image": "assets/org-congress.jpg",
+        "image_fit": "cover"
       }
     },
     "edges": {
@@ -729,6 +742,76 @@
       "file": "assets/portrait-cotton.jpg",
       "label": "Tom Cotton：U.S. Senate Photo Office，2015 官方肖像，公有领域",
       "url": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg"
+    },
+    {
+      "file": "assets/org-nvidia.png",
+      "label": "NVIDIA 与董事会：NVIDIA 官方新闻中心",
+      "url": "https://nvidianews.nvidia.com/multimedia/corporate/nvidia-logos",
+      "credit": "NVIDIA",
+      "rights": "NVIDIA 商标／官方品牌资产；官方新闻中心提供下载，未声称开放许可或授权背书。",
+      "source_file": "https://nvidianews.nvidia.com/_gallery/get_file/?file_id=692f50553d6332b453bbc5c2&file_ext=.png&page_id=5e8bac312cfac277698b5c1f"
+    },
+    {
+      "file": "assets/org-megaspeed-mark.png",
+      "label": "Megaspeed：公司官网标识",
+      "url": "https://megaspeed.ai/",
+      "credit": "Megaspeed",
+      "rights": "官方站品牌标识；未发现明确开放许可。仅用于识别所述公司，不代表其背书。",
+      "source_file": "https://megaspeed.ai/static/image/favicon.png"
+    },
+    {
+      "file": "assets/org-mha.png",
+      "label": "新加坡内政部：MHA 官方标识",
+      "url": "https://www.mha.gov.sg/",
+      "credit": "Singapore Ministry of Home Affairs",
+      "rights": "新加坡内政部保留版权及其他权利；其网站条款要求再使用图形取得书面许可，未发现开放许可。本记录仅确认来源与标识身份，不声明取得额外许可。",
+      "source_file": "https://isomer-user-content.by.gov.sg/341/7d1afbd6-ffc7-4362-a9ed-f7bf7e205ca0/mha-logo-2x.png"
+    },
+    {
+      "file": "assets/org-bis.png",
+      "label": "商务部／BIS：美国工业与安全局官方徽章",
+      "url": "https://www.bis.gov/",
+      "credit": "U.S. Department of Commerce / Bureau of Industry and Security",
+      "rights": "美国联邦政府徽章，版权层面属公有领域；官方徽章与商标使用限制独立于版权，不表示官方背书。",
+      "source_file": "https://www.bis.gov/_next/static/media/BISlogo.ec218e79.png"
+    },
+    {
+      "file": "assets/org-doj.png",
+      "label": "美国司法部：DOJ 官方徽章",
+      "url": "https://www.justice.gov/",
+      "credit": "U.S. Department of Justice",
+      "rights": "美国联邦政府徽章，版权层面属公有领域；Commons 说明另有官方标识再使用限制，不代表已取得额外书面许可。",
+      "source_file": "https://www.justice.gov/sites/default/files/2025-03/doj-seal-257x257.png"
+    },
+    {
+      "file": "assets/org-congress.jpg",
+      "label": "美国国会：联邦政府国会大厦照片，公有领域",
+      "url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_dome_daylight.jpg",
+      "credit": "U.S. federal government, via Wikimedia Commons",
+      "rights": "Commons 标记 PD-USGov；美国联邦政府雇员履职作品，版权层面属公有领域。原网页未列明摄影师。",
+      "source_file": "https://upload.wikimedia.org/wikipedia/commons/1/1e/United_States_Capitol_dome_daylight.jpg"
+    },
+    {
+      "file": "assets/org-china-flag.svg",
+      "label": "报道所称国家范围：中国国旗，公有领域；不是具体情报机关徽章",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+      "credit": "Zeng Liansong / Wikimedia Commons",
+      "rights": "Commons 标记 PD-PRC-exempt、公有领域；国旗另有不依版权产生的使用规范。",
+      "source_file": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg"
+    },
+    {
+      "file": "assets/portrait-jones.jpeg",
+      "label": "Harvey C. Jones：NVIDIA 2022 年股东演示材料，第 9 页",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_presentations/2022/12/Fall-2022-Shareholder-Meetings-Presentation-%28final%29.pdf",
+      "rights": "NVIDIA corporate portrait. No Creative Commons or other open license was found; rights remain with NVIDIA and/or the photographer. Attribute source as NVIDIA. Do not describe as public domain.",
+      "identity_basis": "Page 9 places this exact portrait immediately above the name Harvey C. Jones and descriptions Former CEO, Synopsys / Former Chairman, Tensilica. The NVIDIA official bio confirms both roles; the current investor board page names Harvey C. Jones as Chair of the Board and Managing Partner, Square Wave Ventures."
+    },
+    {
+      "file": "assets/portrait-alice.png",
+      "label": "黄乐／Alice Huang：私募排排网肖像，经凤凰网原报道图注确认",
+      "url": "https://original.ifeng.com/c/8xuyddchvGI",
+      "rights": "Editorial portrait credited to Simuwang in the original Phoenix article. No open license found; rights remain with the original rights holder. Attribute both Simuwang and the Phoenix article; do not describe as public domain.",
+      "identity_basis": "The original Phoenix report explicitly labels the left portrait as Huang Le registered at Simuwang and identifies the subject of the report as former Megaspeed executive Alice Huang, also known as Huang Le. The article source caption, rather than facial recognition, is the basis for identification. The original Simuwang company and profile index were found through search, but fetching failed with HTTP 404 and 500, respectively."
     }
   ]
 }
