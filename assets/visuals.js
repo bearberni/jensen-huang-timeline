@@ -17,18 +17,26 @@
   const fullscreen = root.querySelector('#networkFullscreen');
   const width = Number(svg.dataset.width), height = Number(svg.dataset.height);
   const camera = {x:width/2, y:height/2, zoom:1};
+  let viewWidth = width, viewHeight = height;
   let selectedNode = null, selectedRelation = null;
   let suppressClickUntil = 0;
   const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
 
   function drawCamera() {
-    const w = width/camera.zoom, h = height/camera.zoom;
-    camera.x = clamp(camera.x, w/2 - 70, width - w/2 + 70);
-    camera.y = clamp(camera.y, h/2 - 55, height - h/2 + 55);
+    const ratio = stage.clientWidth / Math.max(stage.clientHeight, 1);
+    const w = Math.max(width, height * ratio) / camera.zoom;
+    const h = Math.max(height, width / ratio) / camera.zoom;
+    viewWidth = w; viewHeight = h;
+    camera.x = w >= width + 140 ? width/2 : clamp(camera.x, w/2 - 70, width - w/2 + 70);
+    camera.y = h >= height + 110 ? height/2 : clamp(camera.y, h/2 - 55, height - h/2 + 55);
     svg.setAttribute('viewBox', `${camera.x-w/2} ${camera.y-h/2} ${w} ${h}`);
     root.querySelector('#networkZoom').textContent = Math.round(camera.zoom*100) + '%';
     root.querySelector('[data-map-zoom="out"]').disabled = camera.zoom <= 1;
     root.querySelector('[data-map-zoom="in"]').disabled = camera.zoom >= 4;
+  }
+  function centerView() {
+    Object.assign(camera, stage.clientWidth < 600 ? {x:730,y:310,zoom:2.5} : {x:700,y:340,zoom:1.5});
+    drawCamera();
   }
   function zoomBy(factor) { camera.zoom = clamp(camera.zoom*factor, 1, 4); drawCamera(); }
   function showRecord(id) {
@@ -63,7 +71,7 @@
     } else if (selectedRelation) {
       const edge = edges.find(e => e.dataset.mapRelation === selectedRelation);
       selection.textContent = edge.getAttribute('aria-label').replace('，查看原始出处','');
-    } else selection.textContent = '全图 · 14 个对象 · 14 段关系';
+    } else selection.textContent = '14 个人物与机构 · 14 段关系';
   }
   function selectNode(id, updateUrl = true, focusCamera = false) {
     const node = nodes.find(n => n.dataset.mapNode === id);
@@ -99,6 +107,8 @@
   clear.addEventListener('click', () => clearHighlight());
   root.querySelectorAll('[data-map-zoom]').forEach(button => button.addEventListener('click', () => zoomBy(button.dataset.mapZoom === 'in' ? 1.3 : 1/1.3)));
   root.querySelector('#networkReset').addEventListener('click', () => {camera.x=width/2;camera.y=height/2;camera.zoom=1;drawCamera();clearHighlight();});
+  const centerButton = root.querySelector('#networkCenter');
+  if (centerButton) centerButton.addEventListener('click', () => {centerView();clearHighlight();});
   stage.addEventListener('keydown', event => {
     if (event.target.closest('button,select')) return;
     const step = 65/camera.zoom;
@@ -120,7 +130,7 @@
     const points = [...pointers.values()];
     if (!points.length) {gesture=null;return;}
     const rect=svg.getBoundingClientRect();
-    gesture={x:camera.x,y:camera.y,zoom:camera.zoom,px:points[0].x,py:points[0].y,scale:Math.max(width/camera.zoom/rect.width,height/camera.zoom/rect.height),moved:false};
+    gesture={x:camera.x,y:camera.y,zoom:camera.zoom,px:points[0].x,py:points[0].y,scale:Math.max(viewWidth/rect.width,viewHeight/rect.height),moved:false};
     if(points.length>=2){gesture.distance=Math.max(1,Math.hypot(points[1].x-points[0].x,points[1].y-points[0].y));gesture.px=(points[0].x+points[1].x)/2;gesture.py=(points[0].y+points[1].y)/2;}
   }
   svg.addEventListener('pointerdown', event => {
@@ -159,14 +169,24 @@
   });
   document.addEventListener('fullscreenchange',fullscreenState);
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&frame.classList.contains('is-fullscreen')){frame.classList.remove('is-fullscreen');fullscreenState();}});
-  let printCamera=null;
-  addEventListener('beforeprint',()=>{printCamera={...camera};Object.assign(camera,{x:width/2,y:height/2,zoom:1});drawCamera();});
-  addEventListener('afterprint',()=>{if(printCamera){Object.assign(camera,printCamera);printCamera=null;drawCamera();}});
+  let printCamera=null, printRecords=null;
+  addEventListener('beforeprint',()=>{
+    printCamera={...camera}; printRecords=records.map(record=>record.open);
+    records.forEach(record=>{record.open=true;});
+    Object.assign(camera,{x:width/2,y:height/2,zoom:1});drawCamera();
+  });
+  addEventListener('afterprint',()=>{
+    if(printCamera){Object.assign(camera,printCamera);printCamera=null;drawCamera();}
+    if(printRecords){records.forEach((record,i)=>{record.open=printRecords[i];});printRecords=null;}
+  });
   function openAnchor() {
     let hash;try{hash=decodeURIComponent(location.hash.slice(1));}catch(_){return;}
     if(hash.startsWith('relation-')){const id=hash.slice(9);selectRelation(id,false);const record=records.find(r=>r.dataset.relationRecord===id);if(record)requestAnimationFrame(()=>record.scrollIntoView({block:'start'}));}
-    else if(hash.startsWith('actor-')){selectNode(hash.slice(6),false);requestAnimationFrame(()=>root.scrollIntoView({block:'start'}));}
+    else if(hash.startsWith('actor-')){selectNode(hash.slice(6),false,true);requestAnimationFrame(()=>root.scrollIntoView({block:'start'}));}
   }
-  records.forEach(record=>{record.hidden=true;});drawCamera();highlight();
+  records.forEach(record=>{record.hidden=true;});
+  if(stage.clientWidth<600)centerView();else drawCamera();
+  highlight();
+  new ResizeObserver(()=>drawCamera()).observe(stage);
   addEventListener('hashchange',openAnchor);openAnchor();
 })();
