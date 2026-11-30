@@ -21,15 +21,18 @@ def main():
     known={x['id'] for x in existing}
     added=[x for x in incoming if x['id'] not in known]
     if not added: print('All candidates already queued; no duplicate commit.'); return
-    # Always rebuild the review-only tree on current main; no metrics/code are proposed here.
-    git('switch','-C',branch,'origin/'+base)
+    # Preserve reviewer edits. Conflicts stop this job without changing the remote branch.
+    if oldsha:
+        git('switch','-C',branch,'origin/'+branch)
+        git('merge','--no-edit','origin/'+base)
+    else:
+        git('switch','-C',branch,'origin/'+base)
     Path('inbox').mkdir(exist_ok=True)
     Path('inbox/candidates.json').write_text(json.dumps(existing+added,ensure_ascii=False,indent=2)+'\n')
     if Path('reports/state.json').exists(): Path('inbox/state.json').write_bytes(Path('reports/state.json').read_bytes())
     Path('inbox/README.md').write_text('# 待人工审核\n\n此目录不会进入页面构建。候选来源、正文差异和指标异常尚未作为事实采纳。\n\n审核时打开原始信源，记录陈述—证据对应关系、等级及限定。通过后编辑正式 data 文件，更新 data/automation/editorial-reviews.json，并运行全部检查；仅合并本队列不会更改页面结论。处理过的候选保留 ID 并修改 status，避免重复提示。\n')
     git('add','inbox'); git('commit','-m',f'Queue {len(added)} new source or metric changes for human review')
-    lease=f'--force-with-lease=refs/heads/{branch}:{oldsha}'
-    git('push',lease,'origin',f'HEAD:refs/heads/{branch}')
+    git('push','origin',f'HEAD:refs/heads/{branch}')
     prs=json.loads(gh('pr','list','--head',branch,'--base',base,'--state','open','--json','number,url'))
     body=Path('reports/review-pr.md')
     body.write_text('每日采集发现需要人工核实的新来源、正文变化或指标异常。候选已隔离在 `inbox/candidates.json`，不会自动进入页面。\n\n请核对原始材料，按 `QUALITY.md` 记录审核结果；不要将页面可访问视为证据已核实。已批准的编辑内容须另行更新正式数据并通过发布检查。\n')

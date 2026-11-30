@@ -42,7 +42,8 @@ class GateTests(unittest.TestCase):
 
 class CollectionTests(unittest.TestCase):
     def setUp(self):
-        self.p=load(ROOT,'data/social-engagement.json')['primary_records'][0]
+        self.p=copy.deepcopy(load(ROOT,'data/social-engagement.json')['primary_records'][0])
+        self.p['captured_at']='2026-11-29T15:00:00+00:00'
     def test_no_video_views(self):
         obj={'id_str':self.p['id'],'user':{'screen_name':self.p['handle'][1:]},'created_at':self.p['posted_at'],'favorite_count':1,'video':{'viewCount':200}}
         _,m=extract_x(self.p,{'body':json.dumps(obj),'captured_at':'2026-11-30T05:00:00+00:00'})
@@ -64,5 +65,44 @@ class CollectionTests(unittest.TestCase):
             c=Collector(root,transport=Failing()); c.social(); report=c.finish()
             self.assertEqual(before,[p.read_bytes() for p in paths]); self.assertEqual(report['updated'],[])
             self.assertEqual(report['successful_checks'],0)
+
+    def test_unchanged_snapshots_do_not_touch_dates(self):
+        self.simulate(False)
+    def test_partial_failure_only_updates_valid_object(self):
+        self.simulate(True)
+    def simulate(self, partial):
+        import shutil
+        from datetime import datetime, timezone, timedelta
+        baseline=load(ROOT,'data/social-engagement.json')
+        cards={p['id']:p for p in load(ROOT,'data/social-primary.json')['posts']}
+        bodies={}
+        target=baseline['primary_records'][0]
+        for p in baseline['primary_records']:
+            obj={'id_str':p['id'],'user':{'screen_name':p['handle'][1:]},'created_at':p['posted_at'],'text':cards.get(p['id'],{}).get('quote','')}
+            for m in p['metrics'].values():
+                if m['value'] is not None: obj[m['field']]=m['value']
+            if partial and p['id']==target['id']: obj['favorite_count']+=1
+            url=p['source']['url']; path=p['source']['object_path']
+            if path=='$': bodies.setdefault(url,{}).update(obj)
+            else: bodies.setdefault(url,{})[path.split('.')[1]]=obj
+        for p in load(ROOT,'data/social-hn.json')['verified_index']:
+            bodies[p['metric_source']]={'id':p['id'],'type':'story','title':p['title'],'score':p['score'],'descendants':p['comment_count'],'time':int(datetime.fromisoformat(p['created_at_utc'].replace('Z','+00:00')).timestamp())}
+        class Fake:
+            def get(self,url):
+                if partial and url!=target['source']['url']: raise OSError('fixture unavailable')
+                import hashlib
+                body=json.dumps(bodies[url]); return {'body':body,'captured_at':(datetime.now(timezone.utc)+timedelta(seconds=1)).isoformat(),'sha256':hashlib.sha256(body.encode()).hexdigest()}
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); shutil.copytree(ROOT/'data',root/'data')
+            paths=[root/'data'/n for n in ['social-primary.json','social-engagement.json','social-hn.json']]
+            before=[p.read_bytes() for p in paths]
+            c=Collector(root,transport=Fake()); c.social(); report=c.finish()
+            if not partial:
+                self.assertEqual(report['updated'],[]); self.assertEqual(before,[p.read_bytes() for p in paths])
+            else:
+                self.assertEqual(len(report['updated']),1)
+                result=load(root,'data/social-engagement.json')
+                self.assertEqual(result['primary_records'][1:],baseline['primary_records'][1:])
+                self.assertTrue(report['warnings'])
 
 if __name__=='__main__': unittest.main()

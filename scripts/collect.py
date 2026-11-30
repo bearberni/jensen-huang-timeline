@@ -97,7 +97,10 @@ class Collector:
     def warning(self,source,message): self.report['warnings'].append({'source':source,'message':message})
     def candidate(self,kind,url,payload):
         item={'kind':kind,'url':url,'payload':payload,'status':'needs_human_review'}
-        item['id']=digest(item); item['discovered_at']=now(); self.report['candidates'].append(item)
+        # Dedupe the substantive change, not a new fetch timestamp or RSS envelope.
+        stable={k:v for k,v in payload.items() if k not in ('captured_at','response_sha256','response','feed','required_review')}
+        item['id']=digest({'kind':kind,'url':canonical(url),'payload':stable})
+        item['discovered_at']=now(); self.report['candidates'].append(item)
     def fetch_many(self,urls):
         def one(url):
             try: return url,self.transport.get(url),None

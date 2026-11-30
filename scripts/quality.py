@@ -57,6 +57,12 @@ def editorial(data):
             for s in d['sources']: result['source:'+s['id']]=s
             for i,e in enumerate(d['documents']): result[f'document:{i}']=e
         else: result[filename]=d
+    for p in data.get('social-primary.json',{}).get('posts',[]):
+        obj={k:v for k,v in p.items() if k not in ('metrics','metric_fields','captured_at','captured_at_beijing','source')}
+        obj['source']={k:v for k,v in p['source'].items() if k not in ('response_sha256','raw_file')}
+        result['post:'+p['id']]=obj
+    for p in data.get('social-hn.json',{}).get('selected_threads',[]):
+        result['hn:'+str(p['id'])]={k:v for k,v in p.items() if k not in ('score','comment_count','captured_at_utc','raw_file','response_sha256')}
     return result
 
 class Audit:
@@ -108,6 +114,7 @@ class Audit:
         except (ValueError,TypeError,KeyError): self.check(False,'TIME001',loc,'缺失或无时区的时间')
     def social(self,data):
         s=data['social-engagement.json']; posts={p['id']:p for p in data['social-primary.json']['posts']}
+        baseline=load(self.root,'data/automation/baseline.json')
         ids=[p['id'] for p in s['primary_records']]
         self.check(len(ids)==len(set(ids)),'METRIC001','primary_records','原帖ID重复')
         captures=[]
@@ -140,7 +147,10 @@ class Audit:
                     self.check(str(obj.get('id_str'))==p['id'],'METRIC002',loc,'响应中的实际对象ID不符')
                     for k,m in p['metrics'].items():
                         if m['value'] is not None: self.check(obj.get(m['field'])==m['value'],'RAW003',loc+'/'+k,'指标不能由原始响应复算')
-            else: self.add('RAW004','warning',loc,'基线快照保留哈希但未随库提供原始响应','沿用历史审核；下次有效采集保存响应，不能声称已复算旧快照')
+            else:
+                original=baseline.get('snapshots',{}).get(p['id'])
+                self.check(original==digest({'metrics':p['metrics'],'captured_at':p['captured_at'],'response_sha256':src['response_sha256']}),'RAW001',loc,'新增或变化的快照缺少原始响应')
+                self.add('RAW004','warning',loc,'基线快照保留哈希但未随库提供原始响应','沿用历史审核；下次有效采集保存响应，不能声称已复算旧快照')
         try:
             self.check(stamp(s['primary_window']['start'])==min(map(stamp,captures)) and stamp(s['primary_window']['end'])==max(map(stamp,captures)),'TIME004','primary_window','整体时间范围与逐帖时间不符')
         except (ValueError,TypeError): self.check(False,'TIME001','primary_window','非法采集区间')
@@ -168,7 +178,9 @@ class Audit:
             for anchor in baseline['anchors'][name]: self.check(anchor in p.ids,'ANCHOR001',name+'#'+anchor,'历史锚点丢失')
             for url in p.links+p.assets:
                 q=urlsplit(url)
-                if q.scheme or q.netloc: continue
+                if q.scheme or q.netloc:
+                    if url in p.links: self.url(url,name+':'+url)
+                    continue
                 path=unquote(q.path) or name
                 target=self.root/path
                 self.check(target.is_file(),'ASSET001',name+':'+url,'本地引用目标不存在')
