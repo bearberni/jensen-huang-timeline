@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     outputs:
       collect: ${{ steps.mode.outputs.collect }}
@@ -114,7 +114,7 @@ jobs:
   publish:
     if: github.ref == 'refs/heads/gh-pages' && github.event_name != 'pull_request' && (needs.check.outputs.collect != 'true' || needs.check.outputs.changed == 'true')
     needs: check
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       contents: write
@@ -155,7 +155,7 @@ jobs:
   review:
     if: github.ref == 'refs/heads/gh-pages' && needs.check.outputs.collect == 'true'
     needs: check
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       contents: write
