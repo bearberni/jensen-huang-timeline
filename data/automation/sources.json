@@ -1,0 +1,65 @@
+{
+  "feeds": [
+    {
+      "name": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/releases.xml",
+      "format": "rss",
+      "kind": "official",
+      "keywords": [
+        "Megaspeed",
+        "\\binvestigat",
+        "\\breinstat",
+        "\\bresign",
+        "\\bexport control",
+        "\\bboard of directors",
+        "national security",
+        "oversight"
+      ]
+    },
+    {
+      "name": "DOJ",
+      "url": "https://www.justice.gov/news/rss?type=press_release",
+      "format": "rss",
+      "kind": "official",
+      "keywords": [
+        "Nvidia",
+        "Megaspeed",
+        "Jensen Huang"
+      ]
+    },
+    {
+      "name": "Federal Register",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50",
+      "format": "federal_register",
+      "kind": "official",
+      "keywords": [
+        "Megaspeed",
+        "Nvidia"
+      ]
+    },
+    {
+      "name": "News discovery",
+      "url": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "format": "rss",
+      "kind": "discovery_only",
+      "keywords": [
+        "Megaspeed",
+        "\\binvestigat",
+        "\\breinstat",
+        "\\bresign",
+        "\\bexport control",
+        "\\bboard of directors",
+        "national security",
+        "oversight"
+      ]
+    }
+  ],
+  "watch_urls": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/",
+    "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia",
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  ]
+}

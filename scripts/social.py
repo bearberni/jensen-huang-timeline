@@ -118,8 +118,10 @@ def _date(iso, seconds=False):
 def _metrics(p, compact=False):
     m = p['metrics']
     discussion = '回复' if p['metric_fields']['conversation_count'] == 'reply_count' else '讨论'
-    out = f'<div class="post-metrics" aria-label="标注时刻的互动数据"><span><b>{_number(m["likes"])}</b> 赞</span>'
-    if not compact:
+    out = '<div class="post-metrics" aria-label="标注时刻的互动数据">'
+    if m.get('likes') is not None:
+        out += f'<span><b>{_number(m["likes"])}</b> 赞</span>'
+    if not compact and m.get('conversation_count') is not None:
         out += f'<span><b>{_number(m["conversation_count"])}</b> {discussion}</span>'
     if m.get('reposts') is not None and not compact:
         out += f'<span><b>{_number(m["reposts"])}</b> 转帖</span>'
@@ -175,7 +177,7 @@ def _primary_chart(data, posts, short):
         total = len(records)
         limit = 6 if short else 8
         historical = metric == 'views'
-        axis = _metric_axis(records[0]['metrics'][metric]['value'])
+        axis = _metric_axis(records[0]['metrics'][metric]['value']) if records else 1
         timing = '采集时点待核' if historical else comparison['primary_window']['label']
         status = f'{label}，{total} 条原帖，' + ('历史数据，T4，采集时点待核' if historical else timing)
         active = ' is-active' if metric == 'likes' else ''
@@ -258,9 +260,9 @@ def _hn_discussion(short):
     if not path.exists():
         return ''
     data=json.loads(path.read_text())
-    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>Hacker News 讨论</h3></div></div><p class="social-block-intro">11/29 22:04–22:05 北京时间</p><div class="hn-stories">'
+    out='<div class="social-block" id="social-hn-primary"><div class="social-block-head"><div><p class="social-kicker">HACKER NEWS · DISCUSSION</p><h3>Hacker News 讨论</h3></div></div><p class="social-block-intro">各讨论楼保留独立采集时间</p><div class="hn-stories">'
     for thread in data['selected_threads']:
-        out+=f'<article class="hn-story"><div class="hn-story-top"><span class="hn-mark" aria-hidden="true">Y</span><div><h4>{_external(thread["label"],thread["discussion_url"])}</h4><span>{_number(thread["score"])} 分 · {_number(thread["comment_count"])} 条评论</span></div></div>'
+        out+=f'<article class="hn-story"><div class="hn-story-top"><span class="hn-mark" aria-hidden="true">Y</span><div><h4>{_external(thread["label"],thread["discussion_url"])}</h4><span>{_number(thread["score"])} 分 · {_number(thread["comment_count"])} 条评论 · {_date(thread["captured_at_utc"])} 北京时间</span></div></div>'
         for c in thread['comments'][:1 if short else 2]:
             out+=f'<div class="hn-comment"><p class="hn-angle">{_e(c["angle"])}</p><p>{_e(c["summary_zh"])}</p><div class="hn-comment-by">{_external("@"+c["author"]+" · 原评论",c["permalink"])}<time datetime="{c["created_at_utc"]}">{_date(c["created_at_utc"])}</time></div></div>'
         out+='</article>'
@@ -287,7 +289,7 @@ def render_social(short=False):
     if not short:
         out+='<div class="social-block" id="social-more-posts"><div class="social-block-head"><div><p class="social-kicker">MORE PRIMARY VOICES</p><h3>更多行业表态与联署原帖</h3></div></div><div class="primary-post-grid more-posts">'+''.join(_post(posts[key],compact=True) for key in data['additional'])+'</div></div>'
     out+=_hn_discussion(short)
-    out+='<details class="social-method" id="social-source-method"><summary>数据与来源</summary><div class="social-method-content"><p>X 原站可能要求登录；长帖摘录限于可读取部分。</p><p>点赞、讨论和转帖来自 11/29 21:55–22:01 北京时间的原平台记录，覆盖 23 条原帖。讨论量可得 19 条，转帖量可得 4 条；未返回的数值不计为零。四条关联原帖的回复数另列，不与讨论数混排。</p><p>阅读量来自 16 条历史记录，记为 T4：采集标签同时出现 11/16 19:31 UTC 与 11/26 12:54 UTC，前者却包含 11/23 之后的帖子，因此无法确认统一采集时点。阅读量视图中的点赞也来自同一份历史记录，未拼入 11/29 的数值。</p><p>原帖可确认账号的公开表态；帖内事实须另行举证。收录帖文和 HN 评论不代表全平台排名或整体立场。阅读量不是独立读者数；原帖、引用帖的互动分别统计，不合并计算人数或支持率。</p><p><a href="data/social-engagement.json" download>互动数据明细</a> · <a href="data/social-primary.json" download>原帖内容</a> · <a href="data/social-hn.json" download>HN 讨论与评论明细</a></p></div></details>'
+    out+='<details class="social-method" id="social-source-method"><summary>数据与来源</summary><div class="social-method-content"><p>X 原站可能要求登录；长帖摘录限于可读取部分。</p><p>点赞、讨论和转帖采用各原帖最近一次有效记录，逐帖采集时间见数据明细。未返回的数值不计为零；回复数另列，不与讨论数混排。</p><p>阅读量来自 16 条历史记录，记为 T4：采集标签同时出现 11/16 19:31 UTC 与 11/26 12:54 UTC，前者却包含 11/23 之后的帖子，因此无法确认统一采集时点。阅读量视图中的点赞也来自同一份历史记录，未拼入后续采集的数值。</p><p>原帖可确认账号的公开表态；帖内事实须另行举证。收录帖文和 HN 评论不代表全平台排名或整体立场。阅读量不是独立读者数；原帖、引用帖的互动分别统计，不合并计算人数或支持率。</p><p><a href="data/social-engagement.json" download>互动数据明细</a> · <a href="data/social-primary.json" download>原帖内容</a> · <a href="data/social-hn.json" download>HN 讨论与评论明细</a></p></div></details>'
     if short:
         out+='<p class="social-full-link"><a class="secondary-button" href="index.html#social-more-posts">继续读行业原帖与完整社交档案</a></p>'
     else:

@@ -1,0 +1,2375 @@
+{
+  "schema_version": 1,
+  "metric_definitions": {
+    "views": "X post view count, not unique readers",
+    "likes": "favorite_count",
+    "discussions": "conversation_count; excludes reply_count-only objects",
+    "replies": "reply_count, displayed alongside its own post",
+    "reposts": "retweet_count"
+  },
+  "primary_window": {
+    "start": "2026-11-29T13:55:11.896464+00:00",
+    "end": "2026-11-29T14:01:50.459009+00:00",
+    "label": "11/29 21:55–22:01 北京时间"
+  },
+  "primary_records": [
+    {
+      "key": "musk-petition",
+      "id": "2121345211959804234",
+      "platform": "X",
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": "Musk：我也在签署复职请愿",
+      "summary": "回复 Yun-Ta Tsai 关于员工支持的帖子时，Musk 明确表示自己也在签署一份要求黄仁勋复职的请愿。",
+      "posted_at": "2026-11-13T20:51:25.000Z",
+      "captured_at": "2026-11-29T13:55:11.956989+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.956989+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 228708,
+          "raw_value": 228708,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 7476,
+          "raw_value": 7476,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121345211959804234&lang=en&token=554eholwres",
+        "object_path": "$",
+        "response_sha256": "7656456967ddcc5b3b4a01c945cfa480228e4d69c5cb2774ba0d1172160f6df7",
+        "repository_record": "data/social-primary.json#/posts/0"
+      }
+    },
+    {
+      "key": "musk-return",
+      "id": "2124942828274925651",
+      "platform": "X",
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": "Musk 引用总部视频回应回归",
+      "summary": "Musk 引用 Gavin Baker 发布的视频，称自己认识的 NVIDIA 员工都希望黄仁勋回来。",
+      "posted_at": "2026-11-23T19:07:04.000Z",
+      "captured_at": "2026-11-29T13:55:11.970836+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.970836+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 201040,
+          "raw_value": 201040,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6108,
+          "raw_value": 6108,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124942828274925651&lang=en&token=55fpde5fa4g",
+        "object_path": "$",
+        "response_sha256": "cc67e9f229b5b68e0b81280ea40ebb380d3e7b4f2e61e97503e0b73a7f7770b5",
+        "repository_record": "data/social-primary.json#/posts/1"
+      }
+    },
+    {
+      "key": "musk-jensen",
+      "id": "2121118775210868871",
+      "platform": "X",
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": "Musk 引用 a16z 视频，只写“Jensen”",
+      "summary": "这条引用帖只写“Jensen”，没有说明签署请愿。",
+      "posted_at": "2026-11-13T05:51:39.000Z",
+      "captured_at": "2026-11-29T13:55:11.967704+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.967704+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 152512,
+          "raw_value": 152512,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6214,
+          "raw_value": 6214,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121118775210868871&lang=en&token=553ovqu2kt",
+        "object_path": "$",
+        "response_sha256": "7f5d071b12d2c5b257d2c2d400318b67d554577a4730f01d0e2995eb4406d511",
+        "repository_record": "data/social-primary.json#/posts/2"
+      }
+    },
+    {
+      "key": "jensen-letter",
+      "id": "2122726005219737649",
+      "platform": "X",
+      "author": "Jensen Huang",
+      "handle": "@JensenHuang",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": "黄仁勋：感谢朋友、同行与陌生人的支持",
+      "summary": "黄仁勋在本人长帖开头感谢过去一周来自朋友、业界同仁和陌生人的支持。",
+      "posted_at": "2026-11-17T16:18:12.000Z",
+      "captured_at": "2026-11-29T13:55:11.896464+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.896464+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 1186742,
+          "raw_value": 1186742,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 65229,
+          "raw_value": 65229,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2122726005219737649&lang=en&token=558qnl7an6q",
+        "object_path": "$",
+        "response_sha256": "03479327d75a03723c8b021027d0a173a1056e9b15b1d7d3b67ddc0676291766",
+        "repository_record": "data/social-primary.json#/posts/3"
+      }
+    },
+    {
+      "key": "nvidia-return",
+      "id": "2124865060397019480",
+      "platform": "X",
+      "author": "NVIDIA Newsroom",
+      "handle": "@nvidianewsroom",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": "NVIDIA：董事会宣布恢复三项职务",
+      "summary": "官方账号宣布黄仁勋恢复总裁、CEO 和董事职务，并直接链接公司完整公告。",
+      "posted_at": "2026-11-23T13:58:03.000Z",
+      "captured_at": "2026-11-29T13:55:11.896719+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.896719+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 368408,
+          "raw_value": 368408,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 14764,
+          "raw_value": 14764,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124865060397019480&lang=en&token=55fgkre1uy8",
+        "object_path": "$",
+        "response_sha256": "2b4fcebce53982dae3170cdc2c68bc7b21e347650fc5fa8721b2876c6f1eb958",
+        "repository_record": "data/social-primary.json#/posts/4"
+      }
+    },
+    {
+      "key": "nvidia-transition",
+      "id": "2120876571829662014",
+      "platform": "X",
+      "author": "NVIDIA Newsroom",
+      "handle": "@nvidianewsroom",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": "NVIDIA：发布 CEO 交接公告",
+      "summary": "NVIDIA Newsroom发布CEO交接公告入口。链接原文宣布黄仁勋辞任，并由Colette Kress担任临时CEO。",
+      "posted_at": "2026-11-12T13:49:13.000Z",
+      "captured_at": "2026-11-29T13:56:16.596284+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:16.596284+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 76512,
+          "raw_value": 76512,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 8576,
+          "raw_value": 8576,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2120876571829662014&lang=en&token=552xhm2xfvm",
+        "object_path": "$",
+        "response_sha256": "f7a7c371fc8bdccfa394aa8e22de7d7952ade523a7c21841edde7fbcac3b143e",
+        "repository_record": "data/social-primary.json#/posts/5"
+      }
+    },
+    {
+      "key": "catanzaro-clarification",
+      "id": "2121324405112635467",
+      "platform": "X",
+      "author": "Bryan Catanzaro",
+      "handle": "@ctnzr",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": "Catanzaro：流传的这封信是假的",
+      "summary": "Catanzaro 称流传的这封联名信明显是假的，并表示即使它是真的，自己也不会签署。",
+      "posted_at": "2026-11-13T19:28:45.000Z",
+      "captured_at": "2026-11-29T13:56:16.592840+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:16.592840+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 2148,
+          "raw_value": 2148,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2457,
+          "raw_value": 2457,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121324405112635467&lang=en&token=554c4yv23zo",
+        "object_path": "$",
+        "response_sha256": "f3a69b46262122e7c73e43d814423cafa7d5460d8673ba58787eee5a7e81246a",
+        "repository_record": "data/social-primary.json#/posts/6"
+      }
+    },
+    {
+      "key": "dai-leave",
+      "id": "2121804561996448005",
+      "platform": "X",
+      "author": "Darrell Dai",
+      "handle": "@darrell_dai",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": "宣布决定离开",
+      "summary": "Darrell Dai直接宣布决定离开NVIDIA，并以机器人工程师身份解释对黄仁勋的认同。",
+      "posted_at": "2026-11-15T03:16:43.000Z",
+      "captured_at": "2026-11-29T13:55:41.683983+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:41.683983+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 134032,
+          "raw_value": 134032,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 4053,
+          "raw_value": 4053,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121804561996448005&lang=en&token=555ufxg51lq",
+        "object_path": "$",
+        "response_sha256": "7461a3f2353b83aed499cd9ece0253c2bd02eb98ce59275ac8f345775615caaa",
+        "repository_record": "data/social-primary.json#/posts/7"
+      }
+    },
+    {
+      "key": "dai-lastday",
+      "id": "2124009669102551357",
+      "platform": "X",
+      "author": "Darrell Dai",
+      "handle": "@darrell_dai",
+      "url": "https://x.com/darrell_dai/status/2124009669102551357",
+      "title": "自述已办理离职",
+      "summary": "Dai 自述前一天是最后工作日，已交还设备、工牌并签署文件。",
+      "posted_at": "2026-11-21T05:19:01.000Z",
+      "captured_at": "2026-11-29T13:55:46.228223+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:46.228223+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 5641,
+          "raw_value": 5641,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 275,
+          "raw_value": 275,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124009669102551357&lang=en&token=55cru152vzq",
+        "object_path": "$",
+        "response_sha256": "336bb590b04171a4cfbf591b9e02375958c1e69847e8457f06fb074a266ce4aa",
+        "repository_record": "data/social-primary.json#/posts/8"
+      }
+    },
+    {
+      "key": "dai-reflect",
+      "id": "2124888806168080611",
+      "platform": "X",
+      "author": "Darrell Dai",
+      "handle": "@darrell_dai",
+      "url": "https://x.com/darrell_dai/status/2124888806168080611",
+      "title": "欢迎复职，反思行动过快",
+      "summary": "Dai 欢迎黄仁勋回归，承认自己可能行动太快，表示暂时不想仓促作另一个重大决定。",
+      "posted_at": "2026-11-23T15:32:24.000Z",
+      "captured_at": "2026-11-29T13:55:41.685083+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:41.685083+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 6765,
+          "raw_value": 6765,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 558,
+          "raw_value": 558,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124888806168080611&lang=en&token=55fj9fwmrpv",
+        "object_path": "$",
+        "response_sha256": "fd98c10bc0e3e80dd91189e6c7dc8bf46bdff123778daa2a9933f0154cf231d4",
+        "repository_record": "data/social-primary.json#/posts/9"
+      }
+    },
+    {
+      "key": "altman-return",
+      "id": "2124887162206495228",
+      "platform": "X",
+      "author": "Sam Altman",
+      "handle": "@sama",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": "Altman 用“Jensen!”回应复职",
+      "summary": "复职当天发出一句简短回应；原帖没有进一步说明调查或政策立场。",
+      "posted_at": "2026-11-23T15:25:52.000Z",
+      "captured_at": "2026-11-29T13:55:52.294440+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:52.294440+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 93443,
+          "raw_value": 93443,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2270,
+          "raw_value": 2270,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124887162206495228&lang=en&token=55fj2qxzo77",
+        "object_path": "$",
+        "response_sha256": "28d688e3bfd6b0d7dbca46f86412d2080467f43cbacd352d972bebebf18441c4",
+        "repository_record": "data/social-primary.json#/posts/10"
+      }
+    },
+    {
+      "key": "cz-resignation",
+      "id": "2120888881717612576",
+      "platform": "X",
+      "author": "CZ 🔶 BNB",
+      "handle": "@cz_binance",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": "CZ：让黄仁勋辞职是错误",
+      "summary": "CZ明确认为让黄仁勋辞职是NVIDIA的错误。",
+      "posted_at": "2026-11-12T14:38:08.000Z",
+      "captured_at": "2026-11-29T13:55:52.344208+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:52.344208+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 93171,
+          "raw_value": 93171,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 5340,
+          "raw_value": 5340,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2120888881717612576&lang=en&token=552yvqe4x0m",
+        "object_path": "$",
+        "response_sha256": "9c10006b0e1c558f2327c70b2584e6962c760e7b2e2af19fbcf33b584152be74",
+        "repository_record": "data/social-primary.json#/posts/11"
+      }
+    },
+    {
+      "key": "garry-petition",
+      "id": "2121462697787342932",
+      "platform": "X",
+      "author": "Garry Tan",
+      "handle": "@garrytan",
+      "url": "https://x.com/garrytan/status/2121462697787342932",
+      "title": "Garry Tan：应有正当程序",
+      "summary": "Garry Tan要求正当程序，并明确写下自己已签署；帖中引用了@TheJensenLetter的公开信帖。",
+      "posted_at": "2026-11-14T04:38:16.000Z",
+      "captured_at": "2026-11-29T13:55:56.182172+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:56.182172+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 15076,
+          "raw_value": 15076,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 482,
+          "raw_value": 482,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121462697787342932&lang=en&token=554rs0zrn2p",
+        "object_path": "$",
+        "response_sha256": "d39e87655b3e1023e1609e0d8f283801a2ef272a75150aefe1f7106481cc23cf",
+        "repository_record": "data/social-primary.json#/posts/12"
+      }
+    },
+    {
+      "key": "tobi-founder",
+      "id": "2121001100166001049",
+      "platform": "X",
+      "author": "tobi lutke",
+      "handle": "@tobi",
+      "url": "https://x.com/tobi/status/2121001100166001049",
+      "title": "Tobi：创始人难以替代",
+      "summary": "Tobi在回复一条关于接班安排的评论时，强调像黄仁勋这样的创始人无法被简单替代。",
+      "posted_at": "2026-11-12T22:04:03.000Z",
+      "captured_at": "2026-11-29T13:56:00.078446+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:00.078446+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 14872,
+          "raw_value": 14872,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 297,
+          "raw_value": 297,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121001100166001049&lang=en&token=553bkmpryfu",
+        "object_path": "$",
+        "response_sha256": "b5c0b10c90a9c71ebb2752da48ff7629e865cd97e2796f67f3229c9ca9fbbc9c",
+        "repository_record": "data/social-primary.json#/posts/13"
+      }
+    },
+    {
+      "key": "sweeney-innovation",
+      "id": "2120887322312921465",
+      "platform": "X",
+      "author": "Tim Sweeney",
+      "handle": "@TimSweeneyEpic",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": "Sweeney：强调创新与开发者生态",
+      "summary": "Tim Sweeney对离任表示遗憾，赞扬黄仁勋让企业在规模扩大后仍保持创新及广泛可用性。该帖引用自己2024年赞扬NVIDIA开发者生态的旧帖。",
+      "posted_at": "2026-11-12T14:31:56.000Z",
+      "captured_at": "2026-11-29T13:56:03.853177+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:03.853177+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 15358,
+          "raw_value": 15358,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 893,
+          "raw_value": 893,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2120887322312921465&lang=en&token=552ypdto96d",
+        "object_path": "$",
+        "response_sha256": "8d9d7137b19832923b5ad361c251201c6993611675fd407b4afce64847827ac4",
+        "repository_record": "data/social-primary.json#/posts/14"
+      }
+    },
+    {
+      "key": "blake-letter",
+      "id": "2121434378542931983",
+      "platform": "X",
+      "author": "Blake Scholl 🛫",
+      "handle": "@bscholl",
+      "url": "https://x.com/bscholl/status/2121434378542931983",
+      "title": "Blake Scholl：读过公开信，明确支持",
+      "summary": "Scholl 表示仔细读过这封信并支持，原帖附有联署网站链接。",
+      "posted_at": "2026-11-14T02:45:44.000Z",
+      "captured_at": "2026-11-29T13:56:04.803979+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:04.803979+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 1067,
+          "raw_value": 1067,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 23,
+          "raw_value": 23,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121434378542931983&lang=en&token=554okq4hav7",
+        "object_path": "$",
+        "response_sha256": "df013f28378c1e429505ea6367c0eae6c124a4a74d2b9252174348e2195ebe0c",
+        "repository_record": "data/social-primary.json#/posts/15"
+      }
+    },
+    {
+      "key": "amjad-letter",
+      "id": "2121377395244749097",
+      "platform": "X",
+      "author": "Amjad Masad",
+      "handle": "@amasad",
+      "url": "https://x.com/amasad/status/2121377395244749097",
+      "title": "Amjad Masad：邀请读者阅读并考虑签署",
+      "summary": "Masad 转发 Stand with Jensen 公开信入口，邀请读者考虑加入。",
+      "posted_at": "2026-11-13T22:59:18.000Z",
+      "captured_at": "2026-11-29T13:56:07.012696+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:07.012696+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 3666,
+          "raw_value": 3666,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 142,
+          "raw_value": 142,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121377395244749097&lang=en&token=554i4puglrw",
+        "object_path": "$",
+        "response_sha256": "23938bd5dbd76ea0155b50bd48c096d76baba6ecf6d9df47691335012016224c",
+        "repository_record": "data/social-primary.json#/posts/16"
+      }
+    },
+    {
+      "key": "xu-signature",
+      "id": "2121466588201451641",
+      "platform": "X",
+      "author": "Tianyin Xu",
+      "handle": "@tianyin_xu",
+      "url": "https://x.com/tianyin_xu/status/2121466588201451641",
+      "title": "Tianyin Xu：公开表示已签署",
+      "summary": "Xu 明确写出已签署公开信，并附联署链接；他说来自科技和 AI 从业者的支持令人感动。",
+      "posted_at": "2026-11-14T04:53:44.000Z",
+      "captured_at": "2026-11-29T13:56:10.949193+00:00",
+      "captured_at_beijing": "2026-11-29T21:56:10.949193+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 70,
+          "raw_value": 70,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2,
+          "raw_value": 2,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121466588201451641&lang=en&token=554s7v872lb",
+        "object_path": "$",
+        "response_sha256": "8b94e86a9f89b92a294f085631dc65f966be37161f8e92dfcb775b9aa9c58beb",
+        "repository_record": "data/social-primary.json#/posts/17"
+      }
+    },
+    {
+      "key": "khanna-accountability",
+      "id": "2124939751316947075",
+      "platform": "X",
+      "author": "Ro Khanna",
+      "handle": "@RoKhanna",
+      "url": "https://x.com/RoKhanna/status/2124939751316947075",
+      "title": "Ro Khanna：规则应一视同仁",
+      "summary": "Khanna 主张同等问责，反对为了维护股价而免除富有和有权势者的出口管制责任。",
+      "posted_at": "2026-11-23T18:54:50.000Z",
+      "captured_at": "2026-11-29T14:01:50.459009+00:00",
+      "captured_at_beijing": "2026-11-29T22:01:50.459009+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 1237,
+          "raw_value": 1237,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 669,
+          "raw_value": 669,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124939751316947075&lang=en&token=55fp0v5c1xd",
+        "object_path": "$",
+        "response_sha256": "967e7be418ecc1fdde4ed7b82921be4bdd36f795665ac52f6fe03465be7347e3",
+        "repository_record": "data/social-primary.json#/posts/18"
+      }
+    },
+    {
+      "key": "gavin-video",
+      "id": "2124940234932596890",
+      "platform": "X",
+      "author": "Gavin Baker",
+      "handle": "@GavinSBaker",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": "Gavin Baker 发布总部欢迎视频",
+      "summary": "Gavin 将视频描述为黄仁勋返回总部的场景；随后被 Musk 引用。",
+      "posted_at": "2026-11-23T18:56:46.000Z",
+      "captured_at": "2026-11-29T13:55:11.970836+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.970836+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 44845,
+          "raw_value": 44845,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 1495,
+          "raw_value": 1495,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 4478,
+          "raw_value": 4478,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2124942828274925651&lang=en&token=55fpde5fa4g",
+        "object_path": "$.quoted_tweet",
+        "response_sha256": "cc67e9f229b5b68e0b81280ea40ebb380d3e7b4f2e61e97503e0b73a7f7770b5",
+        "repository_record": "data/social-primary.json#/posts/19"
+      }
+    },
+    {
+      "key": "a16z-video",
+      "id": "2121018724262293539",
+      "platform": "X",
+      "author": "a16z",
+      "handle": "@a16z",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": "a16z 发布黄仁勋相关视频",
+      "summary": "a16z 发布一段视频；Musk 引用时只写下“Jensen”。",
+      "posted_at": "2026-11-12T23:14:05.000Z",
+      "captured_at": "2026-11-29T13:55:11.967704+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.967704+08:00",
+      "grade": "T1",
+      "metric_grade_scope": "原平台返回该对象的计数快照；不证明帖内事实。",
+      "metrics": {
+        "likes": {
+          "value": 23376,
+          "raw_value": 23376,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 430,
+          "raw_value": 430,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 2638,
+          "raw_value": 2638,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121118775210868871&lang=en&token=553ovqu2kt",
+        "object_path": "$.quoted_tweet",
+        "response_sha256": "7f5d071b12d2c5b257d2c2d400318b67d554577a4730f01d0e2995eb4406d511",
+        "repository_record": "data/social-primary.json#/posts/20"
+      }
+    },
+    {
+      "key": "tsai-employee-action",
+      "id": "2121242163644412202",
+      "platform": "X",
+      "author": "Yun-Ta Tsai",
+      "handle": "@yunta_tsai",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "posted_at": "2026-11-13T14:01:57.000Z",
+      "posted_at_beijing": "2026-11-13T22:01:57+08:00",
+      "captured_at": "2026-11-29T13:55:11.956989+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:11.956989+08:00",
+      "grade": "T1",
+      "title": "Tsai：以员工行动争取回归",
+      "short_title": "呼吁员工行动",
+      "quote": "Good GPU engineers are very hard to find",
+      "summary": "Tsai 建议希望黄仁勋回归的员工通过离职表达支持，并强调 GPU 工程师的稀缺性。Musk 随后在这条帖子下回复，称自己也在签署复职请愿。",
+      "text_complete": false,
+      "context": "Musk 请愿表态所回复的原帖；已取得的正文结尾有截断。",
+      "topic": "员工行动",
+      "metrics": {
+        "likes": {
+          "value": 19877,
+          "raw_value": 19877,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 315,
+          "raw_value": 315,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 1272,
+          "raw_value": 1272,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121345211959804234&lang=en&token=554eholwres",
+        "object_path": "$.parent",
+        "response_sha256": "7656456967ddcc5b3b4a01c945cfa480228e4d69c5cb2774ba0d1172160f6df7"
+      },
+      "context_primary_key": "musk-petition",
+      "evidence_scope": "仅确认该原帖对象的公开表态与平台返回计数；帖内其他事实主张另行判断。"
+    },
+    {
+      "key": "open-letter-petition",
+      "id": "2121339322385440842",
+      "platform": "X",
+      "author": "Stand With Jensen",
+      "handle": "@TheJensenLetter",
+      "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+      "posted_at": "2026-11-13T20:28:01.000Z",
+      "posted_at_beijing": "2026-11-14T04:28:01+08:00",
+      "captured_at": "2026-11-29T13:55:56.182172+00:00",
+      "captured_at_beijing": "2026-11-29T21:55:56.182172+08:00",
+      "grade": "T1",
+      "title": "公开信账号：要求公正程序并动员签署",
+      "short_title": "公开信动员",
+      "quote": "I signed this open letter to stand with Jensen",
+      "summary": "@TheJensenLetter 主张给予黄仁勋公正程序，称自己已签署支持公开信，并号召他人参与。Garry Tan 的签署表态直接引用了这条帖子。",
+      "text_complete": true,
+      "context": "Garry Tan 表态所引用的公开信动员帖；账号自述签署不等于网站名单已逐人核验。",
+      "topic": "联署动员",
+      "metrics": {
+        "likes": {
+          "value": 4739,
+          "raw_value": 4739,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 294,
+          "raw_value": 294,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 684,
+          "raw_value": 684,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "source": {
+        "url": "https://cdn.syndication.twimg.com/tweet-result?id=2121462697787342932&lang=en&token=554rs0zrn2p",
+        "object_path": "$.quoted_tweet",
+        "response_sha256": "d39e87655b3e1023e1609e0d8f283801a2ef272a75150aefe1f7106481cc23cf"
+      },
+      "context_primary_key": "garry-petition",
+      "evidence_scope": "仅确认该原帖对象的公开表态与平台返回计数；帖内其他事实主张另行判断。"
+    }
+  ],
+  "historical_records": [
+    {
+      "key": "jensen-letter",
+      "id": "2122726005219737649",
+      "platform": "X",
+      "author": "Jensen Huang",
+      "handle": "@JensenHuang",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": "黄仁勋：感谢朋友、同行与陌生人的支持",
+      "excerpt": "Over the past week, I’ve been overwhelmed by the love and support of friends, in",
+      "summary": "黄仁勋在本人长帖开头感谢过去一周来自朋友、业界同仁和陌生人的支持。",
+      "posted_at": "2026-11-17T16:18:12.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "jensen-letter",
+      "metrics": {
+        "likes": {
+          "value": 1186598,
+          "raw_value": 1186598,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 61855704,
+          "raw_value": 61855704,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/0",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "nvidia-return",
+      "id": "2124865060397019480",
+      "platform": "X",
+      "author": "NVIDIA Newsroom",
+      "handle": "@nvidianewsroom",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": "NVIDIA：董事会宣布恢复三项职务",
+      "excerpt": "NVIDIA Board reinstates Jensen Huang as President, CEO and Board Director. Read",
+      "summary": "官方账号宣布黄仁勋恢复总裁、CEO 和董事职务，并直接链接公司完整公告。",
+      "posted_at": "2026-11-23T13:58:03.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "nvidia-return",
+      "metrics": {
+        "likes": {
+          "value": 368518,
+          "raw_value": 368518,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 36111854,
+          "raw_value": 36111854,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/1",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "archived-2120920124202836076",
+      "id": "2120920124202836076",
+      "platform": "X",
+      "author": "President-Elect Toguro",
+      "handle": "@PresidentToguro",
+      "url": "https://x.com/PresidentToguro/status/2120920124202836076",
+      "title": "评论婚外关系报道",
+      "excerpt": "His wife, his spy and his mistress all look different. He was canceled for lovin",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 233381,
+          "raw_value": 233381,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 2924638,
+          "raw_value": 2924638,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/2",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2124885398966972457",
+      "id": "2124885398966972457",
+      "platform": "X",
+      "author": "vids that go hard",
+      "handle": "@vidsthatgohard",
+      "url": "https://x.com/vidsthatgohard/status/2124885398966972457",
+      "title": "围绕复职与争议的调侃",
+      "excerpt": "Had sex with 2 of his employees and a Chinese spy Still got his job back🐐",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 222382,
+          "raw_value": 222382,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 7299769,
+          "raw_value": 7299769,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/3",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "musk-return",
+      "id": "2124942828274925651",
+      "platform": "X",
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": "Musk 引用总部视频回应回归",
+      "excerpt": "Everyone I know at Nvidia wanted Jensen back and it shows",
+      "summary": "Musk 引用 Gavin Baker 发布的视频，称自己认识的 NVIDIA 员工都希望黄仁勋回来。",
+      "posted_at": "2026-11-23T19:07:04.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "musk-return",
+      "metrics": {
+        "likes": {
+          "value": 200970,
+          "raw_value": 200970,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 6784476,
+          "raw_value": 6784476,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/4",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "archived-2121353561749741657",
+      "id": "2121353561749741657",
+      "platform": "X",
+      "author": "Danny Manus",
+      "handle": "@DannyManus",
+      "url": "https://x.com/DannyManus/status/2121353561749741657",
+      "title": "评论辞任争议",
+      "excerpt": "You're tellin me in 24 hrs, the NVidia CEO steps down in a spy scandal, all of M",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 196650,
+          "raw_value": 196650,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 7041022,
+          "raw_value": 7041022,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/5",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2122370370447544710",
+      "id": "2122370370447544710",
+      "platform": "X",
+      "author": "evan loves worf",
+      "handle": "@esjesjesj",
+      "url": "https://x.com/esjesjesj/status/2122370370447544710",
+      "title": "讨论 CEO 人选",
+      "excerpt": "Fuck it make him NVIDIA ceo too",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 196087,
+          "raw_value": 196087,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 2078729,
+          "raw_value": 2078729,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/6",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2122392039363080444",
+      "id": "2122392039363080444",
+      "platform": "X",
+      "author": "Trung Phan",
+      "handle": "@TrungTPhan",
+      "url": "https://x.com/TrungTPhan/status/2122392039363080444",
+      "title": "关于接任人选的帖文",
+      "excerpt": "BREAKING: Robert Pattison has been selected by Nvidia’s board as the new CEO, ef",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 181787,
+          "raw_value": 181787,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 3188420,
+          "raw_value": 3188420,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/7",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "musk-jensen",
+      "id": "2121118775210868871",
+      "platform": "X",
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": "Musk 引用 a16z 视频，只写“Jensen”",
+      "excerpt": "Jensen",
+      "summary": "这条引用帖只写“Jensen”，没有说明签署请愿。",
+      "posted_at": "2026-11-13T05:51:39.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "musk-jensen",
+      "metrics": {
+        "likes": {
+          "value": 152621,
+          "raw_value": 152621,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 13137816,
+          "raw_value": 13137816,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/8",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "dai-leave",
+      "id": "2121804561996448005",
+      "platform": "X",
+      "author": "Darrell Dai",
+      "handle": "@darrell_dai",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": "宣布决定离开",
+      "excerpt": "I’ve decided to leave NVIDIA. There are a few things I want to say. As a roboti",
+      "summary": "Darrell Dai直接宣布决定离开NVIDIA，并以机器人工程师身份解释对黄仁勋的认同。",
+      "posted_at": "2026-11-15T03:16:43.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "dai-leave",
+      "metrics": {
+        "likes": {
+          "value": 134115,
+          "raw_value": 134115,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 7304933,
+          "raw_value": 7304933,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/9",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "archived-2119810356700975314",
+      "id": "2119810356700975314",
+      "platform": "X",
+      "author": "Sagar",
+      "handle": "@sagarcasm",
+      "url": "https://x.com/sagarcasm/status/2119810356700975314",
+      "title": "以双关评论股价与争议",
+      "excerpt": "Nvidia stock fell 12% because of election and another 10% because of erection",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 131787,
+          "raw_value": 131787,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 7006236,
+          "raw_value": 7006236,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/10",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2124926378110001553",
+      "id": "2124926378110001553",
+      "platform": "X",
+      "author": "🪦💰💀CIA Thug Isolation Analyst with 8 Kids💀💰🪦",
+      "handle": "@CiaKids",
+      "url": "https://x.com/CiaKids/status/2124926378110001553",
+      "title": "围绕事件的戏谑",
+      "excerpt": "Jensen pulled the oldest chinese trick in the book which is faking your death/de",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 103759,
+          "raw_value": 103759,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 1491610,
+          "raw_value": 1491610,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/11",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2119852386709876757",
+      "id": "2119852386709876757",
+      "platform": "X",
+      "author": "zhopamine",
+      "handle": "@zedchrmsm",
+      "url": "https://x.com/zedchrmsm/status/2119852386709876757",
+      "title": "关于 NVIDIA CEO 的简短帖",
+      "excerpt": "nvidia ceo:",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 94362,
+          "raw_value": 94362,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 923798,
+          "raw_value": 923798,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/12",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "archived-2121095893290230090",
+      "id": "2121095893290230090",
+      "platform": "X",
+      "author": "Bull Theory",
+      "handle": "@BullTheoryio",
+      "url": "https://x.com/BullTheoryio/status/2121095893290230090",
+      "title": "转述员工复职请愿",
+      "excerpt": "BREAKING: Over 1,600 Nvidia employees urge the board to reinstate Jensen Huang a",
+      "summary": null,
+      "posted_at": null,
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": null,
+      "metrics": {
+        "likes": {
+          "value": 93605,
+          "raw_value": 93605,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 2402482,
+          "raw_value": 2402482,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/13",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": false,
+        "body_verification": "archived_excerpt_only"
+      }
+    },
+    {
+      "key": "altman-return",
+      "id": "2124887162206495228",
+      "platform": "X",
+      "author": "Sam Altman",
+      "handle": "@sama",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": "Altman 用“Jensen!”回应复职",
+      "excerpt": "Jensen!",
+      "summary": "复职当天发出一句简短回应；原帖没有进一步说明调查或政策立场。",
+      "posted_at": "2026-11-23T15:25:52.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "altman-return",
+      "metrics": {
+        "likes": {
+          "value": 93446,
+          "raw_value": 93446,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 3821591,
+          "raw_value": 3821591,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/14",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    },
+    {
+      "key": "cz-resignation",
+      "id": "2120888881717612576",
+      "platform": "X",
+      "author": "CZ 🔶 BNB",
+      "handle": "@cz_binance",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": "CZ：让黄仁勋辞职是错误",
+      "excerpt": "It's a mistake for Nvidia to let Jensen resign.",
+      "summary": "CZ明确认为让黄仁勋辞职是NVIDIA的错误。",
+      "posted_at": "2026-11-12T14:38:08.000Z",
+      "captured_at": null,
+      "capture_status": "unverified_conflicting_archive_labels",
+      "reported_capture_labels": [
+        "11-16 19:31 UTC",
+        "2026-11-26 12:54 UTC"
+      ],
+      "grade": "T4",
+      "current_primary_key": "cz-resignation",
+      "metrics": {
+        "likes": {
+          "value": 93221,
+          "raw_value": 93221,
+          "unit": "count",
+          "field": "likes",
+          "status": "unverified_archived_snapshot"
+        },
+        "views": {
+          "value": 4159215,
+          "raw_value": 4159215,
+          "unit": "count",
+          "field": "views",
+          "status": "unverified_archived_snapshot"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_recorded"
+        }
+      },
+      "source": {
+        "repository_record": "data/social.json#/posts/15",
+        "archive_origin": "data/content.json: reactions_html / gossip_html",
+        "post_link_verified": true,
+        "body_verification": "verified_primary_current_id_match"
+      }
+    }
+  ],
+  "historical_limit": "T4: source table labels conflict (11-16 19:31 UTC versus 2026-11-26 12:54 UTC), and include posts published after the former label; no verified per-post capture timestamp. Historic likes and views remain together, separately from 11/29 counts.",
+  "selection_note": "23 selected and directly linked X objects; not a platform-wide popularity ranking. Historical views cover a different set of 16 posts."
+}

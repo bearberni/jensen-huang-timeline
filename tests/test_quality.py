@@ -1,0 +1,68 @@
+import copy, json, sys, tempfile, unittest
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from quality import Audit, ROOT, load, digest
+from collect import extract_x, metric_risks, Collector
+
+class GateTests(unittest.TestCase):
+    def setUp(self):
+        names=['social-engagement.json','social-primary.json','social-hn.json']
+        self.data={n:load(ROOT,'data/'+n) for n in names}
+    def codes(self):
+        a=Audit(); a.social(self.data); return {x['rule'] for x in a.findings if x['severity']=='error'}
+    def test_valid_current_data(self): self.assertEqual(self.codes(),set())
+    def test_wrong_object(self):
+        self.data['social-engagement.json']['primary_records'][0]['id']='123'; self.assertIn('METRIC002',self.codes())
+    def test_reply_is_not_discussion(self):
+        self.data['social-engagement.json']['primary_records'][0]['metrics']['discussions']['field']='reply_count'; self.assertIn('METRIC006',self.codes())
+    def test_capture_before_publication(self):
+        self.data['social-engagement.json']['primary_records'][0]['captured_at']='2020-01-01T00:00:00Z'; self.assertIn('TIME002',self.codes())
+    def test_timezone_conflict(self):
+        self.data['social-engagement.json']['primary_records'][0]['captured_at_beijing']='2026-01-01T00:00:00+08:00'; self.assertIn('TIME003',self.codes())
+    def test_historical_upgrade(self):
+        self.data['social-engagement.json']['historical_records'][0]['grade']='T1'; self.assertIn('HISTORY001',self.codes())
+    def test_card_chart_divergence(self):
+        self.data['social-primary.json']['posts'][0]['metrics']['likes']+=1; self.assertIn('SYNC002',self.codes())
+    def test_google_is_discovery_not_evidence(self):
+        a=Audit(); a.url('https://news.google.com/rss/articles/abc','sample'); self.assertEqual(a.findings[0]['rule'],'SOURCE003')
+    def test_html_faults(self):
+        import shutil
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            shutil.copytree(ROOT/'data',root/'data'); shutil.copytree(ROOT/'assets',root/'assets')
+            for name in ('index.html','tldr.html'): (root/name).write_bytes((ROOT/name).read_bytes())
+            p=root/'tldr.html'; text=p.read_text().replace('id="relation-board-huang"','id="removed-anchor"').replace('assets/site.css?v=','assets/site.css?v=bad')
+            text=text.replace('data-metric-value="','data-metric-value="9',1); p.write_text(text)
+            a=Audit(root); a.pages(self.data['social-engagement.json']); codes={f['rule'] for f in a.findings}
+            self.assertTrue({'ANCHOR001','HASH001','EDITION001','EDITION002'}<=codes)
+    def test_editorial_changes_require_review(self):
+        d={n:load(ROOT,'data/'+n) for n in ['content.json','summary.json','relationships.json','visuals.json']}
+        d['summary.json']['lead']='调查已全面免责'
+        a=Audit(); a.reviews(d); self.assertIn('REVIEW001',{f['rule'] for f in a.findings})
+
+class CollectionTests(unittest.TestCase):
+    def setUp(self):
+        self.p=load(ROOT,'data/social-engagement.json')['primary_records'][0]
+    def test_no_video_views(self):
+        obj={'id_str':self.p['id'],'user':{'screen_name':self.p['handle'][1:]},'created_at':self.p['posted_at'],'favorite_count':1,'video':{'viewCount':200}}
+        _,m=extract_x(self.p,{'body':json.dumps(obj),'captured_at':'2026-11-30T05:00:00+00:00'})
+        self.assertIsNone(m['views']['value']); self.assertIsNone(m['discussions']['value'])
+    def test_decreases_and_missing_are_quarantined(self):
+        old={'likes':{'value':50},'discussions':{'value':12}}
+        new={'likes':{'value':49},'discussions':{'value':None}}
+        self.assertEqual(len(metric_risks(old,new)),2)
+    def test_id_mismatch_rejected(self):
+        with self.assertRaises(ValueError): extract_x(self.p,{'body':'{"id_str":"1"}','captured_at':'2026-11-30T05:00:00Z'})
+    def test_total_failure_preserves_files(self):
+        import shutil
+        class Failing:
+            def get(self,url): raise OSError('offline fixture')
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); shutil.copytree(ROOT/'data',root/'data')
+            paths=[root/'data'/n for n in ['social-primary.json','social-engagement.json','social-hn.json']]
+            before=[p.read_bytes() for p in paths]
+            c=Collector(root,transport=Failing()); c.social(); report=c.finish()
+            self.assertEqual(before,[p.read_bytes() for p in paths]); self.assertEqual(report['updated'],[])
+            self.assertEqual(report['successful_checks'],0)
+
+if __name__=='__main__': unittest.main()
