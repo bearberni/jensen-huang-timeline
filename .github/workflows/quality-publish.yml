@@ -1,0 +1,181 @@
+name: Quality gate and daily update
+on:
+  push:
+    branches: [gh-pages]
+  pull_request:
+    branches: [gh-pages]
+  schedule:
+    # 08:17 Asia/Shanghai, off the busy top of the hour. GitHub may delay schedules.
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: 'Fetch current metrics and new-source candidates before checking'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      collect: ${{ steps.mode.outputs.collect }}
+      changed: ${{ steps.changed.outputs.changed }}
+      revision: ${{ steps.revision.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - id: mode
+        env:
+          COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
+        run: echo "collect=$COLLECT" >> "$GITHUB_OUTPUT"
+      - name: Restore collection cache
+        if: steps.mode.outputs.collect == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .cache/http
+          key: collection-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: collection-
+      - name: Restore reviewed discovery progress
+        if: steps.mode.outputs.collect == 'true'
+        run: |
+          if git show origin/automation/review:inbox/state.json > /tmp/discovery-state.json 2>/dev/null; then
+            cp /tmp/discovery-state.json data/automation/state.json
+          fi
+      - name: Baseline and regression tests
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/quality.py --output reports/before
+      - name: Daily incremental collection
+        if: steps.mode.outputs.collect == 'true'
+        run: python scripts/collect.py
+      - name: Build both editions and validate
+        run: |
+          python scripts/build.py
+          python scripts/quality.py
+      - name: Browser test dependencies
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium webkit
+      - name: Desktop and mobile interactions
+        run: npm run test:browser
+      - id: changed
+        name: Identify publishable changes
+        run: |
+          if git diff --quiet -- index.html tldr.html data/social-primary.json data/social-engagement.json data/social-hn.json; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Package the tested output
+        run: python scripts/package_site.py
+      - name: Preserve validated workspace changes
+        if: steps.mode.outputs.collect == 'true'
+        run: |
+          mkdir -p reports/validated
+          cp index.html tldr.html reports/validated/
+          cp -R data reports/validated/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-reports
+          path: reports/
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-failures
+          path: test-results/
+          retention-days: 14
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: site-dist
+      - name: Job summary
+        if: always()
+        run: |
+          test ! -f reports/quality.md || cat reports/quality.md >> "$GITHUB_STEP_SUMMARY"
+          test ! -f reports/collection.md || cat reports/collection.md >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    if: github.ref == 'refs/heads/gh-pages' && github.event_name != 'pull_request' && (needs.check.outputs.collect != 'true' || needs.check.outputs.changed == 'true')
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: quality-reports
+          path: downloaded
+      - name: Refuse a stale release
+        env:
+          VALIDATED_SHA: ${{ needs.check.outputs.revision }}
+        run: test "$(git rev-parse HEAD)" = "$VALIDATED_SHA"
+      - name: Commit only validated metric updates
+        if: needs.check.outputs.collect == 'true' && needs.check.outputs.changed == 'true'
+        run: |
+          cp downloaded/validated/index.html index.html
+          cp downloaded/validated/tldr.html tldr.html
+          cp downloaded/validated/data/social-*.json data/
+          mkdir -p data/automation/raw data/automation/snapshots
+          cp -R downloaded/validated/data/automation/raw/. data/automation/raw/ 2>/dev/null || true
+          cp -R downloaded/validated/data/automation/snapshots/. data/automation/snapshots/ 2>/dev/null || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html tldr.html data/social-primary.json data/social-engagement.json data/social-hn.json data/automation/raw data/automation/snapshots
+          git commit -m 'Update validated platform snapshots'
+          git push origin HEAD:gh-pages
+      - uses: actions/deploy-pages@v4
+        id: deployment
+  review:
+    if: github.ref == 'refs/heads/gh-pages' && needs.check.outputs.collect == 'true'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: quality-reports
+          path: downloaded
+      - name: Create or update isolated review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p reports
+          cp downloaded/candidates.json reports/candidates.json
+          cp downloaded/state.json reports/state.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python scripts/review_pr.py
