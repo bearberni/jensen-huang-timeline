@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "updated_at_utc": "2026-11-29T14:07:49.598207Z",
+  "title": "Hacker News：讨论中的具体分歧",
+  "method": {
+    "source": "Hacker News 官方 Firebase API",
+    "api_documentation": "https://github.com/HackerNews/API",
+    "score_definition": "HN 讨论楼分数，不是阅读人数或支持率。",
+    "comment_count_definition": "API descendants 字段：包含各级回复的评论总数。",
+    "snapshot_note": "分数和评论数为采集时快照，不代表事件当天数据。"
+  },
+  "selection_method": {
+    "threads": "从旧库 8 个已核实讨论楼中，选取辞职主楼、官方致员工信和员工请愿三项。",
+    "comments": "每楼选择两条内容具体、观点互补的顶层评论；属于编辑选文，不是随机抽样或意见占比。",
+    "comment_score_note": "API 未返回单条评论的分数；不以最高赞、点赞数或排名描述精选评论。"
+  },
+  "limitations": [
+    "8 个旧 ID 均与对应事件匹配；最后一条旧标题被截断，精简索引已使用官方完整标题。",
+    "当前分数与评论数采集于 2026-11-29；旧快照没有经核实的精确采集时间，不计算时间段增长率。",
+    "HN 评论是用户观点，不是事件事实核验，不能代表全体 HN 用户、NVIDIA 员工或公众。",
+    "评论者身份没有证明是 NVIDIA 员工；关于董事会知情范围、公司风险等内容属于评论者的判断。",
+    "涉及间谍、违法、泄密或芯片流向的说法在这里不构成事实认定；条件性支持保留原条件。",
+    "所选评论不附加未经 API 返回的点赞数，也不标为最高赞。"
+  ],
+  "selected_threads": [
+    {
+      "id": 50467087,
+      "title": "Jensen Huang resigns",
+      "label": "辞职主楼：声誉风险与创始人依赖",
+      "context_summary": "两条精选评论分别讨论高曝光 CEO 的声誉风险，以及英伟达对创始人的依赖。这些观点不能证明董事会实际决策原因。",
+      "discussion_url": "https://news.ycombinator.com/item?id=50467087",
+      "created_at_utc": "2026-11-12T13:52:29Z",
+      "captured_at_utc": "2026-11-29T14:04:42.343018+00:00",
+      "score": 4060,
+      "comment_count": 3493,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50467087.json",
+      "comments": [
+        {
+          "author": "irishloop",
+          "permalink": "https://news.ycombinator.com/item?id=50474166",
+          "excerpt": "I think a lot of people here seem to underestimate how much of a CEO's job is perception.",
+          "summary_zh": "将 CEO 的公众形象视为治理问题：即使事实仍待查，持续的报道与争议也会给董事会带来声誉管理压力。",
+          "angle": "声誉与治理",
+          "created_at_utc": "2026-11-12T20:57:39Z",
+          "captured_at_utc": "2026-11-29T14:05:02.771655+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50474166.json"
+        },
+        {
+          "author": "kphorn",
+          "permalink": "https://news.ycombinator.com/item?id=50467672",
+          "excerpt": "I think the real risk for the economy, the AI industry, and the US is that Nvidia becomes JUST another company.",
+          "summary_zh": "担忧失去创始人后，公司的资本、投资与产品销售循环可能改变；核心是关键人物依赖，而非支持或反对某项指控。",
+          "angle": "创始人依赖",
+          "created_at_utc": "2026-11-12T14:21:04Z",
+          "captured_at_utc": "2026-11-29T14:05:02.778571+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50467672.json"
+        }
+      ]
+    },
+    {
+      "id": 50418016,
+      "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
+      "label": "致员工信：道歉表达与职业问责",
+      "context_summary": "一条评论认可道歉明确承担责任，另一条批评讨论中为相关行为辩护。它们呈现具体分歧，不是随机样本或投票结果。",
+      "discussion_url": "https://news.ycombinator.com/item?id=50418016",
+      "created_at_utc": "2026-11-08T22:20:09Z",
+      "captured_at_utc": "2026-11-29T14:04:42.344329+00:00",
+      "score": 988,
+      "comment_count": 1294,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50418016.json",
+      "comments": [
+        {
+          "author": "Pentamerous",
+          "permalink": "https://news.ycombinator.com/item?id=50423282",
+          "excerpt": "an apology letter written from a business person in the name of the company that actually admits wrongdoing and has accountability.",
+          "summary_zh": "认可信件明确承认失误、承担责任的表达，认为它比将问题归咎于读者感受的套话更直接。",
+          "angle": "道歉表达",
+          "created_at_utc": "2026-11-09T09:39:22Z",
+          "captured_at_utc": "2026-11-29T14:05:02.780636+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50423282.json"
+        },
+        {
+          "author": "shock-value",
+          "permalink": "https://news.ycombinator.com/item?id=50418933",
+          "excerpt": "Incredibly sad and demoralizing to see the rationalizations and excuses people are making for this behavior in the comments here",
+          "summary_zh": "对讨论中为相关行为作辩护感到失望，并质疑是否会产生职业层面的后果。",
+          "angle": "行为与问责",
+          "created_at_utc": "2026-11-08T23:39:28Z",
+          "captured_at_utc": "2026-11-29T14:05:02.784308+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50418933.json"
+        }
+      ]
+    },
+    {
+      "id": 50477231,
+      "title": "Nvidia employees petition to bring back Jensen Huang",
+      "label": "员工请愿：有条件支持与董事会责任",
+      "context_summary": "一条评论以调查结果为前提支持复职，另一条强调董事会可能掌握更多信息及其受托责任。不能用它们推算员工或公众的复职支持率。",
+      "discussion_url": "https://news.ycombinator.com/item?id=50477231",
+      "created_at_utc": "2026-11-13T02:16:24Z",
+      "captured_at_utc": "2026-11-29T14:04:42.344871+00:00",
+      "score": 820,
+      "comment_count": 697,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50477231.json",
+      "comments": [
+        {
+          "author": "PsycorAI",
+          "permalink": "https://news.ycombinator.com/item?id=50479240",
+          "excerpt": "If the investigation finds he didn't divulge secrets or participate in moving chips to China I'd like to see him brought back",
+          "summary_zh": "表达有前提的复职支持：调查如未发现泄密或参与芯片流向中国，希望由团队与投资者推动回归。",
+          "angle": "有条件的复职支持",
+          "created_at_utc": "2026-11-13T06:36:53Z",
+          "captured_at_utc": "2026-11-29T14:05:07.882594+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50479240.json"
+        },
+        {
+          "author": "contemporary343",
+          "permalink": "https://news.ycombinator.com/item?id=50478425",
+          "excerpt": "Is it possible the board is now privy to details and information these employees may not know? Fiduciary duty does have a meaning.",
+          "summary_zh": "提醒支持请愿的人考虑董事会是否掌握更多信息，并强调董事会的受托责任不能被员工支持声量替代。",
+          "angle": "董事会信息与责任",
+          "created_at_utc": "2026-11-13T04:39:40Z",
+          "captured_at_utc": "2026-11-29T14:05:07.856354+00:00",
+          "official_api": "https://hacker-news.firebaseio.com/v0/item/50478425.json"
+        }
+      ]
+    }
+  ],
+  "verified_index": [
+    {
+      "id": 50467087,
+      "title": "Jensen Huang resigns",
+      "discussion_url": "https://news.ycombinator.com/item?id=50467087",
+      "created_at_utc": "2026-11-12T13:52:29Z",
+      "captured_at_utc": "2026-11-29T14:04:42.343018+00:00",
+      "score": 4060,
+      "comment_count": 3493,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50467087.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50459703,
+      "title": "Nvidia is preparing to oust Jensen Huang",
+      "discussion_url": "https://news.ycombinator.com/item?id=50459703",
+      "created_at_utc": "2026-11-11T22:31:06Z",
+      "captured_at_utc": "2026-11-29T14:04:42.343660+00:00",
+      "score": 1227,
+      "comment_count": 1646,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50459703.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50418016,
+      "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
+      "discussion_url": "https://news.ycombinator.com/item?id=50418016",
+      "created_at_utc": "2026-11-08T22:20:09Z",
+      "captured_at_utc": "2026-11-29T14:04:42.344329+00:00",
+      "score": 988,
+      "comment_count": 1294,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50418016.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50477231,
+      "title": "Nvidia employees petition to bring back Jensen Huang",
+      "discussion_url": "https://news.ycombinator.com/item?id=50477231",
+      "created_at_utc": "2026-11-13T02:16:24Z",
+      "captured_at_utc": "2026-11-29T14:04:42.344871+00:00",
+      "score": 820,
+      "comment_count": 697,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50477231.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50416801,
+      "title": "Statement from Nvidia board of directors",
+      "discussion_url": "https://news.ycombinator.com/item?id=50416801",
+      "created_at_utc": "2026-11-08T20:26:43Z",
+      "captured_at_utc": "2026-11-29T14:04:42.345979+00:00",
+      "score": 495,
+      "comment_count": 422,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50416801.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50459321,
+      "title": "Jensen Huang said to have had relationship with executive who reports to him",
+      "discussion_url": "https://news.ycombinator.com/item?id=50459321",
+      "created_at_utc": "2026-11-11T22:03:58Z",
+      "captured_at_utc": "2026-11-29T14:04:42.347095+00:00",
+      "score": 412,
+      "comment_count": 540,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50459321.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50467132,
+      "title": "Jensen Huang resigns as Nvidia CEO immediately",
+      "discussion_url": "https://news.ycombinator.com/item?id=50467132",
+      "created_at_utc": "2026-11-12T13:56:11Z",
+      "captured_at_utc": "2026-11-29T14:04:42.350446+00:00",
+      "score": 375,
+      "comment_count": 14,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50467132.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "exact"
+    },
+    {
+      "id": 50473190,
+      "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
+      "discussion_url": "https://news.ycombinator.com/item?id=50473190",
+      "created_at_utc": "2026-11-12T19:51:33Z",
+      "captured_at_utc": "2026-11-29T14:04:42.352787+00:00",
+      "score": 460,
+      "comment_count": 505,
+      "metric_source": "https://hacker-news.firebaseio.com/v0/item/50473190.json",
+      "verification_status": "verified_primary_api",
+      "archive_title_match": "archive_truncated"
+    }
+  ]
+}

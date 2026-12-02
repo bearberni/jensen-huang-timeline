@@ -144,12 +144,14 @@
       "title": "Nvidia is preparing to oust Jensen Huang",
       "discussion_url": "https://news.ycombinator.com/item?id=50459703",
       "created_at_utc": "2026-11-11T22:31:06Z",
-      "captured_at_utc": "2026-11-29T14:04:42.343660+00:00",
+      "captured_at_utc": "2026-12-02T21:36:16.594577+00:00",
       "score": 1227,
-      "comment_count": 1646,
+      "comment_count": 1647,
       "metric_source": "https://hacker-news.firebaseio.com/v0/item/50459703.json",
       "verification_status": "verified_primary_api",
-      "archive_title_match": "exact"
+      "archive_title_match": "exact",
+      "raw_file": "data/automation/raw/f9cb3f5d3d8a749563ac2123b743aac6996a7bb4414ccabcfb9afcfeb8ccc4ab.json",
+      "response_sha256": "f9cb3f5d3d8a749563ac2123b743aac6996a7bb4414ccabcfb9afcfeb8ccc4ab"
     },
     {
       "id": 50418016,
