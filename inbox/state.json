@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-02T21:36:17.079077+00:00",
+      "last_success": "2026-12-04T01:03:14.811012+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -13,14 +13,16 @@
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-02T21:36:17.475093+00:00",
+      "last_success": "2026-12-04T01:03:15.292097+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-02T21:36:18.026811+00:00",
+      "last_success": "2026-12-04T01:03:15.781431+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "06f97442955e3036e89d7630b6b923843d8f596fbbd394d9c660e3abb59672bd",
+        "07764a752cd1503f4344513dc96f2aa471b4b3dbbc2dea4f7b4b31baf9f5f5af",
+        "0f645be1e9e72d7bb93b480c9741d975e09320129fee084ba5f80e8ff0eebe2a",
         "14300f52b177b15903486b1021f00c2f2849c876b86e4943386ecba82303ee1b",
         "16782adb199d3ae6dbcacf456e8c3d5238829aace04a86d003451ceb427f53fe",
         "168d38928d27062ae15a833c7ad321c268885ca0f50c5121c38bb11c590ab7bb",
@@ -28,10 +30,12 @@
         "1bdb0861c3ce3233f4bed831229ea828dcb212705c50f6b35df6c0640a1fa3a7",
         "1c90b5fc2abccf4e532aff37123468c2b73e5d6df30269ad1a08aa66b8ea5705",
         "265d9c3f2d96d165e27dc95e887053339e4316a6ced517b0cad6ca0c01659ae9",
+        "26e83908d0e7127c1c6533ca833b1f68602c799219b5a459d46dbd103197aa38",
         "28a3fe221ca0fba4af6062806a4ce9422efa0aba1502adf8d9d106a97083660f",
         "2b9f3669b2259ff3f8d5aae3e7eb99d798f892aa11b7e4682b3dd706175135dc",
         "2bd716fca1888b5e4f0dfd9b3da72a98d4d6a76c38bb03b20be915c5cd217dd5",
         "2f4e7d70764c4b77c2313f69ec79f104023e86c411e0c94ed663fbe1303a5144",
+        "31a3538964b48aba48bbe67de52f8725815c7aa14402b4d113defd8534e2ad48",
         "33bbc0ca9d0e2b8adf1cf5b1d9ad586c8e054ad0a77e60122de59f22d03b5db5",
         "349d7938206e5016b93b08a4fd4ebf4d79989ca5fce50e9f5b7cfa9dacb19b16",
         "358408da42e2f10d0f959fec2a0457045709cd4b0f8a8140cadca45c0e25dad2",
@@ -42,7 +46,10 @@
         "43612cb49bc5d64a997af4a8eebe34128bc3e7a0cded93e6d9a12d011c078c0e",
         "476d615126528b724bcb07f6532d462fc2a872152716d2bc942ab669ab14ffc4",
         "484266df48298f8498ae7246fa008b8fb2860726681707508a47ace447adcef3",
+        "4bb9aa2cfb051bec3843c0670801a62a7cb76554ec5765da43f21aa59a568316",
         "4c0ef1ce9ccc113e0d08f7610a82a4c273677bf4e8c3b5006cb19814be21aa25",
+        "5d0f004b751e08a5f6760497caff8c13a4c32262ac33752e5fab185d86637cb8",
+        "5e24dca0e61ac915810a62640ea544c37e73cd0bd5605296d0ab63031ed6ab15",
         "5f1610f00edb6352eda3fddf69401f18c115a03c20ee4c39183fc8632f956157",
         "6067a0cd460fa54ab61c4602edf5dfbef25541481ff117510a4afe59cf8d49ef",
         "62580325530650a6299ef5da750e6ae3ad1063825ef2b9012fdd799a2279aa30",
@@ -57,6 +64,7 @@
         "74f7cd297d4586d889128050a8f490e917d21a2ed7f89e06a4b587335b7068d3",
         "79fb3a2e9314d3fb5f5494acac7cfcafacbb583abb2267ded170c8e5af465e97",
         "817c98de2083f083e4c81a5e045913808b49a3629bb1a3a9cf9165b3fb761ed8",
+        "824e8b5c445ad60c72aa2d1fa7613877e1d366b89630442fa422949691fe1859",
         "8486818380360dc4bd6003f7456cde5d8aafe99127d149a1c46de33871cd00ce",
         "8916260d55b802850f0cfd9dc24fc81f8d5dee828867a04ad849dae8ff480998",
         "8ac9d808c70375210cfb74d3cbbb5181d34a5307ac6d30c3b84fe40f09f1e668",
@@ -89,6 +97,7 @@
         "c8f54d118f06b2dd0cfadc20d917e587258fb4e14fdbaed2ee58aead12bb415b",
         "ca7b0a6c7fb8df3cc7ded4268786af659c9b6f60215ce6e4ae789d8922bd4aa9",
         "ce443cb6627ce4e76404b0afd41e8c2f0958dcb68e8c80176993db922d5c7c51",
+        "cf8af20be80c042335c024e2a2e9c196654595c569a0e159d7c278dc74dc8176",
         "d871d5cdbfde592bbb3338ea84dcc40f799b85887304dbfdbe6ca0dca23dc63a",
         "d8a79ff825d95238b804fb71fe455742abbab0716f5e1f4be990189ed9c3964c",
         "d9420e63d42b1b723142147e2c31f26fdbf5c7e4ee88c1b9112ae3328ca0b7aa",
@@ -99,6 +108,7 @@
         "e5012419f2288cac2828e9c8b5e1615d80bf13ca092bed0120606f1f6b5c1a53",
         "eb2c547f889e755bc91324f3032b6e86c2bd62be1ea2300b2f800ca2899542d0",
         "f1551ae1331fe037c870c7665f66eaa94a4e72f8388324617f6420ca9c117232",
+        "f643ddac0144819de4e782039db4a1ae0f1d01a4ad0db255587b2b4aed2bc5b2",
         "f6ef73177ca3b62061d4bd2fbfdd4a9896a55b5c7ed3f0dd962ae8c650f73e9a",
         "f866677d228d24b8c7b501541550194143d0a49124965904d19b1c0385e8400e",
         "fa756fff12b6116f355addc153ced7b0782d8e4ae4983ddf372908c78d69c870",
@@ -107,23 +117,23 @@
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm": {
       "text_sha256": "83dd409ac8955825b97283e024b2a5ad1953947b5fa2ee09e5a608072033faac",
-      "last_success": "2026-12-02T21:36:18.132913+00:00"
+      "last_success": "2026-12-04T01:03:15.913385+00:00"
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
       "text_sha256": "95dad365d94d0aa7e38e838b1d621eda683074f4efb2ecb17096746abcec0cb3",
       "last_success": "2026-12-02T21:36:18.311673+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
-      "text_sha256": "316b77500930b62c5a6af80da67961a990243f59b11ea601618e8b69f904468e",
-      "last_success": "2026-12-02T21:36:18.618683+00:00"
+      "text_sha256": "69194b88b0272eff1f6fc6b599af7ec326b5d6b432cd1d9b33a7ec6f61ccf3ea",
+      "last_success": "2026-12-04T01:03:16.443377+00:00"
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-02T21:36:18.809525+00:00"
+      "last_success": "2026-12-04T01:03:16.685178+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-02T21:36:19.031043+00:00"
+      "last_success": "2026-12-04T01:03:16.794772+00:00"
     }
   }
 }
