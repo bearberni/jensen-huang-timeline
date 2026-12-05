@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-04T01:03:14.811012+00:00",
+      "last_success": "2026-12-05T07:37:43.379713+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -9,15 +9,15 @@
       ]
     },
     "https://www.justice.gov/news/rss?type=press_release": {
-      "last_success": "2026-12-02T21:36:17.324846+00:00",
+      "last_success": "2026-12-05T07:37:43.548158+00:00",
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-04T01:03:15.292097+00:00",
+      "last_success": "2026-12-05T07:37:43.591824+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-04T01:03:15.781431+00:00",
+      "last_success": "2026-12-05T07:37:44.070425+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "06f97442955e3036e89d7630b6b923843d8f596fbbd394d9c660e3abb59672bd",
@@ -29,6 +29,7 @@
         "17e7eec8540b83daa6e1bc2cbe75c006c531b5020f7fb3e3ad9b73bf94eb556e",
         "1bdb0861c3ce3233f4bed831229ea828dcb212705c50f6b35df6c0640a1fa3a7",
         "1c90b5fc2abccf4e532aff37123468c2b73e5d6df30269ad1a08aa66b8ea5705",
+        "1e2509ec1cbb700e7da68fccc46d30e14c01c6d54ad9d69c641e8138f4cf8e78",
         "265d9c3f2d96d165e27dc95e887053339e4316a6ced517b0cad6ca0c01659ae9",
         "26e83908d0e7127c1c6533ca833b1f68602c799219b5a459d46dbd103197aa38",
         "28a3fe221ca0fba4af6062806a4ce9422efa0aba1502adf8d9d106a97083660f",
@@ -36,6 +37,7 @@
         "2bd716fca1888b5e4f0dfd9b3da72a98d4d6a76c38bb03b20be915c5cd217dd5",
         "2f4e7d70764c4b77c2313f69ec79f104023e86c411e0c94ed663fbe1303a5144",
         "31a3538964b48aba48bbe67de52f8725815c7aa14402b4d113defd8534e2ad48",
+        "32ede5aec1a304ea1a977c4e33a13e630b27b41a180825fdefcffb57465408ad",
         "33bbc0ca9d0e2b8adf1cf5b1d9ad586c8e054ad0a77e60122de59f22d03b5db5",
         "349d7938206e5016b93b08a4fd4ebf4d79989ca5fce50e9f5b7cfa9dacb19b16",
         "358408da42e2f10d0f959fec2a0457045709cd4b0f8a8140cadca45c0e25dad2",
@@ -43,6 +45,7 @@
         "3ae2943925babeaf363926c6384e575291a2addea2267c131278726b55b1274b",
         "3e4e16c42089442e1813b74561f7070e90de9f5aead68208c9d133acad648523",
         "3e8a708a92d8b77007f8d758210a136ce79bd808f6bee8a4dbbfb12a62d95ac0",
+        "41885a319c94b59a48132d245526e50674fcf1ed87ac345a5a8b5c9aff51feae",
         "43612cb49bc5d64a997af4a8eebe34128bc3e7a0cded93e6d9a12d011c078c0e",
         "476d615126528b724bcb07f6532d462fc2a872152716d2bc942ab669ab14ffc4",
         "484266df48298f8498ae7246fa008b8fb2860726681707508a47ace447adcef3",
@@ -50,6 +53,7 @@
         "4c0ef1ce9ccc113e0d08f7610a82a4c273677bf4e8c3b5006cb19814be21aa25",
         "5d0f004b751e08a5f6760497caff8c13a4c32262ac33752e5fab185d86637cb8",
         "5e24dca0e61ac915810a62640ea544c37e73cd0bd5605296d0ab63031ed6ab15",
+        "5e720f29b1056d9ab299d9e53a10b276d8024c2e11394e9b6737c781c23c0907",
         "5f1610f00edb6352eda3fddf69401f18c115a03c20ee4c39183fc8632f956157",
         "6067a0cd460fa54ab61c4602edf5dfbef25541481ff117510a4afe59cf8d49ef",
         "62580325530650a6299ef5da750e6ae3ad1063825ef2b9012fdd799a2279aa30",
@@ -65,12 +69,14 @@
         "79fb3a2e9314d3fb5f5494acac7cfcafacbb583abb2267ded170c8e5af465e97",
         "817c98de2083f083e4c81a5e045913808b49a3629bb1a3a9cf9165b3fb761ed8",
         "824e8b5c445ad60c72aa2d1fa7613877e1d366b89630442fa422949691fe1859",
+        "8271bac47440c6e4508b7879354ce4b10e20ab552469aac86a6173ed6e5be9ca",
         "8486818380360dc4bd6003f7456cde5d8aafe99127d149a1c46de33871cd00ce",
         "8916260d55b802850f0cfd9dc24fc81f8d5dee828867a04ad849dae8ff480998",
         "8ac9d808c70375210cfb74d3cbbb5181d34a5307ac6d30c3b84fe40f09f1e668",
         "8bd12356a8239c1e99f646c403ba33af4877fd268fed4d82c00022ee15d19c01",
         "92eb6bb78e292c0103ce303dca2307b151e0172f64a4fe86fc5067c082cd77be",
         "9453fa7876f561da5a5961a0ff4fea739466e6a6db4dd3ea18630180909721fc",
+        "9702f525a078731503963b4f6b6be7cd21d59ad913b07268e4d79a344a1a91b8",
         "97e3df60feb7c5d0220b652c76bd02190f792ebc624f3693fca61165df7ed4a4",
         "98469a04b7d1c7a76771fa97e45f84c7d4641624e5819931c49dbe513f3dd5d3",
         "99b2b5f173c67b47685aeae340403bae119ee756006141e8e01a074436e76ece",
@@ -88,6 +94,7 @@
         "b1ebb51e6f87d38a52a3e5adaaebe1073e03add1989257561452b29970323ce6",
         "b29b576e021a19aca7cb4b99d148aa05f75180bce0ff6000fefb35615590191a",
         "b3ffc821ac795b8a44a9ba93ca4137e9f2b95278bab280bade8109d1a6e15297",
+        "b53ebe29546750dd5957a890f1a3bc197f5654356cbb12fc7121d5a68b08ea03",
         "b5ee51d840bdfbd2cff38fe1d6ddbfb781f431c5cb381fd46ef9931c772e0048",
         "b76d1d0e0847f6e9bc10aacbff789e08eb2eb08740a182da00c36fafd13fbabe",
         "bb7b00421412ff9c07cb41414aaff7753a096dbc52dc687b391428141e6026ca",
@@ -96,6 +103,7 @@
         "c7059bc091606907823a76d060bf456903fbec659eed7345648c1a676350d05e",
         "c8f54d118f06b2dd0cfadc20d917e587258fb4e14fdbaed2ee58aead12bb415b",
         "ca7b0a6c7fb8df3cc7ded4268786af659c9b6f60215ce6e4ae789d8922bd4aa9",
+        "cd1cae04014f22dd6fb7d7d41f2a4a453b8a16a21ebdd5b2eaca9cf7f2787323",
         "ce443cb6627ce4e76404b0afd41e8c2f0958dcb68e8c80176993db922d5c7c51",
         "cf8af20be80c042335c024e2a2e9c196654595c569a0e159d7c278dc74dc8176",
         "d871d5cdbfde592bbb3338ea84dcc40f799b85887304dbfdbe6ca0dca23dc63a",
@@ -111,29 +119,30 @@
         "f643ddac0144819de4e782039db4a1ae0f1d01a4ad0db255587b2b4aed2bc5b2",
         "f6ef73177ca3b62061d4bd2fbfdd4a9896a55b5c7ed3f0dd962ae8c650f73e9a",
         "f866677d228d24b8c7b501541550194143d0a49124965904d19b1c0385e8400e",
+        "f91757c18a69cc421a1dfb5c7fb3be6a62420dabe4ebcb74ac76f084cde10f34",
         "fa756fff12b6116f355addc153ced7b0782d8e4ae4983ddf372908c78d69c870",
         "fbe6f37522be635f48121cd6b2ba01fd40142318f38beba7689b68e9e393e67f"
       ]
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm": {
       "text_sha256": "83dd409ac8955825b97283e024b2a5ad1953947b5fa2ee09e5a608072033faac",
-      "last_success": "2026-12-04T01:03:15.913385+00:00"
+      "last_success": "2026-12-05T07:37:44.161108+00:00"
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
-      "text_sha256": "95dad365d94d0aa7e38e838b1d621eda683074f4efb2ecb17096746abcec0cb3",
-      "last_success": "2026-12-02T21:36:18.311673+00:00"
+      "text_sha256": "b048c172d735f8ab6ba28f3ec895c3694f698bb52437e1d8c82db06ceffc35d8",
+      "last_success": "2026-12-05T07:37:44.225352+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
       "text_sha256": "69194b88b0272eff1f6fc6b599af7ec326b5d6b432cd1d9b33a7ec6f61ccf3ea",
-      "last_success": "2026-12-04T01:03:16.443377+00:00"
+      "last_success": "2026-12-05T07:37:44.463783+00:00"
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-04T01:03:16.685178+00:00"
+      "last_success": "2026-12-05T07:37:44.590793+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-04T01:03:16.794772+00:00"
+      "last_success": "2026-12-05T07:37:44.682609+00:00"
     }
   }
 }
