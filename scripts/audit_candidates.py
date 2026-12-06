@@ -40,9 +40,13 @@ def policy(root):
     links = [s.get('url') for s in data['sources']]
     for row in data['timeline'] + data['documents']:
         links.extend(x.get('url') or x.get('href') for x in row.get('links', []))
-    feeds = load(root, 'data/automation/sources.json')['feeds']
+    source_config = load(root, 'data/automation/sources.json')
+    official = {s['url'] for s in source_config['feeds'] if s['kind'] == 'official'}
+    if source_config.get('primary_discovery'):
+        from primary_discovery import source_urls
+        official.update(source_urls())
     return ({key for u in links if (key := public_key(u))},
-            {s['url'] for s in feeds if s['kind'] == 'official'},
+            official,
             {p['key']: p for p in load(root,'data/social-engagement.json')['primary_records']},
             {p['id']: p for p in load(root,'data/social-hn.json')['verified_index']})
 
