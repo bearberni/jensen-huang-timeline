@@ -1,10 +1,13 @@
 """Targeted original-source discovery. These records never update editorial data."""
 import re, json
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
-from urllib.parse import urlsplit, urljoin
+from xml.etree import ElementTree as ET
+from urllib.parse import parse_qs, urlsplit, urljoin
 
 EDGAR='https://data.sec.gov/submissions/CIK0001045810.json'
+ISSUER_RSS='https://investor.nvidia.com/rss/SECFiling.aspx?Exchange=CIK&Symbol=0001045810'
 HOUSE='https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632'
 INDEXES={
     'https://foreignaffairs.house.gov/news/press-releases':'/news/press-releases/',
@@ -47,6 +50,36 @@ def filings(body, cutoff):
                           accepted_at=accepted.astimezone(timezone.utc).isoformat(),accession=acc,form=form,
                           filing_index=base+acc+'-index.htm')
     return records
+
+def issuer_filings(body, cutoff):
+    """Issuer-published backup; dates are not SEC acceptance timestamps."""
+    if '<!doctype' in body.lower() or '<!entity' in body.lower():
+        raise ValueError('unexpected XML declarations')
+    try:
+        channel=ET.fromstring(body).find('channel')
+    except ET.ParseError as exc:
+        raise ValueError('invalid investor RSS') from exc
+    if channel is None or 'NVIDIA' not in channel.findtext('title','').upper():
+        raise ValueError('unexpected investor RSS channel')
+    records={}
+    for entry in channel.findall('item'):
+        title=entry.findtext('title','')
+        parts=title.split(' - ',2)
+        if len(parts)!=3 or parts[1] not in FORMS:
+            continue
+        ident=entry.findtext('guid','')
+        link=urlsplit(entry.findtext('link',''))
+        if (not re.fullmatch(r'[0-9]+',ident) or link.scheme!='https' or link.netloc!='investor.nvidia.com'
+                or link.path!='/financial-info/sec-filings/sec-filings-details/default.aspx'
+                or parse_qs(link.query)!={'FilingId':[ident]}):
+            raise ValueError('invalid investor filing URL')
+        date=parsedate_to_datetime(entry.findtext('pubDate','')).date()
+        if date>=cutoff:
+            records[ident]=dict(title=f'NVIDIA · {parts[1]} · {date}',url=link.geturl(),
+                published_at=date.isoformat(),issuer_filing_id=ident,form=parts[1],
+                filing_discovery='issuer_rss_no_sec_accession')
+    return records
+
 
 class Links(HTMLParser):
     def __init__(self, body):
@@ -109,10 +142,12 @@ def source_urls():
 
 def discover_primary(collector, config, now, digest):
     if not config.get('primary_discovery'): return
-    sources=source_urls()
+    sources=[*source_urls(),ISSUER_RSS]
     emitted=set()
     responses=collector.fetch_many(sources)
+    edgar_ok=False
     for url in sources:
+        if url==ISSUER_RSS and edgar_ok: continue
         r=responses.get(url)
         if not r: continue
         last=collector.state['sources'].get(url, {})
@@ -124,6 +159,15 @@ def discover_primary(collector, config, now, digest):
             if url==EDGAR:
                 anchor=datetime.fromisoformat(last['last_success']) if last.get('last_success') else datetime.now(timezone.utc)
                 found=filings(r['body'],(anchor-timedelta(days=14)).date())
+                edgar_ok=True
+            elif url==ISSUER_RSS:
+                # Use the last successful EDGAR day so the fallback doesn't backfill already seen dates.
+                edgar_last=collector.state['sources'].get(EDGAR,{}).get('last_success')
+                anchor=datetime.fromisoformat(last.get('last_success') or now())
+                cutoff=(anchor-timedelta(days=14)).date()
+                if edgar_last:
+                    cutoff=max(cutoff,datetime.fromisoformat(edgar_last).date())
+                found=issuer_filings(r['body'],cutoff)
             elif url==HOUSE:
                 item=meeting(r['body'])
                 found={digest(item):dict(item,url=url)}
