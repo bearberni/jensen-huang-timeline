@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-05T12:03:15.533917+00:00",
+      "last_success": "2026-12-06T07:24:53.848887+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -9,15 +9,15 @@
       ]
     },
     "https://www.justice.gov/news/rss?type=press_release": {
-      "last_success": "2026-12-05T12:03:15.663569+00:00",
+      "last_success": "2026-12-06T07:24:53.917819+00:00",
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-05T12:03:15.781558+00:00",
+      "last_success": "2026-12-06T07:24:54.187159+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-05T12:03:16.479751+00:00",
+      "last_success": "2026-12-06T07:24:54.668840+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "06f97442955e3036e89d7630b6b923843d8f596fbbd394d9c660e3abb59672bd",
@@ -52,6 +52,7 @@
         "484266df48298f8498ae7246fa008b8fb2860726681707508a47ace447adcef3",
         "4bb9aa2cfb051bec3843c0670801a62a7cb76554ec5765da43f21aa59a568316",
         "4c0ef1ce9ccc113e0d08f7610a82a4c273677bf4e8c3b5006cb19814be21aa25",
+        "580d55129262c538256cd48441b73fabb37242a2b441dfaa6c9b5443baa7f2e7",
         "5d0f004b751e08a5f6760497caff8c13a4c32262ac33752e5fab185d86637cb8",
         "5e24dca0e61ac915810a62640ea544c37e73cd0bd5605296d0ab63031ed6ab15",
         "5e720f29b1056d9ab299d9e53a10b276d8024c2e11394e9b6737c781c23c0907",
@@ -131,19 +132,19 @@
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
       "text_sha256": "b048c172d735f8ab6ba28f3ec895c3694f698bb52437e1d8c82db06ceffc35d8",
-      "last_success": "2026-12-05T12:03:16.693390+00:00"
+      "last_success": "2026-12-06T07:25:41.389354+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
       "text_sha256": "69194b88b0272eff1f6fc6b599af7ec326b5d6b432cd1d9b33a7ec6f61ccf3ea",
-      "last_success": "2026-12-05T12:03:17.068812+00:00"
+      "last_success": "2026-12-06T07:25:41.570863+00:00"
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-05T12:03:17.194692+00:00"
+      "last_success": "2026-12-06T07:25:42.125908+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-05T12:03:17.338006+00:00"
+      "last_success": "2026-12-06T07:25:42.231743+00:00"
     }
   }
 }
