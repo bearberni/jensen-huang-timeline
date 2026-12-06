@@ -58,3 +58,23 @@ class TestPrimary(unittest.TestCase):
             self.assertEqual(failed,[])
             self.assertEqual(saved[EDGAR],changed[EDGAR])
             self.assertEqual(saved[HOUSE],changed[HOUSE])
+
+    def test_nvidia_issuer_fallback_and_replay(self):
+        from primary_discovery import ISSUER_RSS
+        url='https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834'
+        xml=f'<rss><channel><title>NVIDIA Corporation SEC filings</title><item><title>NVIDIA Corporation - NT 10-Q - Late</title><guid>19989834</guid><link>{url}</link><pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate></item></channel></rss>'
+        with tempfile.TemporaryDirectory() as d:
+            c=Collector(Path(d))
+            def run(responses,state):
+                c.state={'sources':state}; c.new_state={'sources':dict(state)}; c.report={'warnings':[],'candidates':[]}
+                c.fetch_many=lambda urls:{u:dict(body=responses[u],sha256=digest(responses[u])) for u in urls if u in responses}
+                discover_primary(c,{'primary_discovery':True},lambda:'2026-12-06T15:00:00+00:00',digest)
+                return c.report,c.new_state['sources']
+            report,state=run({ISSUER_RSS:xml},{})
+            self.assertEqual([i['url'] for i in report['candidates']],[url])
+            self.assertEqual(report['candidates'][0]['payload']['form'],'NT 10-Q')
+            self.assertNotIn('accession',report['candidates'][0]['payload'])
+            self.assertNotIn(EDGAR,state)
+            self.assertEqual(run({ISSUER_RSS:xml},state)[0]['candidates'],[])
+            self.assertEqual(len(run({EDGAR:feed([NT]),ISSUER_RSS:xml},{})[0]['candidates']),1)
+            self.assertEqual(run({ISSUER_RSS:xml.replace('investor.nvidia.com','example.org')},{})[1],{})
