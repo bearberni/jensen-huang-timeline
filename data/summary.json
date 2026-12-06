@@ -1,17 +1,49 @@
 {
-  "eyebrow": "TL;DR · 截至2026年11月26日",
+  "eyebrow": "TL;DR",
   "title": "黄仁勋事件 · 速读",
-  "lead": "黄仁勋已复职，独立调查继续；贸易限制已有正式文件，情报指控仍存分歧。股价比较统一采用常规交易收盘价。",
+  "lead": "黄仁勋已复职并在国会作证。NVIDIA独立调查仍在进行，公司推迟提交季报并披露内控重大缺陷。贸易限制已有正式文件；情报指控仍无公开机构一致结论。",
   "cards": [
     {
       "label": "公司治理",
       "title": "复职已确认，独立调查继续",
-      "body": "NVIDIA董事会11月23日一致同意恢复黄仁勋总裁、CEO及董事职务；公司称独立调查继续进行。复职本身不代表调查已有结论。",
+      "body": "SEC文件显示，董事会11月22日恢复黄仁勋总裁、CEO及董事职务并即时生效；公司11月23日对外宣布，并表示独立调查继续。",
       "grade": "T1",
       "links": [
         {
-          "label": "NVIDIA · 11月23日复职公告",
+          "label": "NVIDIA 8-K · 复职生效（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
+        {
+          "label": "NVIDIA · 11月23日公告",
           "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        }
+      ]
+    },
+    {
+      "label": "财务披露",
+      "title": "季报延迟，财务报告内控有重大缺陷",
+      "body": "NVIDIA于12月4日提交延迟通知，披露高管利益冲突申报、举报升级和内部信息传达方面的内控缺陷。公司称缺陷未造成已发布历史合并财报错报；该通知不是完整季报。",
+      "grade": "T1",
+      "links": [
+        {
+          "label": "SEC · NVIDIA 延迟申报通知（NT 10-Q）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        }
+      ]
+    },
+    {
+      "label": "国会问询",
+      "title": "众院逐字稿已公开，参院听证已举行",
+      "body": "黄仁勋12月1日接受众院两委员会访谈，12月4日公布逐字稿；12月3日另到参院作证。他称按当时所知调查，认为Megaspeed未向中国转运芯片。这是他的证词，不是官方裁定。",
+      "grade": "T1",
+      "links": [
+        {
+          "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
+        },
+        {
+          "label": "参院银行委员会 · Warren质询逐字稿",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
         }
       ]
     },
@@ -91,12 +123,16 @@
       ]
     },
     {
-      "date": "2026-11-23",
-      "title": "董事会一致恢复黄仁勋职务",
-      "body": "NVIDIA董事会宣布恢复黄仁勋总裁、CEO及董事职务，即刻生效；独立调查继续。",
+      "date": "2026-11-22",
+      "title": "董事会恢复黄仁勋职务",
+      "body": "SEC文件显示，董事会11月22日恢复黄仁勋总裁、CEO及董事职务并即时生效；公司11月23日对外宣布，并表示独立调查继续。",
       "links": [
         {
-          "label": "NVIDIA · 董事会复职公告",
+          "label": "NVIDIA 8-K · 复职生效（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
+        {
+          "label": "NVIDIA · 11月23日公告",
           "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
         }
       ]
@@ -122,20 +158,90 @@
           "url": "https://www.reuters.com/world/us/us-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-2026-11-26/"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "黄仁勋接受众院两委员会访谈",
+      "body": "众院外交委员会和中国问题特设委员会访谈黄仁勋。逐字稿中，黄说他知道有关Megaspeed的芯片转运报道，并称团队在他获悉时已经调查。",
+      "links": [
+        {
+          "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
+        },
+        {
+          "label": "众院外交委员会 · 发布访谈逐字稿",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "黄仁勋出席参院公开听证，回应Megaspeed转运质询",
+      "body": "黄仁勋于12月3日出席参院银行委员会出口管制公开听证。面对Warren质询，他表示基于当时所知调查，他认为Megaspeed没有把芯片转运至中国。",
+      "links": [
+        {
+          "label": "参院银行委员会 · Warren质询逐字稿",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+        },
+        {
+          "label": "参院银行委员会 · 听证与视频",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "黄仁勋书面证词（PDF）",
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "NVIDIA提交季报延迟通知，披露财务报告内控重大缺陷",
+      "body": "NVIDIA向SEC提交NT 10-Q，称未能如期提交截至10月25日的季报，拟在延长期内提交。公司披露财务报告内控存在重大缺陷，包括高管未按要求申报潜在利益冲突、部分举报未按需升级、相关信息未及时传达至财务与披露人员。",
+      "links": [
+        {
+          "label": "SEC · NVIDIA 延迟申报通知（NT 10-Q）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "SEC · 收件索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "众院公布黄仁勋12月1日访谈逐字稿",
+      "body": "众院外交委员会和中国问题特设委员会于12月4日公布访谈逐字稿；公开PDF包含涂黑内容。",
+      "links": [
+        {
+          "label": "众院外交委员会 · 发布访谈逐字稿",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
+        }
+      ]
     }
   ],
   "watchlist": [
     {
-      "title": "国会访谈与公开听证",
-      "body": "众院逐字记录访谈安排为12月1—2日；参院公开听证为12月3日10:00。关注是否如期举行、安排是否变更及证词是否公开。排期与实际出席分别记录。",
+      "title": "众院情报委员会闭门听证",
+      "body": "已改至12月10日14:00（华盛顿；北京时间12月11日03:00），黄仁勋列名。关注是否如期举行及是否公开材料。",
       "links": [
         {
-          "label": "参院公开日程",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
+          "label": "众院书记官 · 闭门听证排期（119632）",
+          "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+        }
+      ]
+    },
+    {
+      "title": "正式季报及内控整改",
+      "body": "NVIDIA表示拟在延长期内提交截至10月25日的10-Q。看正式季报如何披露内控整改和仍在复核事项。",
+      "links": [
         {
-          "label": "众院联合声明",
-          "url": "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia"
+          "label": "SEC · NVIDIA 延迟申报通知（NT 10-Q）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
         }
       ]
     },
@@ -180,7 +286,7 @@
       ]
     }
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-12-06",
   "audit_update": {
     "date": "2026-11-27",
     "google_news_urls_replaced": 73,
