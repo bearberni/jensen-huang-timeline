@@ -109,6 +109,11 @@ jobs:
       - name: Job summary
         if: always()
         run: |
+          if [ -f reports/before/quality.md ]; then
+            printf '## Baseline quality check\n\n' >> "$GITHUB_STEP_SUMMARY"
+            cat reports/before/quality.md >> "$GITHUB_STEP_SUMMARY"
+            printf '\n' >> "$GITHUB_STEP_SUMMARY"
+          fi
           test ! -f reports/quality.md || cat reports/quality.md >> "$GITHUB_STEP_SUMMARY"
           test ! -f reports/collection.md || cat reports/collection.md >> "$GITHUB_STEP_SUMMARY"
   publish:
