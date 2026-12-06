@@ -180,7 +180,9 @@ class Collector:
                 if not historical.exists(): write(historical,before[file.name])
                 write(file,updated)
     def discover(self):
+        from primary_discovery import discover_primary
         config=json.loads((self.root/'data/automation/sources.json').read_text())
+        discover_primary(self,config,now,digest)
         for source in config['feeds']:
             url=source['url']
             response=self.fetch_many([url]).get(url)
