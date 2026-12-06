@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 141,
-    "primary_review": 2,
-    "known_link": 1,
-    "discovery_only": 105,
+    "metric_hold": 158,
+    "primary_review": 16,
+    "known_link": 2,
+    "discovery_only": 109,
     "changed_review": 4
   },
   "items": [
@@ -2536,6 +2536,366 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUxKRGF4MVEtTVowUUkxVkRRLTJpSi1lWXctdzNHMFpoYzRPRVpSUFpsS2lMUzhDdi10bkpKdlB3MmI1alJxbDlSTnZaQU5TYjJTMDVja2xkS0U4UVdncUx0QTMyTVNSQldKam00YVhsUEhqdkt1VGs1NlFFdG5WS3RJbkc4SDNsc1VURF9RbWlVb1ZqOFVDSFRoNmNMajJiS2VZdzNmcHBSWnFKbmxDMw?oc=5",
       "title": "How Nvidia Omitted And Deflected on Megaspeed For a Year: Timeline - Bloomberg.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 254,
+      "id": "b4fd94fbf38ad632cb76a8ce8582a00c6a2d798b8a917ebba41c515a38856bc1",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 255,
+      "id": "c41fde4e449ab7fb3eb9f13fbe5dcd78560c8b15220e7887730ab12486c649d4",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 256,
+      "id": "03db9b92f5f7d92d70307fe420905ed1328b6081d297e8a09a8ba0dafc067911",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 257,
+      "id": "8cb50001c1641868a6936df6ba7ab10ca221911500d19e467c0ca2a41b5bd0cd",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 258,
+      "id": "4bf4d97a75f52b6d4012343e36052bf6ddbfdd208fdf06c6b2fac0ce2ce2afd6",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 259,
+      "id": "066fdd17330bfc766313d16065977a3b43ab50c598926c01cc7be47b73357019",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 260,
+      "id": "767fd6f9a136e0e189fcee5209cb3ad848046310c6dd1613b2e3964be4dd3574",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 261,
+      "id": "0b76b5e2790d4b356f192791dd10a817984aa33f3b3d1103b859d0367afef422",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 262,
+      "id": "de0faf60acbdb1d2582ef6ccb35d20ba18fed4b4c06c7a7e1934c22b9558b0bd",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2124888806168080611",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 263,
+      "id": "daddcf6d19651b96d0bc57bbbc4dce8e1c9e490a2368f0d92aca96518b6f8edb",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 264,
+      "id": "475db5c1a3abdcadb98a19a6eb520147b7d9e626141b4445c44742f9505838ca",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 265,
+      "id": "7846b6da2faca27dde251dc1519ca73ca007cf819d51aea0e09ddb8cc358f2eb",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/garrytan/status/2121462697787342932",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 266,
+      "id": "4aedc458bf836924f8c1cd7680a3dc6e94d525b7e424d1b4459ba68afdf39989",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/tobi/status/2121001100166001049",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 267,
+      "id": "72f3819827c13fc25fad7c544ad03ddd0c8c9e87026362c404e6e60e7bfe96de",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 268,
+      "id": "1510356d6f8f062681651c3b0aa36734d26b05510be86653388008b84d564260",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 269,
+      "id": "75aa19ceddbc6cc29fe83e569c890b45c91846f1caf594b095ff6a53707d093f",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 270,
+      "id": "396e662063532483196992549b95c6c273fbb1817242c2924019f1bbfe9d77b0",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 271,
+      "id": "00cb009ed3f7000d8970f723ad5df22cecc6dabc7a67457bcf5871b1fbf56781",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "title": "众院两委员会公布黄仁勋访谈逐字稿",
+      "editorial_approval": false
+    },
+    {
+      "index": 272,
+      "id": "b0c431dacab2cabfdba7630d4919644f5a688a3d437165ba762e23b0fe3347dc",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "title": "Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee",
+      "editorial_approval": false
+    },
+    {
+      "index": 273,
+      "id": "e0de95e72ae39d6aac94d8e1149a05b0ca7235dabb4f8a1084d4d7058b3a704e",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
+      "editorial_approval": false
+    },
+    {
+      "index": 274,
+      "id": "66056499efaee3c5d1eba68523887f81dcd5d0c466554c649f035fb7a1210af7",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-nvidia-general-counsel-tim-teter-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "title": "MEDIA ADVISORY: NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP",
+      "editorial_approval": false
+    },
+    {
+      "index": 275,
+      "id": "b1928f45135518207736f3d5039ff0160ec25278fd64c71e33cda28cd31909b6",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "title": "MEDIA ADVISORY: Jensen Huang To Appear Before House Foreign Affairs and Select Committee on CCP",
+      "editorial_approval": false
+    },
+    {
+      "index": 276,
+      "id": "6d8a2698578adcf7c2eef3c190e538214785153d598bfc49d856dadfd4a1657a",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huang-s-reinstatement",
+      "title": "Chairmen Mast, Moolenaar, and Crawford Release Statement on Jensen Huang's Reinstatement",
+      "editorial_approval": false
+    },
+    {
+      "index": 277,
+      "id": "445b10d63664c5a445c74a568e70abad47241f33bfc58d3cff494d599cfa151a",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+      "title": "Moolenaar: NVIDIA’s Top Lawyer Deepens National Security Concerns",
+      "editorial_approval": false
+    },
+    {
+      "index": 278,
+      "id": "04b7b1a3512511f0513b175a552dcb9be2714269a6032b965aa5b277cbb5ae7c",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china",
+      "title": "Moolenaar: “Jensen Huang Has Been Very Naive About the Challenge We Face From China”",
+      "editorial_approval": false
+    },
+    {
+      "index": 279,
+      "id": "fefb29259634212f03d2ce320f399ec70a6d1e722d8bda2f958e9fcc4a8678a1",
+      "decision": "known_link",
+      "rule": "CAND003",
+      "action": "已在正式数据中引用；仅去重链接，不判断已有陈述是否准确。",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia",
+      "title": "Statement on Jensen Huang's Reinstatement at NVIDIA",
+      "editorial_approval": false
+    },
+    {
+      "index": 280,
+      "id": "fff1450e228a6afa19639235763031540a23ee3e08ae8c20da34441cfbf1cc6f",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+      "title": "Warren Closing Questions for NVIDIA CEO Jensen Huang",
+      "editorial_approval": false
+    },
+    {
+      "index": 281,
+      "id": "67e4a1bed604dd6ae34172e6565167984e14cc29af5e750a74fffe3af2468202",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://www.banking.senate.gov/newsroom/minority/us-senators-want-to-see-nvidias-internal-investigation-of-ceos-misconduct",
+      "title": "U.S. Senators Want to See Nvidia’s Internal Investigation of CEO’s Misconduct",
+      "editorial_approval": false
+    },
+    {
+      "index": 282,
+      "id": "a61827a624704a321fb4ef7707619ba3424e43e5b89c67f5a983fc73d9c73fca",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf",
+      "title": "Wyden, Warren Question Nvidia Over Financial Reporting Changes that Obscured Sales to Singapore and China",
+      "editorial_approval": false
+    },
+    {
+      "index": 283,
+      "id": "46efe30d03b10aa8a0bbcdb46d1c34131a19a12ac8e26fedbdf2013cee278888",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://www.finance.senate.gov/ranking-members-news/wyden-and-neal-begin-to-investigate-administration-scheme-to-take-cut-of-nvidia-ai-chip-sales-to-chinese-companies-trump-and-commerce-department-reportedly-ignored-warnings-about-former-ceos",
+      "title": "Wyden and Neal Begin to Investigate Administration Scheme to Take Cut of Nvidia AI Chip Sales to Chinese Companies; Trump and Commerce Department Reportedly Ignored Warnings About ",
+      "editorial_approval": false
+    },
+    {
+      "index": 284,
+      "id": "810f310a128cb4c1e10aebb56758e63f012027b536dea04691854354c60e9843",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "title": "Hearing: Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+      "editorial_approval": false
+    },
+    {
+      "index": 285,
+      "id": "22b38be875e841e15329fd36bff68dd31f65002e0f05995cdcd2077279e6cc6f",
+      "decision": "primary_review",
+      "rule": "HUMAN001",
+      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+      "title": "参院银行委员会 · Warren质询黄仁勋逐字稿",
+      "editorial_approval": false
+    },
+    {
+      "index": 286,
+      "id": "7efca3b5192714c6078f1a9d351f745e5ec9c72736057b4fda381c9bf477489e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmlfRkw5eXpoVFEtSVJZMWZJVHU2QXE5YWRDVzREWS16a24xNTN6aHJsTHVNWEk5dmtxNVpueXZsQmVPV3pHQ2ZQQTNaVDllVWhzNmc3eWwyWENSYWVMRnFuZDBybHpFa2trZ25YVHE0eVhGYVY3NHRSNVBaaGF2Rm5wTmtkRUFuU0FBTjl5dXF5dw?oc=5",
+      "title": "Jensen Huang Reveals Affair Continued as Suspicions of Megaspeed Mounted - The New York Times",
+      "editorial_approval": false
+    },
+    {
+      "index": 287,
+      "id": "bce87c2e2131fa2c23443465e8aeee5c4a1464dd13ffabb8ad18d9884753b0a7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGRLdDVuSXlxYjB1WVZncndfM0htWU5iSVpQVUtTWFdWRHo3S0Q1Zk5sUTVlM3oyZzN2OVBOaXhNM2M3dDl1bU1fQjdhaVNTZHlPU1VhVXpUTjJfakEtZ0xVcVJyMWx1NUhQc0hvVDBKbkQ2SDZrSU1LMlktVzFQY3lBblZZdHRaTG9tcThWVjBmeWp5Y1lpTUNOQlVfUG1nYU9aUGFSQ2xlTVQ4UUp1UVl5cnJ1MUJYN2c2Y3cxdDMxbDF3QnpsdA?oc=5",
+      "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs - PBS",
+      "editorial_approval": false
+    },
+    {
+      "index": 288,
+      "id": "4b93d879d9b8d3c5ecb21ff73e499a07ee57b380d7c7f9dfff39bd2428ca338b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2RmWEhsNFVTNW9NcEVsU2tTR0EzWkRVRW1YTHZmaGxxZ25rNmxwdGlqRUxTaTVNX056SlQ1LWZiZFNuN2JTSENtUGJ6TzFtOHgtRVo0cVkySDRkQUt6eTRtY3ROcTRfRmw4WnF1NTNRZnRkMVpKN05Hb21RYWtKTHZ5dFFwMTdqMkVabHFhM3J5ZXN3QS14bk1YdjloV09SWTFSc01TLWJobjBHekNxal9DUVVVUHNERHFHZzRWZ3dUZW8?oc=5",
+      "title": "Reinstated Nvidia CEO Jensen Huang Publicly Testifies Over Spy Scandal - C-SPAN",
+      "editorial_approval": false
+    },
+    {
+      "index": 289,
+      "id": "dd5d4854ded0ac1b6c5afb5e67b0d68d65ef315df38ef3a66cd2f2bcbcc1d021",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5",
+      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
       "editorial_approval": false
     }
   ]
