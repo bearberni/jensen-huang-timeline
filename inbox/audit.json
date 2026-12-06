@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 162,
+    "metric_hold": 167,
     "primary_review": 16,
     "known_link": 2,
     "discovery_only": 109,
-    "changed_review": 4
+    "changed_review": 4,
+    "source_review": 2
   },
   "items": [
     {
@@ -2936,6 +2937,76 @@
       "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
       "url": "https://x.com/a16z/status/2121018724262293539",
       "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 294,
+      "id": "f12a47db78f7e7c3ddf81f40dee1b5907e03c77ff1dad26efdbe64113645c147",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 295,
+      "id": "503a6dcaeedf1657621cd785d92d10ff2bb9bbfeeeffd7cd0e3dd0ddb490b0c3",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 296,
+      "id": "dd243333d02937603b956f487c776301dbcfebd80968700c81f4afe2605a13d0",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 297,
+      "id": "caf166ee39b8c76a40cc6c3ee7c0ed8a61d5fa6661191697e978d7c069daa2cc",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 298,
+      "id": "31f0b9c81f7fb0900ca6de83a6043e929a11f816321858bc1cc119faa657a34e",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 299,
+      "id": "b5b392c0de47d640a02a9b125acef52f545c64aab7cfe84c114c7480c3ef299b",
+      "decision": "source_review",
+      "rule": "HUMAN001",
+      "action": "核对原始出处、日期、引用范围与等级。",
+      "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19989834",
+      "title": "NVIDIA · NT 10-Q · 2026-12-04",
+      "editorial_approval": false
+    },
+    {
+      "index": 300,
+      "id": "726bd4037a023158186e5907d56b9ce21c2344f75f50578fdd1f2873e41a582a",
+      "decision": "source_review",
+      "rule": "HUMAN001",
+      "action": "核对原始出处、日期、引用范围与等级。",
+      "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19955469",
+      "title": "NVIDIA · 8-K · 2026-11-23",
       "editorial_approval": false
     }
   ]
