@@ -100,3 +100,5 @@ Actions 自动提交使用 GITHUB_TOKEN 不会再次触发 push 工作流，因�
 ### 官方法定披露和国会文件
 
 候选补采包括 NVIDIA 的 EDGAR CIK 1045810（8-K、10-Q、10-K、延期通知及所列修订，按 accession 去重，另存 SEC 收件时间），众院外交/中国问题特设委员会和参院银行/财委的定向公告索引，以及众院书记官事件 119632。众院两个委员会联合公布的同一份 PDF 只排一条候选并保留发布入口；单独保留访谈、公布和另一场听证的日期。书记官首次读取产生当前排期候选；日期、状态、地点或列名证人变化再产生新候选，忽略导航。原文链接入队不代表读过或采纳其中说法。采集失败不推进对应记录，且不改变正式页面或人审要求。
+
+When the EDGAR submissions feed fails, NVIDIA's issuer-published SEC filings RSS supplies discovery candidates by issuer filing ID. The issuer date is not the SEC acceptance timestamp and the ID is not the accession number. If EDGAR later recovers, reviewers reconcile the official copies rather than assuming filings of the same form on the same date are identical.
