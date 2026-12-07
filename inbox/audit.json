@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 167,
+    "metric_hold": 186,
     "primary_review": 16,
     "known_link": 2,
-    "discovery_only": 109,
+    "discovery_only": 110,
     "changed_review": 4,
     "source_review": 2
   },
@@ -3007,6 +3007,206 @@
       "action": "核对原始出处、日期、引用范围与等级。",
       "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19955469",
       "title": "NVIDIA · 8-K · 2026-11-23",
+      "editorial_approval": false
+    },
+    {
+      "index": 301,
+      "id": "96da83d65d649dc52351bdbacb37e6093495cdb2595d5a3fb061a7d2c9e5f4a0",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 302,
+      "id": "b61223fb88923bbe9b7f321e1ff6a06d8efcb7fc2275499657a3968a47baacdd",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 303,
+      "id": "975f73c3aa3bff6e46d3d6a49221d6db49b5b532bae26754e1ddec613bd251fa",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 304,
+      "id": "1fc6b77ba67e3df33c1a9e89e7a1b320aff1f50aeed8623662b2ca87d4424a9c",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 305,
+      "id": "98c2ae2e622f36f3f4f3fd849b0f8d2544a363029af0c68a5b790626b2775871",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 306,
+      "id": "ad1d46d10011f90c4bb9dc705c156f940787d646bfd50cb30cbca1da79eb79a3",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 307,
+      "id": "54f537205043a331407651932dfe2b97a02db986f2a1186e0958b9a8601470d1",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 308,
+      "id": "3524279955d0d28e832d92dd624b051427ff9c00cc141c99c3f52dc3bac3979e",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 309,
+      "id": "3ce3672a8d08671277ff2042c074b4f370a862a4efbd234d09985f6b353bf093",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2124009669102551357",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 310,
+      "id": "66b119589135f3344c6053c7310f26617fa77f7cd2a1e4931c59917188b26f64",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 311,
+      "id": "0a4d6915c54d142bcb1df1fa02c0d01e1d00b92b822cb491375b5b2d7e9e9232",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 312,
+      "id": "1a15d5e9d83d01739893d4c14abff8c50c97d85567ce80ef1982d952748a6e14",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 313,
+      "id": "11e485ace25daf0b287ee4837eb1ab70fabae5e74276dcf538bb418f8b743dfc",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/bscholl/status/2121434378542931983",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 314,
+      "id": "43f8b849a6bd1703cb906f2e808f14d183975ae5e13f2a75d2877a9a9d58192b",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/amasad/status/2121377395244749097",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 315,
+      "id": "4f4d2b3bb45638a3ba05f4862e83a5193e0a717903f4e4d1937709a61012997d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/RoKhanna/status/2124939751316947075",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 316,
+      "id": "1fbd4e3d5cb73ba09115cb3500230d004e65b94fc33e5c544d85a2929e1e1b17",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 317,
+      "id": "6a4f2c1188207773933b0d397c8cc81417cd5b340a5a6f8bec88b96aba4c81c5",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 318,
+      "id": "57af3c161fcb370c21a80facb3922b97783ca06d2f8607b23e1310d40f1f851d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 319,
+      "id": "020de63d367ac1909a193a0684381a62aada088156bb8d5ff6fa62b9d4ab9fc2",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 320,
+      "id": "ec5c775e05e84eb41b157e8223e976a21b679d13f9a678d7aa128ec1a29fb424",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0laelRiamZqYnZqWVRJaEFmMW04TE5lT29EN3RlcVM0WnZJc1pGRlo0YTF0VlJhTGZrZFFmT2tobk5ER3d3b1IwSG9rUHVBUTVzZURnR3JXODgyS2JnTGJQdnpBODNqNXVaSktfOVlaV2dSbVk1a1hqTTZhVzEwNjV5ZkNYOWQ3eklXNXlTOTRsc1VTcnJjc1hhUUJENWl3YjZyQ3hxVWR3QQ?oc=5",
+      "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say - CBS News",
       "editorial_approval": false
     }
   ]
