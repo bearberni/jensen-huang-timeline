@@ -23,12 +23,12 @@
             "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors"
           },
           {
-            "date": "11-12",
+            "date": "11-11 生效",
             "title": "辞任与临时接班",
             "grade": "T1",
-            "body": "NVIDIA宣布黄辞任，Kress出任临时CEO，Jones出任董事长。",
-            "source_label": "NVIDIA《NVIDIA Announces CEO Transition》",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+            "body": "董事会11月11日接受黄仁勋辞任并任命 Jones 为董事长；Kress 随后出任临时 CEO。公司11月12日公布。",
+            "source_label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
           }
         ],
         [

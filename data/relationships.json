@@ -125,10 +125,14 @@
       "short": "任命临时 CEO",
       "title": "Colette Kress 在过渡期出任临时 CEO",
       "grade": "T1",
-      "date": "2026-11-12公告；黄于11-22复职生效",
-      "body": "NVIDIA交接公告任命Kress为临时CEO，并继续兼任CFO。",
-      "boundary": "此处标注的是11月12日至黄仁勋复职前的管理安排，不将历史临时职位显示为当前职位。",
+      "date": "11月12日公告；11月22日黄仁勋复职",
+      "body": "据 8-K，董事会在黄仁勋辞任后任命 Kress 为临时 CEO，她继续兼任 CFO。",
+      "boundary": "11月12日是公司公告日期，8-K 未单列任命日期；临时安排不代表现任职位。",
       "sources": [
+        {
+          "label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+        },
         {
           "label": "SEC · NVIDIA 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
@@ -146,17 +150,21 @@
       "object": "kress",
       "kind": "decision",
       "action": "任命临时 CEO",
-      "key_boundary": "历史过渡安排：11月12日至黄仁勋复职前。"
+      "key_boundary": "历史过渡安排，不是当前职位。"
     },
     {
       "id": "board-jones",
       "short": "任命董事长",
       "title": "Harvey C. Jones 获任董事长",
       "grade": "T1",
-      "date": "2026-11-12",
-      "body": "NVIDIA交接公告任命Harvey C. Jones为公司首任董事长。",
+      "date": "2026-11-11",
+      "body": "据 8-K，NVIDIA 董事会于11月11日任命 Harvey C. Jones 为董事长；11月12日公告称他为首任董事长。",
       "boundary": "职务任命本身有官方公告；不能由此推断个人对董事会各项决策的私下意见。",
       "sources": [
+        {
+          "label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+        },
         {
           "label": "NVIDIA 官方新闻稿",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"

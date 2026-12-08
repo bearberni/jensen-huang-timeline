@@ -22,7 +22,7 @@
     {
       "label": "财务披露",
       "title": "季报延迟，财务报告内控有重大缺陷",
-      "body": "NVIDIA于12月4日提交延迟通知，披露高管利益冲突申报、举报升级和内部信息传达方面的内控缺陷。公司称缺陷未造成已发布历史合并财报错报；该通知不是完整季报。",
+      "body": "NVIDIA于12月4日提交延迟通知，披露高管利益冲突申报、举报升级和内部信息传达方面的内控缺陷。公司称缺陷未造成已发布历史合并财报错报；该通知不是完整季报。公司不再依赖的PwC意见仅涉及财务报告内控，不是其对财务报表的审计意见。",
       "grade": "T1",
       "links": [
         {
@@ -33,8 +33,8 @@
     },
     {
       "label": "国会问询",
-      "title": "众院逐字稿已公开，参院听证已举行",
-      "body": "黄仁勋12月1日接受众院两委员会访谈，12月4日公布逐字稿；12月3日另到参院作证。他称按当时所知调查，认为Megaspeed未向中国转运芯片。这是他的证词，不是官方裁定。",
+      "title": "众院公开两份宣誓访谈；参院追加捐款质询",
+      "body": "众院先后公开黄仁勋与Teter的访谈逐字稿。Teter说公司于2025年10月封锁Megaspeed，美司法部与商务部的声明则称同年6月列单；实际停供日期仍未确认。Blumenthal另要求NVIDIA于2027年1月4日前提交白宫宴会厅捐款等材料。附件显示承诺合计2,500万美元，不是到账证明。",
       "grade": "T1",
       "links": [
         {
@@ -44,6 +44,18 @@
         {
           "label": "参院银行委员会 · Warren质询逐字稿",
           "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+        },
+        {
+          "label": "众院两委员会 · Teter宣誓访谈逐字稿（第23–26页）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23"
+        },
+        {
+          "label": "Blumenthal · 致黄仁勋的签署信函（第3–4页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3"
+        },
+        {
+          "label": "随函公布 · 两份捐款承诺书（第7–10页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
         }
       ]
     },
@@ -101,10 +113,14 @@
       ]
     },
     {
-      "date": "2026-11-12",
-      "title": "黄仁勋辞任，临时管理安排生效",
-      "body": "NVIDIA宣布黄仁勋辞去总裁、CEO及董事职务，即刻生效；Colette Kress出任临时CEO。",
+      "date": "2026-11-11",
+      "title": "黄仁勋辞任生效，Jones 获任董事长",
+      "body": "8-K 显示，董事会于11月11日接受黄仁勋辞任，即时生效，并于同日任命 Harvey C. Jones 为董事长。Colette Kress 随后出任临时 CEO，继续兼任 CFO。公司于11月12日对外公告。",
       "links": [
+        {
+          "label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+        },
         {
           "label": "NVIDIA · CEO交接公告",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
@@ -211,7 +227,7 @@
     {
       "date": "2026-12-04",
       "title": "众院公布黄仁勋12月1日访谈逐字稿",
-      "body": "众院外交委员会和中国问题特设委员会于12月4日公布访谈逐字稿；公开PDF包含涂黑内容。",
+      "body": "众院外交委员会和中国问题特设委员会于12月4日公布12月1日访谈的删节版逐字稿，公开版本的页码有跳号。",
       "links": [
         {
           "label": "众院外交委员会 · 发布访谈逐字稿",
@@ -220,6 +236,48 @@
         {
           "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
           "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
+        },
+        {
+          "label": "众院外交委员会链接的逐字稿（可读版）",
+          "url": "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "众院公开NVIDIA总法律顾问Tim Teter宣誓访谈逐字稿",
+      "body": "众院两个委员会12月7日发布Teter于12月2日接受宣誓访谈的逐字稿。Teter称，他确定NVIDIA于2025年10月把Megaspeed列入封锁名单，并表示立即告诉了黄仁勋；对于是否已于同年6月列入，他表示不确定。",
+      "links": [
+        {
+          "label": "众院两委员会 · Teter宣誓访谈逐字稿（第23–26页）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23"
+        },
+        {
+          "label": "众院中国问题特设委员会 · 发布公告",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
+        },
+        {
+          "label": "美国司法部与商务部 · 联合声明",
+          "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Blumenthal要求NVIDIA说明白宫宴会厅捐款经过",
+      "body": "参议员Richard Blumenthal于12月7日致函黄仁勋，要求在2027年1月4日前说明捐款的发起与批准经过，并提交包括H200许可及出口政策讨论在内的相关记录。随函公布的文件显示，NVIDIA于2025年10月7日和11月1日分别承诺捐出500万和2,000万美元，两份文件都选择匿名公开列名。",
+      "links": [
+        {
+          "label": "Blumenthal · 致黄仁勋的签署信函（第3–4页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3"
+        },
+        {
+          "label": "随函公布 · 两份捐款承诺书（第7–10页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
+        },
+        {
+          "label": "NVIDIA · 2025年12月16日回函",
+          "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf"
         }
       ]
     }
@@ -227,11 +285,15 @@
   "watchlist": [
     {
       "title": "众院情报委员会闭门听证",
-      "body": "已改至12月10日14:00（华盛顿；北京时间12月11日03:00），黄仁勋列名。关注是否如期举行及是否公开材料。",
+      "body": "已改至12月10日14:00（华盛顿；北京时间12月11日03:00）；主席Crawford宣布黄仁勋预计作证。尚未举行，实际出席待核。",
       "links": [
         {
           "label": "众院书记官 · 闭门听证排期（119632）",
           "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+        },
+        {
+          "label": "众院情报委员会 · 主席Crawford公告",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
         }
       ]
     },
@@ -284,9 +346,23 @@
           "url": "https://www.reuters.com/business/sp-global-places-nvidia-rating-creditwatch-negative-rising-management-governance-2026-11-25/"
         }
       ]
+    },
+    {
+      "title": "白宫宴会厅捐款质询",
+      "body": "Blumenthal要求在2027年1月4日前提供答复与资料；仍待公开回复。",
+      "links": [
+        {
+          "label": "Blumenthal · 致黄仁勋的签署信函（第3–4页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3"
+        },
+        {
+          "label": "随函公布 · 两份捐款承诺书（第7–10页）",
+          "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "audit_update": {
     "date": "2026-11-27",
     "google_news_urls_replaced": 73,
