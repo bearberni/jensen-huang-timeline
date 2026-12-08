@@ -3,8 +3,8 @@
   "periods": [
     "10/29—11/12",
     "11/16—11/18",
-    "11/23",
-    "11/24—11/26"
+    "11/22—11/23",
+    "11/24—12/04"
   ],
   "lanes": [
     {
@@ -23,12 +23,12 @@
             "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors"
           },
           {
-            "date": "11-12",
+            "date": "11-11 生效",
             "title": "辞任与临时接班",
             "grade": "T1",
-            "body": "NVIDIA宣布黄辞任，Kress出任临时CEO，Jones出任董事长。",
-            "source_label": "NVIDIA《NVIDIA Announces CEO Transition》",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+            "body": "董事会11月11日接受黄仁勋辞任并任命 Jones 为董事长；Kress 随后出任临时 CEO。公司11月12日公布。",
+            "source_label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
           }
         ],
         [
@@ -43,15 +43,24 @@
         ],
         [
           {
-            "date": "11-23",
+            "date": "11-22 生效",
             "title": "恢复职务",
             "grade": "T1",
-            "body": "董事会一致恢复黄的职务，同时明确独立调查继续。",
-            "source_label": "NVIDIA · 复职公告",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+            "body": "董事会恢复职务当日生效；11-23公布，独立调查继续。",
+            "source_label": "SEC · NVIDIA 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
           }
         ],
-        []
+        [
+          {
+            "date": "12-04",
+            "title": "季报延迟、披露内控缺陷",
+            "grade": "T1",
+            "body": "公司通知SEC季度报告延期，并披露财务报告内控重大缺陷。",
+            "source_label": "SEC · NT 10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+          }
+        ]
       ]
     },
     {
@@ -97,6 +106,14 @@
             "body": "与11-23生效的是同一规则。此处单列正式出版日期，避免混淆。",
             "source_label": "BIS · 最终列单规则",
             "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+          },
+          {
+            "date": "12-03",
+            "title": "参院公开听证举行",
+            "grade": "T1",
+            "body": "黄仁勋实际出席并回应出口管制质询；证词不是调查认定。",
+            "source_label": "参院银行委员会 · Warren质询",
+            "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
           }
         ]
       ]

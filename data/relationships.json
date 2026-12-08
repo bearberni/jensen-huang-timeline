@@ -90,13 +90,17 @@
   "relations": [
     {
       "id": "board-huang",
-      "short": "11/23 恢复职务",
+      "short": "11/22 恢复职务",
       "title": "董事会恢复黄仁勋总裁、CEO及董事职务",
       "grade": "T1",
-      "date": "2026-11-23复职；此前11-08调查、11-12辞任",
-      "body": "董事会先宣布独立调查，随后宣布黄仁勋辞任，并于11月23日一致决定恢复其职务。",
+      "date": "2026-11-22复职生效；11-23对外宣布",
+      "body": "据8-K，董事会11月22日恢复黄仁勋职务并即时生效；公司11月23日公布。",
       "boundary": "这是公司的人事与治理决定。复职公告同时说明独立调查继续，不能据此认定所有问题已经排除。",
       "sources": [
+        {
+          "label": "SEC · NVIDIA 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
         {
           "label": "NVIDIA · 复职公告",
           "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
@@ -121,10 +125,18 @@
       "short": "任命临时 CEO",
       "title": "Colette Kress 在过渡期出任临时 CEO",
       "grade": "T1",
-      "date": "2026-11-12；黄于11-23复职",
-      "body": "NVIDIA交接公告任命Kress为临时CEO，并继续兼任CFO。",
-      "boundary": "此处标注的是11月12日至黄仁勋复职前的管理安排，不将历史临时职位显示为当前职位。",
+      "date": "11月12日公告；11月22日黄仁勋复职",
+      "body": "据 8-K，董事会在黄仁勋辞任后任命 Kress 为临时 CEO，她继续兼任 CFO。",
+      "boundary": "11月12日是公司公告日期，8-K 未单列任命日期；临时安排不代表现任职位。",
       "sources": [
+        {
+          "label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+        },
+        {
+          "label": "SEC · NVIDIA 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
         {
           "label": "NVIDIA 官方新闻稿",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
@@ -138,17 +150,21 @@
       "object": "kress",
       "kind": "decision",
       "action": "任命临时 CEO",
-      "key_boundary": "历史过渡安排：11月12日至黄仁勋复职前。"
+      "key_boundary": "历史过渡安排，不是当前职位。"
     },
     {
       "id": "board-jones",
       "short": "任命董事长",
       "title": "Harvey C. Jones 获任董事长",
       "grade": "T1",
-      "date": "2026-11-12",
-      "body": "NVIDIA交接公告任命Harvey C. Jones为公司首任董事长。",
+      "date": "2026-11-11",
+      "body": "据 8-K，NVIDIA 董事会于11月11日任命 Harvey C. Jones 为董事长；11月12日公告称他为首任董事长。",
       "boundary": "职务任命本身有官方公告；不能由此推断个人对董事会各项决策的私下意见。",
       "sources": [
+        {
+          "label": "NVIDIA 8-K · 辞任与过渡安排（Item 5.02）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+        },
         {
           "label": "NVIDIA 官方新闻稿",
           "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
@@ -338,8 +354,8 @@
       "title": "国会委员会要求材料、访谈及公开证词",
       "grade": "T1",
       "date": "2026-11-18、11-23发布；12月安排",
-      "body": "众院能源商务委员会要求不晚于12月2日提供简报；其他委员会与参院银行委员会分别公布访谈及听证安排。",
-      "boundary": "不同委员会、文件和日期分别记录。要求答复或安排作证不等于认定违法，也不表示尚未来临的听证已经举行。",
+      "body": "众院不同委员会分别提出简报、访谈与听证要求；黄仁勋12月1日接受众院访谈、12月3日到参院公开作证。",
+      "boundary": "不同委员会、文件和日期分别记录。下次闭门听证的排期与实际出席分开；问询不是调查结论。",
       "sources": [
         {
           "label": "众院能源商务委员会：要求Nvidia及商务部提供简报",
@@ -352,13 +368,25 @@
         {
           "label": "参院银行委员会公开听证日程",
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
+        },
+        {
+          "label": "参院银行委员会 · Warren质询逐字稿",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+        },
+        {
+          "label": "众院书记官 · 闭门听证排期（119632）",
+          "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
         }
       ],
       "subject": "congress",
       "object": "nvidia",
       "kind": "oversight",
       "action": "要求简报与证词",
-      "key_boundary": "公布未来安排，不表示听证已举行。"
+      "key_boundary": "访谈和参院听证已举行；另一场闭门听证仍是排期。"
     },
     {
       "id": "alice-intelligence",
@@ -613,7 +641,7 @@
           435,
           240
         ],
-        "text": "11/23 恢复职务"
+        "text": "11/22 恢复职务"
       },
       "board-kress": {
         "path": "M 271 240 Q 225 169 162 125",
