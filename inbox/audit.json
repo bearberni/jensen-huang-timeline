@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 246,
+    "metric_hold": 265,
     "primary_review": 18,
     "known_link": 2,
-    "discovery_only": 135,
-    "changed_review": 5,
+    "discovery_only": 141,
+    "changed_review": 6,
     "source_review": 4
   },
   "items": [
@@ -4107,6 +4107,266 @@
       "action": "哈希变化不代表事实变化；核对正文及受影响陈述。",
       "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
       "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 411,
+      "id": "4aa7b3a8b4964d766929a483bf30bbd9248290a72c03be55672f514182a132d6",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 412,
+      "id": "1e68a7d7fa03d76265a2e0a5f9d2d93bc4a33945bd839fcc55079aea1d734de2",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 413,
+      "id": "99b9c58587780f740e002cdcb4ff3c28e0024769eb00ab5f1a64c3689e8f6f03",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 414,
+      "id": "fab7030008d4c3f10be46c675c37f008ac26f33e3877a115b4515b06d5909332",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 415,
+      "id": "34fdc4bbcf05c2db0caf2d9e7099decbd607a90103fcea6f91bcadd65865852b",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 416,
+      "id": "d93fbd48ec95583fac429a96702ef51c0b4ee78d4847c386ce34f66e7fd4622f",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 417,
+      "id": "9ef89f3307e15ca87f738d4867cc5428e911439a1566b3f7b91ee41e5222d930",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 418,
+      "id": "3aad3ace85d340ef4a2f2dee538459f3334f8e3333989981edf549478558f225",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 419,
+      "id": "f386aa0ae366e3837d6a4fdc46b7144fc89706b44d8602ffd2b06b8d9ff61c1c",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2124009669102551357",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 420,
+      "id": "f6a0d50b9ec55b23d224f4dd3990da87fb7cecfea97c10a563e9aaed93fee37b",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 421,
+      "id": "9b6f3efee5c19bd80bb4542fefa26d7cdc5293ccc7f69d344be684bc08e09f04",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 422,
+      "id": "7a39d6b3c333de05ff31f756b83afac665b20fa72af0cd754ebcbcdf9b291e07",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/garrytan/status/2121462697787342932",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 423,
+      "id": "3a8decfea6d1c9e63072cde2d138b11ccbae1b0212fb6f81161944d696070fc4",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/tobi/status/2121001100166001049",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 424,
+      "id": "2108f5c881cd0759d546c52549d4f66d0004b6bf08dbde15b6037fccebe78b4d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 425,
+      "id": "f76bd28713b7ee5b8c0dbb43e4e58106b88edd532119e70d88fde49d5cebc237",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/RoKhanna/status/2124939751316947075",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 426,
+      "id": "e42cbd7a111fe4f9ff5e9b7234d944783f889c99ad148daac909ca855af902bb",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 427,
+      "id": "d9abd0a7d9cf45782834476884c79a137358cf7dd5e68a20c990d8e9eed67fe9",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 428,
+      "id": "d63a50e4de8a476185057527b29108010f48293dcfb686fbc95fe57e0efab031",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 429,
+      "id": "674884783d3465eef6d551661e10c53f85309e48ef221b29ddebc840e1fbd68d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 430,
+      "id": "cac33d1c52b58abb3a613e5f4cc03913ce67f415f0c93a23b0518fc4d98fe185",
+      "decision": "changed_review",
+      "rule": "HUMAN001",
+      "action": "哈希变化不代表事实变化；核对正文及受影响陈述。",
+      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "title": "Hearing: Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+      "editorial_approval": false
+    },
+    {
+      "index": 431,
+      "id": "dd818cb2c2e256871161f216d4016963797d4eb97d9fbd93bd6fccf5f897c80c",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2c1WjRmU01hb21SVnppVkIwY0FrekhEQWF0WmMxLTB5Z0F0X3d6UkhwMTZjb3p5aU50OWwwMURvbGVrbWVULWY4ZjFIWDMwcEt1UVlwQUIxb2NDM1B0OXpmZk5KMzFrcnhuei1aVXdsUGpZV2RaSXNRaVk1TUpyTUt5bnZiUHgt?oc=5",
+      "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk - The New York Times",
+      "editorial_approval": false
+    },
+    {
+      "index": 432,
+      "id": "cee12784aa2857b1ae57273a101b9ea11801f5787d4b5242d8c3980955ddc986",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5",
+      "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee - Yahoo Finance",
+      "editorial_approval": false
+    },
+    {
+      "index": 433,
+      "id": "99f93e239cdf7580cdb1a2af3aeb2a9f45bb64c7d53bdbee99025ea70ca636e8",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWthUVlnSUV3LUFwa3lMS3R0R1ZtWDg1TWJCWW5FM1gySjRXcGVfVXhXaVk5SmNnV2pGWDFZQngtWl9qd0I1QzNiVEQ3c1JrU1luSnlkT05Qa0JfLVpmRDRUSDJ5OTdsRmtmMGNoMHo2OTZYSzJCWllaTjJBVHNNd1hJMmcxWVFXZUVTWFE4RnpnT1BySllxWlZhekJZY3JjM0Z5bUxJQ2tFdzZRMk5ubEFTeHZ5czdLc0pmODdXSzg0c1NZ?oc=5",
+      "title": "Vance Says US Told Nvidia's Jensen Huang He Is Not Under Investigation - U.S. News & World Report",
+      "editorial_approval": false
+    },
+    {
+      "index": 434,
+      "id": "d1f5856b487fad6a5b99ab0dfcbca009ead515941e9572072a4a043e7deadc2e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5",
+      "title": "Child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang - Yahoo",
+      "editorial_approval": false
+    },
+    {
+      "index": 435,
+      "id": "f2df904507909d9a05bf10f6dcddb30b34162fa88a96e32caf341875ed107b2f",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
+      "editorial_approval": false
+    },
+    {
+      "index": 436,
+      "id": "0f8e154e12cc8c57190b7e3a68f6c94e864af3d679694c709c38e8e1c57bf07b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFdoR2R4Rms0eVNaVFhlbU1sSnBDQmxHN2QxMmN1eVRTTlQyb2czdlJZMzA5MHBINUdiR1VybEZBeFliY0FuX29IYXJKQzRZX3ZxZnJzR1FtMVAxV0hNSjFCdUZLbldlUUpKX1B4bTNUbVpGdl95Wk56M1U5aWk4REltU2RiZ3NsX1BJbTA4WU9IbmpheFBtZzIwRW5NSnFwcmMtb0t2RW8zdjR5NFhRMTJVQVkyNDlS?oc=5",
+      "title": "Most Americans call Trump’s push to reinstate Nvidia CEO inappropriate - The Washington Post",
       "editorial_approval": false
     }
   ]
