@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 265,
+    "metric_hold": 283,
     "primary_review": 18,
     "known_link": 2,
-    "discovery_only": 141,
+    "discovery_only": 145,
     "changed_review": 6,
     "source_review": 4
   },
@@ -4367,6 +4367,226 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFdoR2R4Rms0eVNaVFhlbU1sSnBDQmxHN2QxMmN1eVRTTlQyb2czdlJZMzA5MHBINUdiR1VybEZBeFliY0FuX29IYXJKQzRZX3ZxZnJzR1FtMVAxV0hNSjFCdUZLbldlUUpKX1B4bTNUbVpGdl95Wk56M1U5aWk4REltU2RiZ3NsX1BJbTA4WU9IbmpheFBtZzIwRW5NSnFwcmMtb0t2RW8zdjR5NFhRMTJVQVkyNDlS?oc=5",
       "title": "Most Americans call Trump’s push to reinstate Nvidia CEO inappropriate - The Washington Post",
+      "editorial_approval": false
+    },
+    {
+      "index": 437,
+      "id": "7d2c220b5518fcc7569ba6a24a95789901d260568b48ca2111cff35730e42df8",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 438,
+      "id": "9b6344bd1c2f376b678cfc94a721c77cb9d724d7fa5c593c4a93badfd52f45df",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 439,
+      "id": "fe75ff3016b8a4520b92ad6c6248beb76a5bebbf8e7250b5f9fdb549cffc1860",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 440,
+      "id": "da1284d8bc74660f72334751948dfff12b518cf5c7cf9197995e30cc95735ba3",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 441,
+      "id": "0902ea6118007c5df02feb232a62d415a085227a16eee1af755942e991896d57",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 442,
+      "id": "2d7b702aa0e410e21409fe1889c773dc3cd9c10cb3ee3641981b0125d3864907",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 443,
+      "id": "d4c4f05fbc838de5a13e960baf51353dc501dfd33a15860a31c21f3693d32af8",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 444,
+      "id": "e131d3bcb4d94a45a0c7c539ffa459743b2f38f4d50ee9da3302e1ce280b004f",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 445,
+      "id": "1d3a821eae4b39cf41dd6f3c0b73cd9a6b0b15d0ee74f8e14f5e534996687111",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2124888806168080611",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 446,
+      "id": "b55bd5cc89842b34d47473ca8a55f7c4078de82794c45549089730b0302ee86f",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 447,
+      "id": "478fdf14d825f7e4c9806a74c4cb4d1c5116f37ed3cb1719607015916b413eae",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 448,
+      "id": "91520c0736afd628792cfe3b9613339420713d502338a86c7fbb6d67c00ef619",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 449,
+      "id": "cfaca7b446b887aac513cbcd0e67d35806324270cfa3728a6bff8368dbfd59e1",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/amasad/status/2121377395244749097",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 450,
+      "id": "bd1deb39aa011c40aef2e02e3e5cd17dc8ad2da32435ac7e328b2257535d54eb",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/RoKhanna/status/2124939751316947075",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 451,
+      "id": "aff386470904503b266dc7bc6bbd9fe0dee2f054e04df835f7c1f0782bd2fb4e",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 452,
+      "id": "77b4f6d963bc8e825d9daa2ac0b598d3cf60da5e7a74b5e600a65d56cd92780a",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 453,
+      "id": "cd11f8cda5f320a22178e0c765e0c7994a11540deed88b288a4fccf57dbda850",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 454,
+      "id": "3048dccbc7217d56fefc05b2016aa9b3eea4608abfa15400d31800333c7f2b1d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 455,
+      "id": "6f3817880dd4575ae3b891f7f747ca278df9ff03014e2680cbeaaedf3a3329eb",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+      "editorial_approval": false
+    },
+    {
+      "index": 456,
+      "id": "b00e67fabb858a16c5583444eb85b69525544b6a145e916559bcf39fae6e37da",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGJLQXZPX3ZJWExqLThzOU9lenQ0d05UYV9zbGxHdXJES0R6TTEzdlR6d1pERF92cTBSUGwtT2FzZGUwUG5PSHlyZS1vMmRJQm9Ud3pGaWQ3SkJqR2QwTUt6VldlS1FVaWdVeXk5b21HTmJ4VlEtTU9GTzRkTk9GZDZSQXR1YVk?oc=5",
+      "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China - CBS News",
+      "editorial_approval": false
+    },
+    {
+      "index": 457,
+      "id": "cd70d117c62f03f20dcb79f6888ffedfceb24e09c85846929a7874c845c7a5e6",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2c1WjRmU01hb21SVnppVkIwY0FrekhEQWF0WmMxLTB5Z0F0X3d6UkhwMTZjb3p5aU50OWwwMURvbGVrbWVULWY4ZjFIWDMwcEt1UVlwQUIxb2NDM1B0OXpmZk5KMzFrcnhuei1aVXdsUGpZV2RaSXNRaVk1TUpyTUt5bnZiUHgt?oc=5",
+      "title": "Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk - The New York Times",
+      "editorial_approval": false
+    },
+    {
+      "index": 458,
+      "id": "5ca206704d29b0188f29bb0b1de76a8d4fef0e9d6cb6cdd86faf8788cb984649",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWEwxOTBYQ0tPM2NuTFZJME93OG54UGdmUDBPZWhMRmRqa2QwNDJCWncyY3hDb3pXbHNpaERXTks5OGh5MFhzUDUxWF9DTUoydE52dTR5VFRmZVJ4bEFDWUlnRzRVYWlqLUZQTFNJS05na1FoQmEtVVF0TnBvVV9sSmpZSGI0TXdpUlpyVURUeWlHM2tnVlVFUWZhazEwOUxtY3dQdDJnTGxXb0VH?oc=5",
+      "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia - PBS",
       "editorial_approval": false
     }
   ]
