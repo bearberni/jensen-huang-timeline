@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 283,
+    "metric_hold": 301,
     "primary_review": 18,
     "known_link": 2,
-    "discovery_only": 145,
-    "changed_review": 6,
+    "discovery_only": 146,
+    "changed_review": 7,
     "source_review": 4
   },
   "items": [
@@ -4587,6 +4587,206 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWEwxOTBYQ0tPM2NuTFZJME93OG54UGdmUDBPZWhMRmRqa2QwNDJCWncyY3hDb3pXbHNpaERXTks5OGh5MFhzUDUxWF9DTUoydE52dTR5VFRmZVJ4bEFDWUlnRzRVYWlqLUZQTFNJS05na1FoQmEtVVF0TnBvVV9sSmpZSGI0TXdpUlpyVURUeWlHM2tnVlVFUWZhazEwOUxtY3dQdDJnTGxXb0VH?oc=5",
       "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia - PBS",
+      "editorial_approval": false
+    },
+    {
+      "index": 459,
+      "id": "e136fc72bcab86828312a45c70bba8c36816cb6b9ee769f0a88a124bf2c208df",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 460,
+      "id": "f95c75177425b571bd0982f4694c014c485730c9da2ed0436a36d6c8a956c79a",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 461,
+      "id": "7ca479edf72e08834419b5d9a024b3e0ceeac23dff92bb8938d9a4c0c2ba8a71",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 462,
+      "id": "5ffe2b739121bd8cd4f8fa5e0d8f67a21588b8aed35859489c4fb05cae7e2488",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 463,
+      "id": "52ee1195b5590342127711b8cb0cd0b2cfe89b3be1995ec6fb536c0eb63d1bee",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 464,
+      "id": "3eb2272d1dbdf1748d2631994729bd5cdd1dbc3f723e02048febfb02a65a2360",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 465,
+      "id": "33713e4b10bb9fb985327d0253482ae3ad7dfbf9379cdb9df0b061c36f0ab7f0",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 466,
+      "id": "684ecf0c40304d778c12ff6e0b8b23d5a21b95b6d0623a9ad9c4f8a0eb9ef497",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 467,
+      "id": "06f94f0335e54affd62a54e4e095934012879ce90c5a2b2b3505ac065c3a4af0",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 468,
+      "id": "0a112a802d95073dcc406b44922251dcd9289521e3fc49511e67bf0c59f9aa9a",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 469,
+      "id": "e93b303b2d162a0c0c87d71d8ac8b35ffc4ad37e52493bd14fddb5dcf01c1032",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/garrytan/status/2121462697787342932",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 470,
+      "id": "3556d6148e732cee03eea74c6fa02a56f29c490890deb4dd6fa7729c9231cec7",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/tobi/status/2121001100166001049",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 471,
+      "id": "82f4405c7112964f4083d45fcd77f7eb4c91cac012c74709586e114e73d59232",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 472,
+      "id": "1452ffc35ef5f79253c62d5b765810d54d30bb703bc76bd65b87fca9464b50ed",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/bscholl/status/2121434378542931983",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 473,
+      "id": "ac4f88274aba9c718bca5cd93d5f1d1bbfc8560bd95bb323d6b1984c2885ed90",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 474,
+      "id": "f59452bf4833031acc3066757f8ac23aae560c89f0b30396b83060d034f1709a",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 475,
+      "id": "ebfaf5fd392db9198857a352da8c290d35f77795cbbad759457893d26cbec5d4",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 476,
+      "id": "ce88ce5a6318e309ccd2378d8f7bc433cea6caaef1bda7a0429ccd9655990085",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://news.ycombinator.com/item?id=50467087",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 477,
+      "id": "5958b6cc647ceb462c9e66146c4faa6b0c05b6f4866658b250e08d4346a87854",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEw5Z2hJZW45aVE5a24xdlNhQndaNDIxb1BaM01hcEVlRXpzUTg3TTBFWm8tMGpkRnlzTG1kODJOaXdDXzBzMWwxRFZ4aEJnUnFncHlHR3pyOVVJTzJXWlBaeGo5aGdlZkhtY1U3eW84WURvUk5QcDF4Q1BKSGxuYXhuSVZiR3k5QUFNNnBsdWVsdkdndVl3TGJB0gGfAUFVX3lxTE1hdm5Hd1dBUlVIVTNZLWp4enhqVzZHZnhjbmpsUEhZRmVHNGNKUFVLMndpaG91Z1puVHpmS3pNOHdPcnRxQUpXUWswZzlxNWY0UldQRjF2aUEwY1RRZjIyZlFFMWlfbkcxN2MwZlp0bGhoQXF0cUNOeGlPSTRPb2RyZHRSaGNBLTV0ZG5rWEs1T2tkRjdmQkRpZzV3UDdFcw?oc=5",
+      "title": "Most say Trump push to reinstate Huang inappropriate: Survey - The Hill",
+      "editorial_approval": false
+    },
+    {
+      "index": 478,
+      "id": "d9df1d41c6966a366f1cd6566c720b8e7913a088e85db82cafc3c86ed99803aa",
+      "decision": "changed_review",
+      "rule": "HUMAN001",
+      "action": "哈希变化不代表事实变化；核对正文及受影响陈述。",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "title": null,
       "editorial_approval": false
     }
   ]
