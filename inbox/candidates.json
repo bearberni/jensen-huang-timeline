@@ -83988,5 +83988,4911 @@
     "status": "needs_human_review",
     "id": "d9df1d41c6966a366f1cd6566c720b8e7913a088e85db82cafc3c86ed99803aa",
     "discovered_at": "2026-12-13T13:19:10.078224+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/elonmusk/status/2121345211959804234",
+    "payload": {
+      "record": "musk-petition",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 228708,
+          "raw_value": 228708,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 7476,
+          "raw_value": 7476,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 228009,
+          "raw_value": 228009,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 7437,
+          "raw_value": 7437,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 228009,
+        "in_reply_to_screen_name": "yunta_tsai",
+        "in_reply_to_status_id_str": "2121242163644412202",
+        "in_reply_to_user_id_str": "1577705091737432070",
+        "lang": "en",
+        "created_at": "2026-11-13T20:51:25.000Z",
+        "display_text_range": [
+          12,
+          77
+        ],
+        "entities": {
+          "user_mentions": [
+            {
+              "id_str": "1577705091737432070",
+              "indices": [
+                0,
+                11
+              ],
+              "name": "Yun-Ta Tsai",
+              "screen_name": "yunta_tsai"
+            }
+          ]
+        },
+        "id_str": "2121345211959804234",
+        "text": "@yunta_tsai A petition is underway to reinstate Jensen and I’m signing it too",
+        "user": {
+          "id_str": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg"
+            },
+            "description": "X",
+            "url": {
+              "url": "https://twitter.com/X",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121345211959804234"
+          ],
+          "editable_until_msecs": "1794606685000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "conversation_count": 7437,
+        "news_action_type": "conversation",
+        "parent": {
+          "favorite_count": 19819,
+          "lang": "en",
+          "reply_count": 312,
+          "retweet_count": 1263,
+          "created_at": "2026-11-13T14:01:57.000Z",
+          "display_text_range": [
+            0,
+            278
+          ],
+          "entities": {},
+          "id_str": "2121242163644412202",
+          "text": "If NVIDIA employees want Jensen back, they should start with “NVIDIA is nothing without its people” - resign and chill.\n\nGood GPU engineers are very hard to find and even harder to replace than ML engineers.\n\nEngineers should take their destiny into their own hands if they love",
+          "user": {
+            "id_str": "1577705091737432070",
+            "name": "Yun-Ta Tsai",
+            "screen_name": "yunta_tsai",
+            "is_blue_verified": true,
+            "profile_image_shape": "Circle",
+            "verified": false,
+            "profile_image_url_https": "https://pbs.twimg.com/profile_images/2035915849819938816/b6kIsNMe_normal.jpg"
+          },
+          "edit_control": {
+            "edit_tweet_ids": [
+              "2121242163644412202"
+            ],
+            "editable_until_msecs": "1794582117000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "isEdited": false,
+          "isStaleEdit": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121345211959804234&lang=en&token=554eholwres",
+      "captured_at": "2026-12-14T13:57:17.887629+00:00",
+      "response_sha256": "493a457171e81dd2826d102056d1d3509046568fce32fd0e9ee17f6f4b54b3ae"
+    },
+    "status": "needs_human_review",
+    "id": "e0e65c28b578809a6d8735bb742f10189746d8668ea1b8a4ddbe942a6bfc9f34",
+    "discovered_at": "2026-12-14T13:57:18.888525+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/elonmusk/status/2124942828274925651",
+    "payload": {
+      "record": "musk-return",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 201040,
+          "raw_value": 201040,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6108,
+          "raw_value": 6108,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 200308,
+          "raw_value": 200308,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6084,
+          "raw_value": 6084,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 200308,
+        "lang": "en",
+        "created_at": "2026-11-23T19:07:04.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "entities": {},
+        "id_str": "2124942828274925651",
+        "text": "Everyone I know at Nvidia wanted Jensen back and it shows",
+        "user": {
+          "id_str": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg"
+            },
+            "description": "X",
+            "url": {
+              "url": "https://twitter.com/X",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2124942828274925651"
+          ],
+          "editable_until_msecs": "1795464424000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 6084,
+        "news_action_type": "conversation",
+        "quoted_tweet": {
+          "favorite_count": 44704,
+          "lang": "en",
+          "possibly_sensitive": false,
+          "reply_count": 1493,
+          "retweet_count": 4437,
+          "created_at": "2026-11-23T18:56:46.000Z",
+          "display_text_range": [
+            0,
+            275
+          ],
+          "entities": {
+            "media": [
+              {
+                "display_url": "pic.x.com/rEzIGhsJsR",
+                "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/video/1",
+                "indices": [
+                  276,
+                  299
+                ],
+                "url": "https://t.co/rEzIGhsJsR"
+              }
+            ]
+          },
+          "id_str": "2124940234932596890",
+          "text": "Scenes from Nvidia headquarters as Jensen comes back. The Nvidia employees wanted him back more than anything.\n\nGrateful to the President, everyone in the administration, everyone who signed the petition, everyone who supported Jensen publicly, everyone who called the board, https://t.co/rEzIGhsJsR",
+          "user": {
+            "id_str": "340387261",
+            "name": "Gavin Baker",
+            "screen_name": "GavinSBaker",
+            "is_blue_verified": true,
+            "profile_image_shape": "Circle",
+            "verified": false,
+            "profile_image_url_https": "https://pbs.twimg.com/profile_images/2121420454007287808/qfwPVEKD_normal.jpg"
+          },
+          "edit_control": {
+            "edit_tweet_ids": [
+              "2124940234932596890"
+            ],
+            "editable_until_msecs": "1795463806000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "mediaDetails": [
+            {
+              "additional_media_info": {},
+              "display_url": "pic.x.com/rEzIGhsJsR",
+              "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/video/1",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "indices": [
+                276,
+                299
+              ],
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2124940157920890881/img/9gK6canT4pNY6CAu.jpg",
+              "original_info": {
+                "focus_rects": [],
+                "height": 3840,
+                "width": 2160
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "resize": "fit",
+                  "w": 1152
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 675
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 383
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "video",
+              "url": "https://t.co/rEzIGhsJsR",
+              "video_info": {
+                "aspect_ratio": [
+                  9,
+                  16
+                ],
+                "duration_millis": 32879,
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/pl/J-A8iPBB5H_pZx5N.m3u8?v=cfc"
+                  },
+                  {
+                    "bitrate": 632000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/320x568/G8yxmv9jK1acPvsV.mp4"
+                  },
+                  {
+                    "bitrate": 950000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/480x852/A7Nxmj5beQeDvRik.mp4"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/720x1280/7AUIzd22GQ9Bw-68.mp4"
+                  },
+                  {
+                    "bitrate": 10368000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/1080x1920/nc6Jbu5Sm8IShLai.mp4"
+                  },
+                  {
+                    "bitrate": 25128000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/2160x3840/N6acBXZ62gcztI3H.mp4"
+                  }
+                ]
+              }
+            },
+            {
+              "display_url": "pic.x.com/rEzIGhsJsR",
+              "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/photo/2",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "indices": [
+                276,
+                299
+              ],
+              "media_url_https": "https://pbs.twimg.com/media/HX1N0KmXAAALFMw.jpg",
+              "original_info": {
+                "focus_rects": [
+                  {
+                    "h": 1147,
+                    "w": 2048,
+                    "x": 0,
+                    "y": 92
+                  },
+                  {
+                    "h": 1536,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1536,
+                    "w": 1347,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1536,
+                    "w": 768,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1536,
+                    "w": 2048,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 1536,
+                "width": 2048
+              },
+              "sizes": {
+                "large": {
+                  "h": 1536,
+                  "resize": "fit",
+                  "w": 2048
+                },
+                "medium": {
+                  "h": 900,
+                  "resize": "fit",
+                  "w": 1200
+                },
+                "small": {
+                  "h": 510,
+                  "resize": "fit",
+                  "w": 680
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/rEzIGhsJsR"
+            },
+            {
+              "display_url": "pic.x.com/rEzIGhsJsR",
+              "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/photo/3",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "indices": [
+                276,
+                299
+              ],
+              "media_url_https": "https://pbs.twimg.com/media/HX1N0KkWAAEs0Fj.jpg",
+              "original_info": {
+                "focus_rects": [
+                  {
+                    "h": 739,
+                    "w": 1319,
+                    "x": 0,
+                    "y": 699
+                  },
+                  {
+                    "h": 1319,
+                    "w": 1319,
+                    "x": 0,
+                    "y": 409
+                  },
+                  {
+                    "h": 1504,
+                    "w": 1319,
+                    "x": 0,
+                    "y": 316
+                  },
+                  {
+                    "h": 1858,
+                    "w": 929,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1858,
+                    "w": 1319,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 1858,
+                "width": 1319
+              },
+              "sizes": {
+                "large": {
+                  "h": 1858,
+                  "resize": "fit",
+                  "w": 1319
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 852
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 483
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/rEzIGhsJsR"
+            }
+          ],
+          "photos": [
+            {
+              "backgroundColor": {
+                "red": 204,
+                "green": 214,
+                "blue": 221
+              },
+              "cropCandidates": [
+                {
+                  "h": 1147,
+                  "w": 2048,
+                  "x": 0,
+                  "y": 92
+                },
+                {
+                  "h": 1536,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 1347,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 768,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 2048,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "expandedUrl": "https://x.com/GavinSBaker/status/2124940234932596890/photo/2",
+              "url": "https://pbs.twimg.com/media/HX1N0KmXAAALFMw.jpg",
+              "width": 2048,
+              "height": 1536
+            },
+            {
+              "backgroundColor": {
+                "red": 204,
+                "green": 214,
+                "blue": 221
+              },
+              "cropCandidates": [
+                {
+                  "h": 739,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 699
+                },
+                {
+                  "h": 1319,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 409
+                },
+                {
+                  "h": 1504,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 316
+                },
+                {
+                  "h": 1858,
+                  "w": 929,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1858,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "expandedUrl": "https://x.com/GavinSBaker/status/2124940234932596890/photo/3",
+              "url": "https://pbs.twimg.com/media/HX1N0KkWAAEs0Fj.jpg",
+              "width": 1319,
+              "height": 1858
+            }
+          ],
+          "video": {
+            "aspectRatio": [
+              9,
+              16
+            ],
+            "contentType": "media_entity",
+            "durationMs": 32879,
+            "mediaAvailability": {
+              "status": "available"
+            },
+            "poster": "https://pbs.twimg.com/amplify_video_thumb/2124940157920890881/img/9gK6canT4pNY6CAu.jpg",
+            "variants": [
+              {
+                "type": "application/x-mpegURL",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/pl/J-A8iPBB5H_pZx5N.m3u8?v=cfc"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/320x568/G8yxmv9jK1acPvsV.mp4"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/480x852/A7Nxmj5beQeDvRik.mp4"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/720x1280/7AUIzd22GQ9Bw-68.mp4"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/1080x1920/nc6Jbu5Sm8IShLai.mp4"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/2160x3840/N6acBXZ62gcztI3H.mp4"
+              }
+            ],
+            "videoId": {
+              "type": "tweet",
+              "id": "2124940234932596890"
+            },
+            "viewCount": 0
+          },
+          "isEdited": false,
+          "isStaleEdit": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2124942828274925651&lang=en&token=55fpde5fa4g",
+      "captured_at": "2026-12-14T13:57:18.611837+00:00",
+      "response_sha256": "d91c355422c761ad097c1a4d7d4b6dd62d3c42f2fbe99d03103104ec1d5d600e"
+    },
+    "status": "needs_human_review",
+    "id": "411d8392647a28378669f74606933f65126457371b2bfd7710a48b764faf5d91",
+    "discovered_at": "2026-12-14T13:57:18.888719+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/elonmusk/status/2121118775210868871",
+    "payload": {
+      "record": "musk-jensen",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 152512,
+          "raw_value": 152512,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6214,
+          "raw_value": 6214,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 152031,
+          "raw_value": 152031,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 6182,
+          "raw_value": 6182,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 152031,
+        "lang": "no",
+        "created_at": "2026-11-13T05:51:39.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "entities": {},
+        "id_str": "2121118775210868871",
+        "text": "Jensen",
+        "user": {
+          "id_str": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg"
+            },
+            "description": "X",
+            "url": {
+              "url": "https://twitter.com/X",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121118775210868871"
+          ],
+          "editable_until_msecs": "1794552699000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 6182,
+        "news_action_type": "conversation",
+        "quoted_tweet": {
+          "favorite_count": 23316,
+          "lang": "en",
+          "possibly_sensitive": false,
+          "reply_count": 429,
+          "retweet_count": 2624,
+          "created_at": "2026-11-12T23:14:05.000Z",
+          "display_text_range": [
+            0,
+            70
+          ],
+          "entities": {
+            "media": [
+              {
+                "display_url": "pic.x.com/tJR2eyyOJj",
+                "expanded_url": "https://x.com/a16z/status/2121018724262293539/video/1",
+                "indices": [
+                  71,
+                  94
+                ],
+                "url": "https://t.co/tJR2eyyOJj"
+              }
+            ]
+          },
+          "id_str": "2121018724262293539",
+          "text": "\" You're gonna be remembered forever because some things are eternal.\" https://t.co/tJR2eyyOJj",
+          "user": {
+            "id_str": "64844802",
+            "name": "a16z",
+            "screen_name": "a16z",
+            "is_blue_verified": false,
+            "profile_image_shape": "Square",
+            "verified": false,
+            "verified_type": "Business",
+            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_normal.png"
+          },
+          "edit_control": {
+            "edit_tweet_ids": [
+              "2121018724262293539"
+            ],
+            "editable_until_msecs": "1794528845000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "mediaDetails": [
+            {
+              "additional_media_info": {},
+              "display_url": "pic.x.com/tJR2eyyOJj",
+              "expanded_url": "https://x.com/a16z/status/2121018724262293539/video/1",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "indices": [
+                71,
+                94
+              ],
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2121018650459316224/img/ZqFbT5LPKY_bmi0w.jpg",
+              "original_info": {
+                "focus_rects": [],
+                "height": 720,
+                "width": 1280
+              },
+              "sizes": {
+                "large": {
+                  "h": 720,
+                  "resize": "fit",
+                  "w": 1280
+                },
+                "medium": {
+                  "h": 675,
+                  "resize": "fit",
+                  "w": 1200
+                },
+                "small": {
+                  "h": 383,
+                  "resize": "fit",
+                  "w": 680
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "video",
+              "url": "https://t.co/tJR2eyyOJj",
+              "video_info": {
+                "aspect_ratio": [
+                  16,
+                  9
+                ],
+                "duration_millis": 138600,
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/2121018650459316224/pl/2yoXz4OXZIEf5nRK.m3u8?tag=16"
+                  },
+                  {
+                    "bitrate": 288000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/480x270/QBDGACysJ0fiMEkO.mp4?tag=16"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/640x360/vL2EpidE6rpOysZd.mp4?tag=16"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/1280x720/DRkIpKumGbm0s9IM.mp4?tag=16"
+                  }
+                ]
+              }
+            }
+          ],
+          "photos": [],
+          "video": {
+            "aspectRatio": [
+              16,
+              9
+            ],
+            "contentType": "media_entity",
+            "durationMs": 138600,
+            "mediaAvailability": {
+              "status": "available"
+            },
+            "poster": "https://pbs.twimg.com/amplify_video_thumb/2121018650459316224/img/ZqFbT5LPKY_bmi0w.jpg",
+            "variants": [
+              {
+                "type": "application/x-mpegURL",
+                "src": "https://video.twimg.com/amplify_video/2121018650459316224/pl/2yoXz4OXZIEf5nRK.m3u8?tag=16"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/480x270/QBDGACysJ0fiMEkO.mp4?tag=16"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/640x360/vL2EpidE6rpOysZd.mp4?tag=16"
+              },
+              {
+                "type": "video/mp4",
+                "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/1280x720/DRkIpKumGbm0s9IM.mp4?tag=16"
+              }
+            ],
+            "videoId": {
+              "type": "tweet",
+              "id": "2121018724262293539"
+            },
+            "viewCount": 0
+          },
+          "isEdited": false,
+          "isStaleEdit": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121118775210868871&lang=en&token=553ovqu2kt",
+      "captured_at": "2026-12-14T13:57:17.839083+00:00",
+      "response_sha256": "90c767e0f20c672dca99964242f54f5999775f7f976d96bbd5b5dc4504c76ed2"
+    },
+    "status": "needs_human_review",
+    "id": "9e0fe110f11025cc9ce3145fee497661840ba8a7bf222d07420d92b27eca7627",
+    "discovered_at": "2026-12-14T13:57:18.888812+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/JensenHuang/status/2122726005219737649",
+    "payload": {
+      "record": "jensen-letter",
+      "reasons": [
+        "likes: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 1186742,
+          "raw_value": 1186742,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 65229,
+          "raw_value": 65229,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 1185073,
+          "raw_value": 1185073,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 66272,
+          "raw_value": 66272,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 1185073,
+        "lang": "en",
+        "created_at": "2026-11-17T16:18:12.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "entities": {},
+        "id_str": "2122726005219737649",
+        "text": "Over the past week, I’ve been overwhelmed by the love and support of friends, industry colleagues, and people I've never met. Thank you to everyone who has shown kindness to my family and me. It means the world to me.\n\nI came to the United States 53 years ago, and becoming an",
+        "user": {
+          "id_str": "2070631956824698880",
+          "name": "Jensen Huang",
+          "screen_name": "JensenHuang",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2080613261674962944/OMXX4RJ3_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_bigger.jpg"
+            },
+            "description": "NVIDIA",
+            "url": {
+              "url": "https://twitter.com/nvidia",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2122726005219737649"
+          ],
+          "editable_until_msecs": "1794935892000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 66272,
+        "news_action_type": "conversation",
+        "isEdited": false,
+        "isStaleEdit": false,
+        "note_tweet": {
+          "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMTIyNzI2MDA1MDgxMzI5NjY0"
+        }
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2122726005219737649&lang=en&token=558qnl7an6q",
+      "captured_at": "2026-12-14T13:57:18.265584+00:00",
+      "response_sha256": "111a0e627dc943012d5a7eee1015c2149cc3cae386c5233887122205552894fe"
+    },
+    "status": "needs_human_review",
+    "id": "9599098749fe9332a0eb5107cc06bf5b6fa33c6f5399ae0be353dd1209a7759e",
+    "discovered_at": "2026-12-14T13:57:18.888887+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+    "payload": {
+      "record": "nvidia-return",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 368408,
+          "raw_value": 368408,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 14764,
+          "raw_value": 14764,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 367165,
+          "raw_value": 367165,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 14647,
+          "raw_value": 14647,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 367165,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "created_at": "2026-11-23T13:58:03.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "nvidianews.nvidia.com/news/nvidia-bo…",
+              "expanded_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+              "indices": [
+                94,
+                117
+              ],
+              "url": "https://t.co/x4bnjiSVil"
+            }
+          ]
+        },
+        "id_str": "2124865060397019480",
+        "text": "NVIDIA Board reinstates Jensen Huang as President, CEO and Board Director.\n\nRead the release: https://t.co/x4bnjiSVil",
+        "user": {
+          "id_str": "1897072581301424128",
+          "name": "NVIDIA Newsroom",
+          "screen_name": "nvidianewsroom",
+          "is_blue_verified": true,
+          "profile_image_shape": "Square",
+          "verified": false,
+          "verified_type": "Business",
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2081770046141919232/XxJ5pb1I_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_bigger.jpg"
+            },
+            "description": "NVIDIA",
+            "url": {
+              "url": "https://twitter.com/nvidia",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2124865060397019480"
+          ],
+          "editable_until_msecs": "1795445883000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 14647,
+        "news_action_type": "conversation",
+        "card": {
+          "card_platform": {
+            "platform": {
+              "audience": {
+                "name": "production"
+              },
+              "device": {
+                "name": "iPhone",
+                "version": "13"
+              }
+            }
+          },
+          "name": "summary_large_image",
+          "url": "https://t.co/x4bnjiSVil",
+          "binding_values": {
+            "photo_image_full_size_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 147,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=280x150",
+                "width": 280
+              },
+              "type": "IMAGE"
+            },
+            "description": {
+              "string_value": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.",
+              "type": "STRING"
+            },
+            "domain": {
+              "string_value": "nvidianews.nvidia.com",
+              "type": "STRING"
+            },
+            "thumbnail_image_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 315,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=600x600",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 76,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=144x144",
+                "width": 144
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_alt_text": {
+              "string_value": "NVIDIA Newsroom",
+              "type": "STRING"
+            },
+            "vanity_url": {
+              "scribe_key": "vanity_url",
+              "string_value": "nvidianews.nvidia.com",
+              "type": "STRING"
+            },
+            "photo_image_full_size": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_alt_text": {
+              "string_value": "NVIDIA Newsroom",
+              "type": "STRING"
+            },
+            "thumbnail_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "title": {
+              "string_value": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "type": "STRING"
+            },
+            "summary_photo_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "summary_photo_image_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "photo_image_full_size_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "card_url": {
+              "scribe_key": "card_url",
+              "string_value": "https://t.co/x4bnjiSVil",
+              "type": "STRING"
+            },
+            "summary_photo_image_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2127799941435117568/h3iT_zXP?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            }
+          }
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2124865060397019480&lang=en&token=55fgkre1uy8",
+      "captured_at": "2026-12-14T13:57:18.409620+00:00",
+      "response_sha256": "c9f3b7eea9038cf3815f84976facc79b947f9f04539b8ff9262aed3264a151c9"
+    },
+    "status": "needs_human_review",
+    "id": "1863bcd6b288d680c81c5d3daa030a523d0576c196c90537ba1827b08a6bca04",
+    "discovered_at": "2026-12-14T13:57:18.888998+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+    "payload": {
+      "record": "nvidia-transition",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 76512,
+          "raw_value": 76512,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 8576,
+          "raw_value": 8576,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 76271,
+          "raw_value": 76271,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 8516,
+          "raw_value": 8516,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 76271,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "created_at": "2026-11-12T13:49:13.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "nvidianews.nvidia.com/news/nvidia-an…",
+              "expanded_url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+              "indices": [
+                51,
+                74
+              ],
+              "url": "https://t.co/MTTUvFHCJA"
+            }
+          ]
+        },
+        "id_str": "2120876571829662014",
+        "text": "NVIDIA announces CEO transition. Read the release: https://t.co/MTTUvFHCJA",
+        "user": {
+          "id_str": "1897072581301424128",
+          "name": "NVIDIA Newsroom",
+          "screen_name": "nvidianewsroom",
+          "is_blue_verified": true,
+          "profile_image_shape": "Square",
+          "verified": false,
+          "verified_type": "Business",
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2081770046141919232/XxJ5pb1I_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_bigger.jpg"
+            },
+            "description": "NVIDIA",
+            "url": {
+              "url": "https://twitter.com/nvidia",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2120876571829662014"
+          ],
+          "editable_until_msecs": "1794494953000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 8516,
+        "news_action_type": "conversation",
+        "card": {
+          "card_platform": {
+            "platform": {
+              "audience": {
+                "name": "production"
+              },
+              "device": {
+                "name": "iPhone",
+                "version": "13"
+              }
+            }
+          },
+          "name": "summary_large_image",
+          "url": "https://t.co/MTTUvFHCJA",
+          "binding_values": {
+            "photo_image_full_size_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 147,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=280x150",
+                "width": 280
+              },
+              "type": "IMAGE"
+            },
+            "description": {
+              "string_value": "NVIDIA (NASDAQ: NVDA) Board of Directors announced today that Jensen Huang has resigned as President, Chief Executive Officer, and a member of the Board, effective immediately.",
+              "type": "STRING"
+            },
+            "domain": {
+              "string_value": "nvidianews.nvidia.com",
+              "type": "STRING"
+            },
+            "thumbnail_image_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 315,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=600x600",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_small": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 76,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=144x144",
+                "width": 144
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_alt_text": {
+              "string_value": "NVIDIA Newsroom",
+              "type": "STRING"
+            },
+            "vanity_url": {
+              "scribe_key": "vanity_url",
+              "string_value": "nvidianews.nvidia.com",
+              "type": "STRING"
+            },
+            "photo_image_full_size": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_alt_text": {
+              "string_value": "NVIDIA Newsroom",
+              "type": "STRING"
+            },
+            "thumbnail_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "title": {
+              "string_value": "NVIDIA Announces CEO Transition",
+              "type": "STRING"
+            },
+            "summary_photo_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "summary_photo_image_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 94.3,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 0,
+                      "red": 0
+                    }
+                  },
+                  {
+                    "percentage": 2.62,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 177,
+                      "red": 114
+                    }
+                  },
+                  {
+                    "percentage": 1.4,
+                    "rgb": {
+                      "blue": 203,
+                      "green": 203,
+                      "red": 203
+                    }
+                  },
+                  {
+                    "percentage": 1.05,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 88,
+                      "red": 57
+                    }
+                  },
+                  {
+                    "percentage": 0.15,
+                    "rgb": {
+                      "blue": 1,
+                      "green": 52,
+                      "red": 34
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "photo_image_full_size_x_large": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "card_url": {
+              "scribe_key": "card_url",
+              "string_value": "https://t.co/MTTUvFHCJA",
+              "type": "STRING"
+            },
+            "summary_photo_image_original": {
+              "image_value": {
+                "alt": "NVIDIA Newsroom",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2130187051526225920/dyX5nq8C?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            }
+          }
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2120876571829662014&lang=en&token=552xhm2xfvm",
+      "captured_at": "2026-12-14T13:57:17.654442+00:00",
+      "response_sha256": "6740257360a593a00043091f47d9fa75bc8d88c7ca6077da33e74613fa485585"
+    },
+    "status": "needs_human_review",
+    "id": "0dad962720f3235f79c2c7c0d55bb35f4cf3cb2b9f76bacb794bbc794141c730",
+    "discovered_at": "2026-12-14T13:57:18.889099+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/ctnzr/status/2121324405112635467",
+    "payload": {
+      "record": "catanzaro-clarification",
+      "reasons": [
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 2148,
+          "raw_value": 2148,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2457,
+          "raw_value": 2457,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 2148,
+          "raw_value": 2148,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2427,
+          "raw_value": 2427,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 2148,
+        "lang": "en",
+        "created_at": "2026-11-13T19:28:45.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "entities": {},
+        "id_str": "2121324405112635467",
+        "text": "There is a made-up letter circulating online asking NVIDIA’s board to reinstate Jensen, claiming my involvement. This letter is obviously fake, and even if it were real I would not sign it.\n\nI am grief-stricken that Jensen is no longer with NVIDIA. At the same time, I fully",
+        "user": {
+          "id_str": "257642411",
+          "name": "Bryan Catanzaro",
+          "screen_name": "ctnzr",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2057186658836209664/tmTGBD3N_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121324405112635467"
+          ],
+          "editable_until_msecs": "1794601725000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 2427,
+        "news_action_type": "conversation",
+        "isEdited": false,
+        "isStaleEdit": false,
+        "note_tweet": {
+          "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMTIxMzI0NDA1MDUzODQ5NjAw"
+        }
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121324405112635467&lang=en&token=554c4yv23zo",
+      "captured_at": "2026-12-14T13:57:17.873838+00:00",
+      "response_sha256": "c051e0cdbc28f48980018aac88b27fb3721d5c16869b11bcd6ac83f4242b7599"
+    },
+    "status": "needs_human_review",
+    "id": "c92690f3f422658abad26ef2ff877414fbee57fb2755f4efad020e62e6ebb6ac",
+    "discovered_at": "2026-12-14T13:57:18.889164+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/darrell_dai/status/2121804561996448005",
+    "payload": {
+      "record": "dai-leave",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 134032,
+          "raw_value": 134032,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 4053,
+          "raw_value": 4053,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 133603,
+          "raw_value": 133603,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 4041,
+          "raw_value": 4041,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 133603,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "created_at": "2026-11-15T03:16:43.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "entities": {
+          "media": [
+            {
+              "display_url": "pic.x.com/xcp3g5r3wy",
+              "expanded_url": "https://x.com/darrell_dai/status/2121804561996448005/photo/1",
+              "indices": [
+                275,
+                298
+              ],
+              "url": "https://t.co/xcp3g5r3wy"
+            }
+          ]
+        },
+        "id_str": "2121804561996448005",
+        "text": "I’ve decided to leave NVIDIA. There are a few things I want to say.\n\nAs a robotics engineer at NVIDIA, I have seen Jensen as much more than the company’s CEO.\n\nI admire his willingness to invest in a future that was not yet obvious. He committed to CUDA long before the deep https://t.co/xcp3g5r3wy",
+        "user": {
+          "id_str": "1507076671152824322",
+          "name": "Darrell Dai",
+          "screen_name": "darrell_dai",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1737870694384611328/3l82_LuV_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121804561996448005"
+          ],
+          "editable_until_msecs": "1794716203000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "mediaDetails": [
+          {
+            "display_url": "pic.x.com/xcp3g5r3wy",
+            "expanded_url": "https://x.com/darrell_dai/status/2121804561996448005/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "indices": [
+              275,
+              298
+            ],
+            "media_url_https": "https://pbs.twimg.com/media/HXIp_lcakAAmkZc.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 609,
+                  "w": 1087,
+                  "x": 0,
+                  "y": 383
+                },
+                {
+                  "h": 1087,
+                  "w": 1087,
+                  "x": 0,
+                  "y": 144
+                },
+                {
+                  "h": 1239,
+                  "w": 1087,
+                  "x": 0,
+                  "y": 68
+                },
+                {
+                  "h": 1447,
+                  "w": 724,
+                  "x": 363,
+                  "y": 0
+                },
+                {
+                  "h": 1447,
+                  "w": 1087,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1447,
+              "width": 1087
+            },
+            "sizes": {
+              "large": {
+                "h": 1447,
+                "resize": "fit",
+                "w": 1087
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 901
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 511
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/xcp3g5r3wy"
+          }
+        ],
+        "photos": [
+          {
+            "backgroundColor": {
+              "red": 204,
+              "green": 214,
+              "blue": 221
+            },
+            "cropCandidates": [
+              {
+                "h": 609,
+                "w": 1087,
+                "x": 0,
+                "y": 383
+              },
+              {
+                "h": 1087,
+                "w": 1087,
+                "x": 0,
+                "y": 144
+              },
+              {
+                "h": 1239,
+                "w": 1087,
+                "x": 0,
+                "y": 68
+              },
+              {
+                "h": 1447,
+                "w": 724,
+                "x": 363,
+                "y": 0
+              },
+              {
+                "h": 1447,
+                "w": 1087,
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "expandedUrl": "https://x.com/darrell_dai/status/2121804561996448005/photo/1",
+            "url": "https://pbs.twimg.com/media/HXIp_lcakAAmkZc.jpg",
+            "width": 1087,
+            "height": 1447
+          }
+        ],
+        "conversation_count": 4041,
+        "news_action_type": "conversation",
+        "isEdited": false,
+        "isStaleEdit": false,
+        "note_tweet": {
+          "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMTIxODA0NTYxNzc0MjI3NDU3"
+        }
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121804561996448005&lang=en&token=555ufxg51lq",
+      "captured_at": "2026-12-14T13:57:18.245349+00:00",
+      "response_sha256": "84bf6f3fc57305c451c6ab0b46898238482cce953bce68377795fe5e19f18dd2"
+    },
+    "status": "needs_human_review",
+    "id": "866cc1119599ef009e069a821d2d60ac576072e1d9c3dcb985bdba0045899be2",
+    "discovered_at": "2026-12-14T13:57:18.889240+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/darrell_dai/status/2124888806168080611",
+    "payload": {
+      "record": "dai-reflect",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 6765,
+          "raw_value": 6765,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 558,
+          "raw_value": 558,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 6754,
+          "raw_value": 6754,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 554,
+          "raw_value": 554,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 6754,
+        "lang": "en",
+        "created_at": "2026-11-23T15:32:24.000Z",
+        "display_text_range": [
+          0,
+          271
+        ],
+        "entities": {},
+        "id_str": "2124888806168080611",
+        "text": "Welcome back, Jensen. I’m happy to see you return, and happy for my friends and former colleagues at NVIDIA.\n\nLooking back, I may have moved too quickly, and I don’t want to rush into another major decision. For now, I’d like to take some time to rest, reflect, and think",
+        "user": {
+          "id_str": "1507076671152824322",
+          "name": "Darrell Dai",
+          "screen_name": "darrell_dai",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1737870694384611328/3l82_LuV_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2124888806168080611"
+          ],
+          "editable_until_msecs": "1795451544000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 554,
+        "news_action_type": "conversation",
+        "isEdited": false,
+        "isStaleEdit": false,
+        "note_tweet": {
+          "id": "Tm90ZVR3ZWV0UmVzdWx0czoyMTI0ODg4ODA2MTAxMDQxMTUz"
+        }
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2124888806168080611&lang=en&token=55fj9fwmrpv",
+      "captured_at": "2026-12-14T13:57:18.468621+00:00",
+      "response_sha256": "776333d995301f147962a25aa050bc1d029b73b5690699506ddccbcf01827996"
+    },
+    "status": "needs_human_review",
+    "id": "b49e81f7200f48a5243ba9ce33a87a06541e30d2a85d31737ff5b93ebfa4fbb1",
+    "discovered_at": "2026-12-14T13:57:18.889299+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/sama/status/2124887162206495228",
+    "payload": {
+      "record": "altman-return",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 93443,
+          "raw_value": 93443,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2270,
+          "raw_value": 2270,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 93186,
+          "raw_value": 93186,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 2262,
+          "raw_value": 2262,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 93186,
+        "lang": "no",
+        "created_at": "2026-11-23T15:25:52.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "entities": {},
+        "id_str": "2124887162206495228",
+        "text": "Jensen!",
+        "user": {
+          "id_str": "1605",
+          "name": "Sam Altman",
+          "screen_name": "sama",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg"
+            },
+            "description": "OpenAI",
+            "url": {
+              "url": "https://twitter.com/OpenAI",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2124887162206495228"
+          ],
+          "editable_until_msecs": "1795451152000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 2262,
+        "news_action_type": "conversation",
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2124887162206495228&lang=en&token=55fj2qxzo77",
+      "captured_at": "2026-12-14T13:57:18.439171+00:00",
+      "response_sha256": "873de3d3c4159ccf94a1004c48f8730f215c45840fd66b670c4c0834a6041e1d"
+    },
+    "status": "needs_human_review",
+    "id": "1ffe470ff024d975973f7b8538fa1c0698a86d20b74b99122beb780d45aa6c8c",
+    "discovered_at": "2026-12-14T13:57:18.889349+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/cz_binance/status/2120888881717612576",
+    "payload": {
+      "record": "cz-resignation",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 93171,
+          "raw_value": 93171,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 5340,
+          "raw_value": 5340,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 92820,
+          "raw_value": 92820,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 5315,
+          "raw_value": 5315,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 92820,
+        "lang": "en",
+        "created_at": "2026-11-12T14:38:08.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "entities": {},
+        "id_str": "2120888881717612576",
+        "text": "It's a mistake for Nvidia to let Jensen resign.",
+        "user": {
+          "id_str": "902926941413453824",
+          "name": "CZ 🔶 BNB",
+          "screen_name": "cz_binance",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2041696316451909632/7K4xEnRE_normal.jpg"
+        },
+        "edit_control": {
+          "initial_tweet_id": "2120888520445444209",
+          "edit_tweet_ids": [
+            "2120888520445444209",
+            "2120888881717612576"
+          ],
+          "editable_until_msecs": "1794497802000",
+          "edits_remaining": "4",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 5315,
+        "news_action_type": "conversation",
+        "isEdited": true,
+        "isStaleEdit": false,
+        "previous_counts": {
+          "favorite_count": 688,
+          "quote_count": 8,
+          "reply_count": 197,
+          "retweet_count": 60
+        }
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2120888881717612576&lang=en&token=552yvqe4x0m",
+      "captured_at": "2026-12-14T13:57:17.637174+00:00",
+      "response_sha256": "89086939bb75b5b328698197cf2b494e565e8dd5c76cc7a6139705063a7de062"
+    },
+    "status": "needs_human_review",
+    "id": "2c52035f11a3f2ea3d56993f459113858390e7d8c4f9f26d257bd6c0b1795eb3",
+    "discovered_at": "2026-12-14T13:57:18.889406+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/garrytan/status/2121462697787342932",
+    "payload": {
+      "record": "garry-petition",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 15076,
+          "raw_value": 15076,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 482,
+          "raw_value": 482,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 15014,
+          "raw_value": 15014,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 477,
+          "raw_value": 477,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 15014,
+        "lang": "en",
+        "created_at": "2026-11-14T04:38:16.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "indices": [
+                78,
+                94
+              ],
+              "text": "standwithjensen"
+            }
+          ]
+        },
+        "id_str": "2121462697787342932",
+        "text": "Jensen deserves due process, not whatever is happening right now. I signed. \n\n#standwithjensen",
+        "user": {
+          "id_str": "11768582",
+          "name": "Garry Tan",
+          "screen_name": "garrytan",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2102142455281811456/-kNX65wI_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1623777064821358592/9CApQWXe_bigger.png"
+            },
+            "description": "Y Combinator",
+            "url": {
+              "url": "https://twitter.com/ycombinator",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121462697787342932"
+          ],
+          "editable_until_msecs": "1794634696000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 477,
+        "news_action_type": "conversation",
+        "quoted_tweet": {
+          "favorite_count": 4726,
+          "lang": "en",
+          "possibly_sensitive": false,
+          "reply_count": 292,
+          "retweet_count": 678,
+          "created_at": "2026-11-13T20:28:01.000Z",
+          "display_text_range": [
+            0,
+            273
+          ],
+          "entities": {
+            "hashtags": [
+              {
+                "indices": [
+                  256,
+                  272
+                ],
+                "text": "StandWithJensen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "standwithjensen.com",
+                "expanded_url": "https://standwithjensen.com",
+                "indices": [
+                  231,
+                  254
+                ],
+                "url": "https://t.co/L1MhebzOVO"
+              }
+            ]
+          },
+          "id_str": "2121339322385440842",
+          "text": "Still hard to believe everything that's happened with Jensen.\n\nAfter 33 years of building NVIDIA. I think he deserves a fair process, and we deserve the truth.\n\nI signed this open letter to stand with Jensen. Hope you will too. 💚\n\nhttps://t.co/L1MhebzOVO\n\n#StandWithJensen",
+          "user": {
+            "id_str": "2121285661831626752",
+            "name": "Stand With Jensen",
+            "screen_name": "TheJensenLetter",
+            "is_blue_verified": true,
+            "profile_image_shape": "Circle",
+            "verified": false,
+            "profile_image_url_https": "https://pbs.twimg.com/profile_images/2121332488580837376/PNHummNC_normal.jpg"
+          },
+          "edit_control": {
+            "edit_tweet_ids": [
+              "2121339322385440842"
+            ],
+            "editable_until_msecs": "1794605281000",
+            "edits_remaining": "5",
+            "is_edit_eligible": false
+          },
+          "isEdited": false,
+          "isStaleEdit": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121462697787342932&lang=en&token=554rs0zrn2p",
+      "captured_at": "2026-12-14T13:57:18.077201+00:00",
+      "response_sha256": "2d9f10f132606ec974d97daf742254b52840356d279e727177cf2bb3533c7141"
+    },
+    "status": "needs_human_review",
+    "id": "eb40721086b434925320fc8b4e1fb8abb79c2884f1a0d8c0bcdc659d9007142d",
+    "discovered_at": "2026-12-14T13:57:18.889472+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+    "payload": {
+      "record": "sweeney-innovation",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 15358,
+          "raw_value": 15358,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 893,
+          "raw_value": 893,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 15313,
+          "raw_value": 15313,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 892,
+          "raw_value": 892,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 15313,
+        "lang": "en",
+        "created_at": "2026-11-12T14:31:56.000Z",
+        "display_text_range": [
+          0,
+          253
+        ],
+        "entities": {},
+        "id_str": "2120887322312921465",
+        "text": "A sad day for NVIDIA, developers, America, and all humanity. Jensen founded and ran one of the few companies to reach a massive scale while driving massive continued innovation and ubiquity, while others fell into the trap of ever-increasing extraction.",
+        "user": {
+          "id_str": "1686323288",
+          "name": "Tim Sweeney",
+          "screen_name": "TimSweeneyEpic",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2120887322312921465"
+          ],
+          "editable_until_msecs": "1794497516000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 892,
+        "news_action_type": "conversation",
+        "quoted_tweet": {
+          "favorite_count": 897,
+          "lang": "en",
+          "reply_count": 47,
+          "retweet_count": 66,
+          "created_at": "2024-06-18T20:43:37.000Z",
+          "display_text_range": [
+            0,
+            206
+          ],
+          "entities": {},
+          "id_str": "1803166701174796711",
+          "text": "Congrats to everyone at NVIDIA, and to Jensen, the man who saved GDC 2015 by launching a new GPU line at State of Unreal! 😀 Now the world’s top 2 companies operate awesome untaxed pro-developer ecosystems.",
+          "user": {
+            "id_str": "1686323288",
+            "name": "Tim Sweeney",
+            "screen_name": "TimSweeneyEpic",
+            "is_blue_verified": true,
+            "profile_image_shape": "Circle",
+            "verified": false,
+            "profile_image_url_https": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_normal.jpg"
+          },
+          "edit_control": {
+            "edit_tweet_ids": [
+              "1803166701174796711"
+            ],
+            "editable_until_msecs": "1718747017000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "isEdited": false,
+          "isStaleEdit": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2120887322312921465&lang=en&token=552ypdto96d",
+      "captured_at": "2026-12-14T13:57:17.670413+00:00",
+      "response_sha256": "1ba83b578ea321a7fa07b4209009a9c2fb0b1008a372215160bf0cfc68d65bb9"
+    },
+    "status": "needs_human_review",
+    "id": "320729e978c61e70c3602b70e557a39a0d63cde0eca87aa862c6b54db45ab53e",
+    "discovered_at": "2026-12-14T13:57:18.889549+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/amasad/status/2121377395244749097",
+    "payload": {
+      "record": "amjad-letter",
+      "reasons": [
+        "likes: decrease requires review",
+        "discussions: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 3668,
+          "raw_value": 3668,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 142,
+          "raw_value": 142,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 3653,
+          "raw_value": 3653,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": 140,
+          "raw_value": 140,
+          "unit": "count",
+          "field": "conversation_count",
+          "status": "verified_primary_snapshot"
+        },
+        "replies": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "reposts": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "__typename": "Tweet",
+        "favorite_count": 3653,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "created_at": "2026-11-13T22:59:18.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "indices": [
+                65,
+                81
+              ],
+              "text": "standwithjensen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "standwithjensen.com",
+              "expanded_url": "https://standwithjensen.com/",
+              "indices": [
+                82,
+                105
+              ],
+              "url": "https://t.co/eZvYNAc43r"
+            }
+          ]
+        },
+        "id_str": "2121377395244749097",
+        "text": "Read the Stand with Jensen letter and consider adding your name. #standwithjensen https://t.co/eZvYNAc43r",
+        "user": {
+          "id_str": "166138615",
+          "name": "Amjad Masad",
+          "screen_name": "amasad",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1897858917507776512/TRVTyKFk_normal.jpg",
+          "highlighted_label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/2117359211873226752/qh9X21Gw_bigger.jpg"
+            },
+            "description": "Replit ⠕",
+            "url": {
+              "url": "https://twitter.com/Replit",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121377395244749097"
+          ],
+          "editable_until_msecs": "1794614358000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "conversation_count": 140,
+        "news_action_type": "conversation",
+        "card": {
+          "card_platform": {
+            "platform": {
+              "audience": {
+                "name": "production"
+              },
+              "device": {
+                "name": "iPhone",
+                "version": "13"
+              }
+            }
+          },
+          "name": "summary_large_image",
+          "url": "https://t.co/eZvYNAc43r",
+          "binding_values": {
+            "photo_image_full_size_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 147,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=280x150",
+                "width": 280
+              },
+              "type": "IMAGE"
+            },
+            "description": {
+              "string_value": "An independent campaign of current and former NVIDIA employees and shareholders expressing gratitude to Jensen Huang and asking the Board for a transparent account of the CEO transition. Not affili...",
+              "type": "STRING"
+            },
+            "domain": {
+              "string_value": "standwithjensen.com",
+              "type": "STRING"
+            },
+            "thumbnail_image_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 315,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=600x600",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_small": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_original": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_small": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 202,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=386x202",
+                "width": 386
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 419,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=800x419",
+                "width": 800
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_small": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 76,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=144x144",
+                "width": 144
+              },
+              "type": "IMAGE"
+            },
+            "thumbnail_image_x_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_original": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_alt_text": {
+              "string_value": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+              "type": "STRING"
+            },
+            "vanity_url": {
+              "scribe_key": "vanity_url",
+              "string_value": "standwithjensen.com",
+              "type": "STRING"
+            },
+            "photo_image_full_size": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image_alt_text": {
+              "string_value": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+              "type": "STRING"
+            },
+            "thumbnail_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 60.98,
+                    "rgb": {
+                      "blue": 31,
+                      "green": 36,
+                      "red": 34
+                    }
+                  },
+                  {
+                    "percentage": 20.92,
+                    "rgb": {
+                      "blue": 107,
+                      "green": 112,
+                      "red": 115
+                    }
+                  },
+                  {
+                    "percentage": 11.86,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 182,
+                      "red": 117
+                    }
+                  },
+                  {
+                    "percentage": 3.54,
+                    "rgb": {
+                      "blue": 3,
+                      "green": 99,
+                      "red": 65
+                    }
+                  },
+                  {
+                    "percentage": 0.98,
+                    "rgb": {
+                      "blue": 13,
+                      "green": 47,
+                      "red": 33
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "title": {
+              "string_value": "Stand with Jensen | An Open Letter to The NVIDIA Board",
+              "type": "STRING"
+            },
+            "summary_photo_image_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 60.98,
+                    "rgb": {
+                      "blue": 31,
+                      "green": 36,
+                      "red": 34
+                    }
+                  },
+                  {
+                    "percentage": 20.92,
+                    "rgb": {
+                      "blue": 107,
+                      "green": 112,
+                      "red": 115
+                    }
+                  },
+                  {
+                    "percentage": 11.86,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 182,
+                      "red": 117
+                    }
+                  },
+                  {
+                    "percentage": 3.54,
+                    "rgb": {
+                      "blue": 3,
+                      "green": 99,
+                      "red": 65
+                    }
+                  },
+                  {
+                    "percentage": 0.98,
+                    "rgb": {
+                      "blue": 13,
+                      "green": 47,
+                      "red": 33
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "summary_photo_image_x_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "summary_photo_image": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 314,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=600x314",
+                "width": 600
+              },
+              "type": "IMAGE"
+            },
+            "photo_image_full_size_color": {
+              "image_color_value": {
+                "palette": [
+                  {
+                    "percentage": 60.98,
+                    "rgb": {
+                      "blue": 31,
+                      "green": 36,
+                      "red": 34
+                    }
+                  },
+                  {
+                    "percentage": 20.92,
+                    "rgb": {
+                      "blue": 107,
+                      "green": 112,
+                      "red": 115
+                    }
+                  },
+                  {
+                    "percentage": 11.86,
+                    "rgb": {
+                      "blue": 0,
+                      "green": 182,
+                      "red": 117
+                    }
+                  },
+                  {
+                    "percentage": 3.54,
+                    "rgb": {
+                      "blue": 3,
+                      "green": 99,
+                      "red": 65
+                    }
+                  },
+                  {
+                    "percentage": 0.98,
+                    "rgb": {
+                      "blue": 13,
+                      "green": 47,
+                      "red": 33
+                    }
+                  }
+                ]
+              },
+              "type": "IMAGE_COLOR"
+            },
+            "photo_image_full_size_x_large": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=png&name=2048x2048_2_exp",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            },
+            "card_url": {
+              "scribe_key": "card_url",
+              "string_value": "https://t.co/eZvYNAc43r",
+              "type": "STRING"
+            },
+            "summary_photo_image_original": {
+              "image_value": {
+                "alt": "Bring Jensen Back! Stand with Jensen, with photos of Jensen Huang at three stages of his life.",
+                "height": 630,
+                "url": "https://pbs.twimg.com/card_img/2128544086667710465/BavHLlMu?format=jpg&name=orig",
+                "width": 1200
+              },
+              "type": "IMAGE"
+            }
+          }
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121377395244749097&lang=en&token=554i4puglrw",
+      "captured_at": "2026-12-14T13:57:18.205931+00:00",
+      "response_sha256": "fa6bf1adeaac82b6b44758bd0dbefb4c2a6dfb1cb33791a1642a9021828fde3b"
+    },
+    "status": "needs_human_review",
+    "id": "1df37d753672adac76f5de96597db0f8acc8c03414bce2e54a63421986e1a719",
+    "discovered_at": "2026-12-14T13:57:18.889662+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+    "payload": {
+      "record": "gavin-video",
+      "reasons": [
+        "likes: decrease requires review",
+        "replies: decrease requires review",
+        "reposts: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 44845,
+          "raw_value": 44845,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 1495,
+          "raw_value": 1495,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 4478,
+          "raw_value": 4478,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 44704,
+          "raw_value": 44704,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 1493,
+          "raw_value": 1493,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 4437,
+          "raw_value": 4437,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "favorite_count": 44704,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "reply_count": 1493,
+        "retweet_count": 4437,
+        "created_at": "2026-11-23T18:56:46.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "entities": {
+          "media": [
+            {
+              "display_url": "pic.x.com/rEzIGhsJsR",
+              "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/video/1",
+              "indices": [
+                276,
+                299
+              ],
+              "url": "https://t.co/rEzIGhsJsR"
+            }
+          ]
+        },
+        "id_str": "2124940234932596890",
+        "text": "Scenes from Nvidia headquarters as Jensen comes back. The Nvidia employees wanted him back more than anything.\n\nGrateful to the President, everyone in the administration, everyone who signed the petition, everyone who supported Jensen publicly, everyone who called the board, https://t.co/rEzIGhsJsR",
+        "user": {
+          "id_str": "340387261",
+          "name": "Gavin Baker",
+          "screen_name": "GavinSBaker",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2121420454007287808/qfwPVEKD_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2124940234932596890"
+          ],
+          "editable_until_msecs": "1795463806000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "mediaDetails": [
+          {
+            "additional_media_info": {},
+            "display_url": "pic.x.com/rEzIGhsJsR",
+            "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "indices": [
+              276,
+              299
+            ],
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2124940157920890881/img/9gK6canT4pNY6CAu.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 3840,
+              "width": 2160
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "resize": "fit",
+                "w": 1152
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 675
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 383
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/rEzIGhsJsR",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 32879,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/pl/J-A8iPBB5H_pZx5N.m3u8?v=cfc"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/320x568/G8yxmv9jK1acPvsV.mp4"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/480x852/A7Nxmj5beQeDvRik.mp4"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/720x1280/7AUIzd22GQ9Bw-68.mp4"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/1080x1920/nc6Jbu5Sm8IShLai.mp4"
+                },
+                {
+                  "bitrate": 25128000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/2160x3840/N6acBXZ62gcztI3H.mp4"
+                }
+              ]
+            }
+          },
+          {
+            "display_url": "pic.x.com/rEzIGhsJsR",
+            "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/photo/2",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "indices": [
+              276,
+              299
+            ],
+            "media_url_https": "https://pbs.twimg.com/media/HX1N0KmXAAALFMw.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 1147,
+                  "w": 2048,
+                  "x": 0,
+                  "y": 92
+                },
+                {
+                  "h": 1536,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 1347,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 768,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1536,
+                  "w": 2048,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1536,
+              "width": 2048
+            },
+            "sizes": {
+              "large": {
+                "h": 1536,
+                "resize": "fit",
+                "w": 2048
+              },
+              "medium": {
+                "h": 900,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 510,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/rEzIGhsJsR"
+          },
+          {
+            "display_url": "pic.x.com/rEzIGhsJsR",
+            "expanded_url": "https://x.com/GavinSBaker/status/2124940234932596890/photo/3",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "indices": [
+              276,
+              299
+            ],
+            "media_url_https": "https://pbs.twimg.com/media/HX1N0KkWAAEs0Fj.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 739,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 699
+                },
+                {
+                  "h": 1319,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 409
+                },
+                {
+                  "h": 1504,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 316
+                },
+                {
+                  "h": 1858,
+                  "w": 929,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1858,
+                  "w": 1319,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1858,
+              "width": 1319
+            },
+            "sizes": {
+              "large": {
+                "h": 1858,
+                "resize": "fit",
+                "w": 1319
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 852
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 483
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/rEzIGhsJsR"
+          }
+        ],
+        "photos": [
+          {
+            "backgroundColor": {
+              "red": 204,
+              "green": 214,
+              "blue": 221
+            },
+            "cropCandidates": [
+              {
+                "h": 1147,
+                "w": 2048,
+                "x": 0,
+                "y": 92
+              },
+              {
+                "h": 1536,
+                "w": 1536,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "h": 1536,
+                "w": 1347,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "h": 1536,
+                "w": 768,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "h": 1536,
+                "w": 2048,
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "expandedUrl": "https://x.com/GavinSBaker/status/2124940234932596890/photo/2",
+            "url": "https://pbs.twimg.com/media/HX1N0KmXAAALFMw.jpg",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "backgroundColor": {
+              "red": 204,
+              "green": 214,
+              "blue": 221
+            },
+            "cropCandidates": [
+              {
+                "h": 739,
+                "w": 1319,
+                "x": 0,
+                "y": 699
+              },
+              {
+                "h": 1319,
+                "w": 1319,
+                "x": 0,
+                "y": 409
+              },
+              {
+                "h": 1504,
+                "w": 1319,
+                "x": 0,
+                "y": 316
+              },
+              {
+                "h": 1858,
+                "w": 929,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "h": 1858,
+                "w": 1319,
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "expandedUrl": "https://x.com/GavinSBaker/status/2124940234932596890/photo/3",
+            "url": "https://pbs.twimg.com/media/HX1N0KkWAAEs0Fj.jpg",
+            "width": 1319,
+            "height": 1858
+          }
+        ],
+        "video": {
+          "aspectRatio": [
+            9,
+            16
+          ],
+          "contentType": "media_entity",
+          "durationMs": 32879,
+          "mediaAvailability": {
+            "status": "available"
+          },
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2124940157920890881/img/9gK6canT4pNY6CAu.jpg",
+          "variants": [
+            {
+              "type": "application/x-mpegURL",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/pl/J-A8iPBB5H_pZx5N.m3u8?v=cfc"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/320x568/G8yxmv9jK1acPvsV.mp4"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/480x852/A7Nxmj5beQeDvRik.mp4"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/720x1280/7AUIzd22GQ9Bw-68.mp4"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/1080x1920/nc6Jbu5Sm8IShLai.mp4"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2124940157920890881/vid/avc1/2160x3840/N6acBXZ62gcztI3H.mp4"
+            }
+          ],
+          "videoId": {
+            "type": "tweet",
+            "id": "2124940234932596890"
+          },
+          "viewCount": 0
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2124942828274925651&lang=en&token=55fpde5fa4g",
+      "captured_at": "2026-12-14T13:57:18.611837+00:00",
+      "response_sha256": "d91c355422c761ad097c1a4d7d4b6dd62d3c42f2fbe99d03103104ec1d5d600e"
+    },
+    "status": "needs_human_review",
+    "id": "99e37341d1b2889d0d69e3855339851e9f3b182b3aede39d147dd2925844c463",
+    "discovered_at": "2026-12-14T13:57:18.889845+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/a16z/status/2121018724262293539",
+    "payload": {
+      "record": "a16z-video",
+      "reasons": [
+        "likes: decrease requires review",
+        "replies: decrease requires review",
+        "reposts: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 23376,
+          "raw_value": 23376,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 430,
+          "raw_value": 430,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 2638,
+          "raw_value": 2638,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 23316,
+          "raw_value": 23316,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 429,
+          "raw_value": 429,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 2624,
+          "raw_value": 2624,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "favorite_count": 23316,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "reply_count": 429,
+        "retweet_count": 2624,
+        "created_at": "2026-11-12T23:14:05.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "entities": {
+          "media": [
+            {
+              "display_url": "pic.x.com/tJR2eyyOJj",
+              "expanded_url": "https://x.com/a16z/status/2121018724262293539/video/1",
+              "indices": [
+                71,
+                94
+              ],
+              "url": "https://t.co/tJR2eyyOJj"
+            }
+          ]
+        },
+        "id_str": "2121018724262293539",
+        "text": "\" You're gonna be remembered forever because some things are eternal.\" https://t.co/tJR2eyyOJj",
+        "user": {
+          "id_str": "64844802",
+          "name": "a16z",
+          "screen_name": "a16z",
+          "is_blue_verified": false,
+          "profile_image_shape": "Square",
+          "verified": false,
+          "verified_type": "Business",
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_normal.png"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121018724262293539"
+          ],
+          "editable_until_msecs": "1794528845000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "mediaDetails": [
+          {
+            "additional_media_info": {},
+            "display_url": "pic.x.com/tJR2eyyOJj",
+            "expanded_url": "https://x.com/a16z/status/2121018724262293539/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "indices": [
+              71,
+              94
+            ],
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2121018650459316224/img/ZqFbT5LPKY_bmi0w.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "sizes": {
+              "large": {
+                "h": 720,
+                "resize": "fit",
+                "w": 1280
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/tJR2eyyOJj",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 138600,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2121018650459316224/pl/2yoXz4OXZIEf5nRK.m3u8?tag=16"
+                },
+                {
+                  "bitrate": 288000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/480x270/QBDGACysJ0fiMEkO.mp4?tag=16"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/640x360/vL2EpidE6rpOysZd.mp4?tag=16"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/1280x720/DRkIpKumGbm0s9IM.mp4?tag=16"
+                }
+              ]
+            }
+          }
+        ],
+        "photos": [],
+        "video": {
+          "aspectRatio": [
+            16,
+            9
+          ],
+          "contentType": "media_entity",
+          "durationMs": 138600,
+          "mediaAvailability": {
+            "status": "available"
+          },
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2121018650459316224/img/ZqFbT5LPKY_bmi0w.jpg",
+          "variants": [
+            {
+              "type": "application/x-mpegURL",
+              "src": "https://video.twimg.com/amplify_video/2121018650459316224/pl/2yoXz4OXZIEf5nRK.m3u8?tag=16"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/480x270/QBDGACysJ0fiMEkO.mp4?tag=16"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/640x360/vL2EpidE6rpOysZd.mp4?tag=16"
+            },
+            {
+              "type": "video/mp4",
+              "src": "https://video.twimg.com/amplify_video/2121018650459316224/vid/avc1/1280x720/DRkIpKumGbm0s9IM.mp4?tag=16"
+            }
+          ],
+          "videoId": {
+            "type": "tweet",
+            "id": "2121018724262293539"
+          },
+          "viewCount": 0
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121118775210868871&lang=en&token=553ovqu2kt",
+      "captured_at": "2026-12-14T13:57:17.839083+00:00",
+      "response_sha256": "90c767e0f20c672dca99964242f54f5999775f7f976d96bbd5b5dc4504c76ed2"
+    },
+    "status": "needs_human_review",
+    "id": "84a7e72707ce815337382975ec1b55108db8b42bdecc398c31d588c94e965cbd",
+    "discovered_at": "2026-12-14T13:57:18.892350+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+    "payload": {
+      "record": "tsai-employee-action",
+      "reasons": [
+        "likes: decrease requires review",
+        "replies: decrease requires review",
+        "reposts: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 19877,
+          "raw_value": 19877,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 315,
+          "raw_value": 315,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 1272,
+          "raw_value": 1272,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 19819,
+          "raw_value": 19819,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 312,
+          "raw_value": 312,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 1263,
+          "raw_value": 1263,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "favorite_count": 19819,
+        "lang": "en",
+        "reply_count": 312,
+        "retweet_count": 1263,
+        "created_at": "2026-11-13T14:01:57.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "entities": {},
+        "id_str": "2121242163644412202",
+        "text": "If NVIDIA employees want Jensen back, they should start with “NVIDIA is nothing without its people” - resign and chill.\n\nGood GPU engineers are very hard to find and even harder to replace than ML engineers.\n\nEngineers should take their destiny into their own hands if they love",
+        "user": {
+          "id_str": "1577705091737432070",
+          "name": "Yun-Ta Tsai",
+          "screen_name": "yunta_tsai",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2035915849819938816/b6kIsNMe_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121242163644412202"
+          ],
+          "editable_until_msecs": "1794582117000",
+          "edits_remaining": "5",
+          "is_edit_eligible": true
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121345211959804234&lang=en&token=554eholwres",
+      "captured_at": "2026-12-14T13:57:17.887629+00:00",
+      "response_sha256": "493a457171e81dd2826d102056d1d3509046568fce32fd0e9ee17f6f4b54b3ae"
+    },
+    "status": "needs_human_review",
+    "id": "826c168a7f63d9bbc3a153a9b6ebeaf498c0a1189a4a81a887fead66b5714390",
+    "discovered_at": "2026-12-14T13:57:18.892434+00:00"
+  },
+  {
+    "kind": "metric_anomaly",
+    "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+    "payload": {
+      "record": "open-letter-petition",
+      "reasons": [
+        "likes: decrease requires review",
+        "replies: decrease requires review",
+        "reposts: decrease requires review"
+      ],
+      "old": {
+        "likes": {
+          "value": 4739,
+          "raw_value": 4739,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 294,
+          "raw_value": 294,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 684,
+          "raw_value": 684,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "new": {
+        "likes": {
+          "value": 4726,
+          "raw_value": 4726,
+          "unit": "count",
+          "field": "favorite_count",
+          "status": "verified_primary_snapshot"
+        },
+        "discussions": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        },
+        "replies": {
+          "value": 292,
+          "raw_value": 292,
+          "unit": "count",
+          "field": "reply_count",
+          "status": "verified_primary_snapshot"
+        },
+        "reposts": {
+          "value": 678,
+          "raw_value": 678,
+          "unit": "count",
+          "field": "retweet_count",
+          "status": "verified_primary_snapshot"
+        },
+        "views": {
+          "value": null,
+          "raw_value": null,
+          "unit": "count",
+          "field": null,
+          "status": "not_returned"
+        }
+      },
+      "response": {
+        "favorite_count": 4726,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "reply_count": 292,
+        "retweet_count": 678,
+        "created_at": "2026-11-13T20:28:01.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "indices": [
+                256,
+                272
+              ],
+              "text": "StandWithJensen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "standwithjensen.com",
+              "expanded_url": "https://standwithjensen.com",
+              "indices": [
+                231,
+                254
+              ],
+              "url": "https://t.co/L1MhebzOVO"
+            }
+          ]
+        },
+        "id_str": "2121339322385440842",
+        "text": "Still hard to believe everything that's happened with Jensen.\n\nAfter 33 years of building NVIDIA. I think he deserves a fair process, and we deserve the truth.\n\nI signed this open letter to stand with Jensen. Hope you will too. 💚\n\nhttps://t.co/L1MhebzOVO\n\n#StandWithJensen",
+        "user": {
+          "id_str": "2121285661831626752",
+          "name": "Stand With Jensen",
+          "screen_name": "TheJensenLetter",
+          "is_blue_verified": true,
+          "profile_image_shape": "Circle",
+          "verified": false,
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2121332488580837376/PNHummNC_normal.jpg"
+        },
+        "edit_control": {
+          "edit_tweet_ids": [
+            "2121339322385440842"
+          ],
+          "editable_until_msecs": "1794605281000",
+          "edits_remaining": "5",
+          "is_edit_eligible": false
+        },
+        "isEdited": false,
+        "isStaleEdit": false
+      },
+      "source": "https://cdn.syndication.twimg.com/tweet-result?id=2121462697787342932&lang=en&token=554rs0zrn2p",
+      "captured_at": "2026-12-14T13:57:18.077201+00:00",
+      "response_sha256": "2d9f10f132606ec974d97daf742254b52840356d279e727177cf2bb3533c7141"
+    },
+    "status": "needs_human_review",
+    "id": "950f5d997df82c7c09d99810acffd465796068ac807e949176145c3587cdc82a",
+    "discovered_at": "2026-12-14T13:57:18.892747+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTWtVUjdkR3lEME5QMjM5bEs4MFNWeERkb1kwcmdWNjNKUEFndXBFd0VOSHVkNkI4aHZCUDVMdzhZUENPT0NPN3NGNVVyUGpKRmJ0ZlZKbmZXVjJzNi0xQkphWGFYc2VRQ3R3N094di1HZ1N2cXNEYUE0NVFhUWhQd3BnUU5oMlN0T3l1aTlCNnVGWXZzUXN4Vm1YMUJUTGcyQ1FXa2ZLamphYXkzNFZKY3QzZjlpNGFKQXNEalh0anRSMm5sMTVQSk5pN2kySlFZVG1YbVJWcVdEc0FXWU9SbUdlQnF2TXM?oc=5",
+    "payload": {
+      "title": "Vance Defends His Push To Reinstate Huang - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTWtVUjdkR3lEME5QMjM5bEs4MFNWeERkb1kwcmdWNjNKUEFndXBFd0VOSHVkNkI4aHZCUDVMdzhZUENPT0NPN3NGNVVyUGpKRmJ0ZlZKbmZXVjJzNi0xQkphWGFYc2VRQ3R3N094di1HZ1N2cXNEYUE0NVFhUWhQd3BnUU5oMlN0T3l1aTlCNnVGWXZzUXN4Vm1YMUJUTGcyQ1FXa2ZLamphYXkzNFZKY3QzZjlpNGFKQXNEalh0anRSMm5sMTVQSk5pN2kySlFZVG1YbVJWcVdEc0FXWU9SbUdlQnF2TXM?oc=5",
+      "published_at": "Mon, 07 Dec 2026 20:51:42 GMT",
+      "excerpt": "Vance Defends His Push To Reinstate Huang Forbes",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "a089b9d648da8b1b02f01103d2432549f713015b3f15e41d97eb49b73a310222",
+    "discovered_at": "2026-12-14T13:57:20.763590+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWdSVU9jTGxQMlNhTU8wLVhyQjF1Ulh1eGFfT0hIazQzM0FqNzVRZlhhNnJ6UUhXTlY0alZKUHU1UWY2U3Yta2JrY0hYVUhBYmJiOGpCY2RwNm1OV3NqTTlabzVWV1VLRExoNGh5d0YxakF3YkRxVzVTbEdhVWdUd29fdklBdzMybmxEOGVLaHdBazJUOENmdDEzUFJBMlBWNThEbmZ5TXBxOVFKYVlEV2taZVgxX0gtMHBOSTNBbw?oc=5",
+    "payload": {
+      "title": "Nvidia cuts CEO Jensen Huang's salary to $1 amid ongoing internal investigations - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWdSVU9jTGxQMlNhTU8wLVhyQjF1Ulh1eGFfT0hIazQzM0FqNzVRZlhhNnJ6UUhXTlY0alZKUHU1UWY2U3Yta2JrY0hYVUhBYmJiOGpCY2RwNm1OV3NqTTlabzVWV1VLRExoNGh5d0YxakF3YkRxVzVTbEdhVWdUd29fdklBdzMybmxEOGVLaHdBazJUOENmdDEzUFJBMlBWNThEbmZ5TXBxOVFKYVlEV2taZVgxX0gtMHBOSTNBbw?oc=5",
+      "published_at": "Wed, 09 Dec 2026 23:12:21 GMT",
+      "excerpt": "Nvidia cuts CEO Jensen Huang's salary to $1 amid ongoing internal investigations NBC News",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "e61c005a4fff1c5d012b0e85cf56f7dde0d7f7f6f81bded38a68ef7f4f9c743a",
+    "discovered_at": "2026-12-14T13:57:20.763690+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+    "payload": {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+      "published_at": "Wed, 09 Dec 2026 21:42:59 GMT",
+      "excerpt": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others CNBC",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "ad64dd1a450bad441ac11690436d9c96d34da34636d0854f15ddfd7b1ad52ac4",
+    "discovered_at": "2026-12-14T13:57:20.763979+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaENYdU00QlB5amU1Qy0yTWF5V2JwZ0wtNVhPZ3JubE5Ia2VMam5ibTdKQTN1YXNDcFM3X01nTTdMME1Nb0dnWTJ0ZWRDcUFDajFCYTNpMUp2VDgzX0J4Z3ZCbnFQSGlEYUlNckxldF82LW5jV1VpUnI0WjZlWWJvTg?oc=5",
+    "payload": {
+      "title": "The Little Boy from The Ring Is Now Investigating Nvidia CEO Jensen Huang - Consequence of Sound",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaENYdU00QlB5amU1Qy0yTWF5V2JwZ0wtNVhPZ3JubE5Ia2VMam5ibTdKQTN1YXNDcFM3X01nTTdMME1Nb0dnWTJ0ZWRDcUFDajFCYTNpMUp2VDgzX0J4Z3ZCbnFQSGlEYUlNckxldF82LW5jV1VpUnI0WjZlWWJvTg?oc=5",
+      "published_at": "Mon, 07 Dec 2026 17:04:07 GMT",
+      "excerpt": "The Little Boy from The Ring Is Now Investigating Nvidia CEO Jensen Huang Consequence of Sound",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "c8999b2ef6f3f709bcfdf206bef59c637ca7508ef015040c157215ad9a6a91e6",
+    "discovered_at": "2026-12-14T13:57:20.764156+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqM0FJSVBnLVc2eWtqV2Q3Q3ltSXhhZU9yNTNFZlViV3lfdFppYmtfenZuMklNVDRFNF9xTEhZTVloaWhGOHZHT0lvMThlR2xEZFp0S2c4UkhDdld4T0RadEdVM2I0dWx3WW9sdzFB?oc=5",
+    "payload": {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 — and says it's facing a laundry list of investigations - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqM0FJSVBnLVc2eWtqV2Q3Q3ltSXhhZU9yNTNFZlViV3lfdFppYmtfenZuMklNVDRFNF9xTEhZTVloaWhGOHZHT0lvMThlR2xEZFp0S2c4UkhDdld4T0RadEdVM2I0dWx3WW9sdzFB?oc=5",
+      "published_at": "Wed, 09 Dec 2026 22:43:24 GMT",
+      "excerpt": "Nvidia cuts Jensen Huang's pay to $1 — and says it's facing a laundry list of investigations Quartz",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "c51c5de100e5abf1627de1a61cea459e81e6284a3c2e593fd3f152b65cfffbf0",
+    "discovered_at": "2026-12-14T13:57:20.764303+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+    "payload": {
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "published_at": "Wed, 09 Dec 2026 14:05:25 GMT",
+      "excerpt": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "4a9a560fa3b4972714a5031dcd16e26168874c89d0b53b5476f676ddffd4ae35",
+    "discovered_at": "2026-12-14T13:57:20.764375+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEs2TFNEY3A2M3lZUkx4MkE3NEtWcjczSDcwbWI0ZUJXa09TYzVCMFhvRVZXQmNJTThrTTlTNXdxLU1zLUxidjhKQlBLWGl0eTU3VXdRMmFaX0NMZnVHNGUwMzZid3NzRS1xSElsdkZTbldzZWt2YlZUNUJJTmoyZ0lQRnRHc1hZZG5meURRWXFjcFEzWXVfWA?oc=5",
+    "payload": {
+      "title": "Vance: Jensen Huang ‘was not under investigation’ - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEs2TFNEY3A2M3lZUkx4MkE3NEtWcjczSDcwbWI0ZUJXa09TYzVCMFhvRVZXQmNJTThrTTlTNXdxLU1zLUxidjhKQlBLWGl0eTU3VXdRMmFaX0NMZnVHNGUwMzZid3NzRS1xSElsdkZTbldzZWt2YlZUNUJJTmoyZ0lQRnRHc1hZZG5meURRWXFjcFEzWXVfWA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 15:36:54 GMT",
+      "excerpt": "Vance: Jensen Huang ‘was not under investigation’ Yahoo Finance",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "5cc345aeb04ba5f41cb6ca1235ac0820f1bd1001c95c816bddaa3116a69b95d1",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "94cc5f2bff22ed2404dc36ea3f8ce972d97da4d15a528e1bcb797534c3825005",
+    "discovered_at": "2026-12-14T13:57:20.764437+00:00"
   }
 ]
