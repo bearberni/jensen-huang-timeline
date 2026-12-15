@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-14T13:57:19.858531+00:00",
+      "last_success": "2026-12-15T19:29:37.792834+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -9,15 +9,15 @@
       ]
     },
     "https://www.justice.gov/news/rss?type=press_release": {
-      "last_success": "2026-12-14T13:57:19.977003+00:00",
+      "last_success": "2026-12-15T19:29:37.911723+00:00",
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-14T13:57:20.243790+00:00",
+      "last_success": "2026-12-15T19:29:37.984633+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-14T13:57:20.764531+00:00",
+      "last_success": "2026-12-15T19:29:38.587309+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "037d38ca3d859217f0bbd9e55db34725d9a00af084270bf7578e5ba5967fcb1e",
@@ -67,6 +67,7 @@
         "4c0ef1ce9ccc113e0d08f7610a82a4c273677bf4e8c3b5006cb19814be21aa25",
         "4c5b56e961c0d682680367220f71ac2a17231ebb6a28201c68b7736f5627a909",
         "4ee761c0e4d1946ed0bf18e025f9ebb15d8c18d99ccecb617a554fb863b1ddeb",
+        "51614072ea57d74b7040a419d2a765f477ff5c68c409307c9d45ee86c4b917cd",
         "522d7668b40baa3217f564bf6b775c3dae0f6ff4a59b5121f6c9fd049d477a08",
         "555b002aa30fc1d3083a3a362ee11ac804c3636e0650923e8f48f946f03b1939",
         "580d55129262c538256cd48441b73fabb37242a2b441dfaa6c9b5443baa7f2e7",
@@ -86,6 +87,7 @@
         "69b4d499411777ecaa95615734a318c9e96d2b76dcd2b21201f1f05c9fee6d3c",
         "6c6b143cb4d86e1b1b8b4c5b234a3d070b4bb82288e05f03393ebc237b860aa9",
         "6d413649c118f6a5ef26d3a210d49d5aaa7c612d525c337160d9b87ead44be68",
+        "6d5a1e62363c8386062f34f16f6b7a24c8fe4e08b0c9f73789d9b9077d5db7d8",
         "6ea7bbbf0adb2e5196612526d13de33d638918f7ec86597da0998297e3765c5a",
         "6ebe7b649c9c8c648a554a92480439a0b8ffb0e78b2daec6ec42b09afc3e7740",
         "7080ca716c29e0a4538486612321e4ff3ba3b5b49ad8302765e14121925015b1",
@@ -136,6 +138,7 @@
         "b53ebe29546750dd5957a890f1a3bc197f5654356cbb12fc7121d5a68b08ea03",
         "b596bf4e23d1dfbd3a310b78d3840e3b9cced945bfab357a2703161ccdd061b9",
         "b5ee51d840bdfbd2cff38fe1d6ddbfb781f431c5cb381fd46ef9931c772e0048",
+        "b5f915a2a3e2e6226fa06bcd1676d678afb38809c3c143caad5ca792d48d5389",
         "b76d1d0e0847f6e9bc10aacbff789e08eb2eb08740a182da00c36fafd13fbabe",
         "bb7b00421412ff9c07cb41414aaff7753a096dbc52dc687b391428141e6026ca",
         "bc8260b6bf090b6f7629046fedcb8ae5529a02d163732d464cee84cf82d1a016",
@@ -151,6 +154,7 @@
         "cdedf5fc4ddd800bb43c6e0bdf2c49a4cf471c0f843b0c6ae299574502f56ebf",
         "ce443cb6627ce4e76404b0afd41e8c2f0958dcb68e8c80176993db922d5c7c51",
         "cf8af20be80c042335c024e2a2e9c196654595c569a0e159d7c278dc74dc8176",
+        "d1dc0f65dbf03ef37c5dd051d466a7d88da755b033ed8a07b7da2f0da1ef8aef",
         "d25fc462e4add0c133e0b75559cf4958609a1bbb9fb3fd4744d85ac878b5745a",
         "d871d5cdbfde592bbb3338ea84dcc40f799b85887304dbfdbe6ca0dca23dc63a",
         "d8a79ff825d95238b804fb71fe455742abbab0716f5e1f4be990189ed9c3964c",
@@ -176,26 +180,26 @@
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm": {
       "text_sha256": "83dd409ac8955825b97283e024b2a5ad1953947b5fa2ee09e5a608072033faac",
-      "last_success": "2026-12-14T13:57:20.903078+00:00"
+      "last_success": "2026-12-15T19:29:38.659932+00:00"
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
-      "text_sha256": "b048c172d735f8ab6ba28f3ec895c3694f698bb52437e1d8c82db06ceffc35d8",
-      "last_success": "2026-12-14T13:57:21.391493+00:00"
+      "text_sha256": "682d05757237c2d71543f68251a775e5251874888a9cc2654468e547a44c15b3",
+      "last_success": "2026-12-15T19:29:38.781319+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
       "text_sha256": "31c59f98ab43b13755b801f324988f309e7a93a4afc4feceae3c6c45b533c320",
-      "last_success": "2026-12-14T13:57:22.002001+00:00"
+      "last_success": "2026-12-15T19:29:39.333536+00:00"
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-14T13:57:22.428463+00:00"
+      "last_success": "2026-12-15T19:29:39.598458+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-14T13:57:22.543985+00:00"
+      "last_success": "2026-12-15T19:29:39.743764+00:00"
     },
     "https://foreignaffairs.house.gov/news/press-releases": {
-      "last_success": "2026-12-14T13:57:19.736016+00:00",
+      "last_success": "2026-12-15T19:29:37.535295+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
         "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
@@ -207,9 +211,10 @@
       ]
     },
     "https://chinaselectcommittee.house.gov/media/press-releases": {
-      "last_success": "2026-12-14T13:57:19.740485+00:00",
+      "last_success": "2026-12-15T19:29:37.539611+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+        "https://chinaselectcommittee.house.gov/media/press-releases/icymi-moolenaar-discusses-the-future-of-the-select-committee-and-nvidia-on-school-of-war-podcast",
         "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china",
         "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
         "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia",
@@ -224,27 +229,27 @@
       ]
     },
     "https://www.finance.senate.gov/ranking-members-news": {
-      "last_success": "2026-12-14T13:57:19.754854+00:00",
+      "last_success": "2026-12-15T19:29:37.553036+00:00",
       "seen": [
         "https://www.finance.senate.gov/ranking-members-news/wyden-and-neal-begin-to-investigate-administration-scheme-to-take-cut-of-nvidia-ai-chip-sales-to-chinese-companies-trump-and-commerce-department-reportedly-ignored-warnings-about-former-ceos",
         "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china"
       ]
     },
     "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632": {
-      "last_success": "2026-12-14T13:57:19.755672+00:00",
+      "last_success": "2026-12-15T19:29:37.553726+00:00",
       "seen": [
         "2483cc3da0ad8f14c5b06508a6b1cd69f910cbd0ec0bcebc15bd64fb2fc43628",
         "6243ba667423936039d9bae23c3cc1e67c589d6b0196bb0952a91c7bc5ad73d9"
       ]
     },
     "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang": {
-      "last_success": "2026-12-14T13:57:19.755738+00:00",
+      "last_success": "2026-12-15T19:29:37.553782+00:00",
       "seen": [
         "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
       ]
     },
     "https://investor.nvidia.com/rss/SECFiling.aspx?Exchange=CIK&Symbol=0001045810": {
-      "last_success": "2026-12-14T13:57:19.756083+00:00",
+      "last_success": "2026-12-15T19:29:37.554108+00:00",
       "seen": [
         "19955469",
         "19989834",

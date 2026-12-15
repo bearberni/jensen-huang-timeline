@@ -3,14 +3,14 @@
 只做规则初筛；不批准事实编辑、不升级证据、也不改写线上数据。
 合规的常规指标仍走原有自动发布流程。正式编辑仍按 QUALITY.md 人工确认。
 
-共 503 条。
+共 527 条。
 
 - 拦下：记录格式或对象有误：0
-- 优先核读：官方原文候选：18
-- 核对正文：来源页面有变化：7
+- 优先核读：官方原文候选：19
+- 核对正文：来源页面有变化：8
 - 核读：原文候选：4
-- 暂缓：保留线上指标：319
-- 仅作线索：须找到原始出处：153
+- 暂缓：保留线上指标：337
+- 仅作线索：须找到原始出处：157
 - 已见链接：不重复增列信源：2
 - 保留已有人工处置：0
 
@@ -20,6 +20,7 @@
 
 ### 优先核读：官方原文候选
 
+- #522 · `49fcc93fc558` · ICYMI  Moolenaar Discusses the Future of the Select Committee  and NVIDIA  on School of War Podcast · 核读原文、核对日期和陈述支持范围；不自动定级。
 - #342 · `ef5a504bdebb` · Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter s Transcribed Interview · 核读原文、核对日期和陈述支持范围；不自动定级。
 - #341 · `583d49c7fee4` · Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview · 核读原文、核对日期和陈述支持范围；不自动定级。
 - #285 · `22b38be875e8` · 参院银行委员会   Warren质询黄仁勋逐字稿 · 核读原文、核对日期和陈述支持范围；不自动定级。
@@ -31,11 +32,11 @@
 - #278 · `04b7b1a35125` · Moolenaar   Jensen Huang Has Been Very Naive About the Challenge We Face From China · 核读原文、核对日期和陈述支持范围；不自动定级。
 - #277 · `445b10d63664` · Moolenaar  NVIDIA s Top Lawyer Deepens National Security Concerns · 核读原文、核对日期和陈述支持范围；不自动定级。
 - #276 · `6d8a2698578a` · Chairmen Mast  Moolenaar  and Crawford Release Statement on Jensen Huang s Reinstatement · 核读原文、核对日期和陈述支持范围；不自动定级。
-- #275 · `b1928f451355` · MEDIA ADVISORY  Jensen Huang To Appear Before House Foreign Affairs and Select Committee on CCP · 核读原文、核对日期和陈述支持范围；不自动定级。
-- 另有 6 条见 audit.json。
+- 另有 7 条见 audit.json。
 
 ### 核对正文：来源页面有变化
 
+- #527 · `434dfd3530c1` · www.justice.gov · 哈希变化不代表事实变化；核对正文及受影响陈述。
 - #478 · `d9df1d41c696` · www.banking.senate.gov · 哈希变化不代表事实变化；核对正文及受影响陈述。
 - #430 · `cac33d1c52b5` · Hearing  Foreign CI Threats to Advanced U.S. Technology Companies  CLOSED · 哈希变化不代表事实变化；核对正文及受影响陈述。
 - #410 · `e231e617b317` · www.banking.senate.gov · 哈希变化不代表事实变化；核对正文及受影响陈述。
