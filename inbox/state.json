@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-16T11:42:59.020658+00:00",
+      "last_success": "2026-12-17T05:44:42.943427+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -9,21 +9,23 @@
       ]
     },
     "https://www.justice.gov/news/rss?type=press_release": {
-      "last_success": "2026-12-16T11:42:59.122777+00:00",
+      "last_success": "2026-12-17T05:44:43.161730+00:00",
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-16T11:42:59.251174+00:00",
+      "last_success": "2026-12-17T05:44:43.293249+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-16T11:42:59.871257+00:00",
+      "last_success": "2026-12-17T05:44:43.868829+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "037d38ca3d859217f0bbd9e55db34725d9a00af084270bf7578e5ba5967fcb1e",
         "03ccb8f3deac7ed03f19f4bbd9527eb67e36c32ecf1de81099866a0b4b2d9960",
+        "042caf45daffc6b419a31dd316aec8522e9422d9a1154d95567b7c814dbd4ce8",
         "06f97442955e3036e89d7630b6b923843d8f596fbbd394d9c660e3abb59672bd",
         "07764a752cd1503f4344513dc96f2aa471b4b3dbbc2dea4f7b4b31baf9f5f5af",
+        "0e312c14561f6d1e4f955a6642ad3766d6ad7c532ad7372741d16b909b00f4f8",
         "0f645be1e9e72d7bb93b480c9741d975e09320129fee084ba5f80e8ff0eebe2a",
         "1102e4eb57a2b2e48dcf075af9217bcd50d1b39bb48645725157755a8def0a83",
         "128e174dbe65821c8b6af6de01d79d6541704fcfaf7151e4179346bae850a2dc",
@@ -33,6 +35,7 @@
         "168d38928d27062ae15a833c7ad321c268885ca0f50c5121c38bb11c590ab7bb",
         "17e7eec8540b83daa6e1bc2cbe75c006c531b5020f7fb3e3ad9b73bf94eb556e",
         "1a552b175f089949658cb7026d5095323dda3eb759563bd32b6eb4b19780af5f",
+        "1aefcdcb541cf42dbdc0d416cff050c316fa03920530e612954784b1756e4644",
         "1ba32916a2132cf5bf465bc42fe48199eb00cf8430c15364986f0b2727808dac",
         "1bdb0861c3ce3233f4bed831229ea828dcb212705c50f6b35df6c0640a1fa3a7",
         "1c90b5fc2abccf4e532aff37123468c2b73e5d6df30269ad1a08aa66b8ea5705",
@@ -42,6 +45,8 @@
         "26e83908d0e7127c1c6533ca833b1f68602c799219b5a459d46dbd103197aa38",
         "27607a3e2e812fe7eb5c4393b89008cfc399946e37e15e40e1e33daa474ff0e0",
         "28a3fe221ca0fba4af6062806a4ce9422efa0aba1502adf8d9d106a97083660f",
+        "28fd6668130ed4cf5ccd246e326ca3152f8ae9db740092e5ff8189052f28efa9",
+        "296a669847acea861e7bcbf919af876e8dfc6204838a6e63f61ff83839892d6b",
         "2b9f3669b2259ff3f8d5aae3e7eb99d798f892aa11b7e4682b3dd706175135dc",
         "2bd716fca1888b5e4f0dfd9b3da72a98d4d6a76c38bb03b20be915c5cd217dd5",
         "2f4e7d70764c4b77c2313f69ec79f104023e86c411e0c94ed663fbe1303a5144",
@@ -104,9 +109,12 @@
         "82d4fe00cc749c3a6b427417d3bff41081c790e10c8d727994ea2444d9ce9821",
         "8486818380360dc4bd6003f7456cde5d8aafe99127d149a1c46de33871cd00ce",
         "8916260d55b802850f0cfd9dc24fc81f8d5dee828867a04ad849dae8ff480998",
+        "89cf0784310ac4fdd10a97cbd2c50586b9d21a43532dafc7d01ffff3a2883c8d",
         "8ac9d808c70375210cfb74d3cbbb5181d34a5307ac6d30c3b84fe40f09f1e668",
         "8bd12356a8239c1e99f646c403ba33af4877fd268fed4d82c00022ee15d19c01",
         "8e830d07b7adc1532416148373adb569b6823b04df0d0e3499e7f44b774f4e74",
+        "8eb2a9ee2771516ae0ca7260b20549ecdbabcc73ad3a9b02c5a37fef82b797a6",
+        "8f3d3f63a088ade0adbf7ad69cff931f0258388c92439593d18be7427f720c04",
         "90e7c7270d9bc6f2996d9ad405723b7a68977d8b0e21edd5fd225ac9f6f86159",
         "92eb6bb78e292c0103ce303dca2307b151e0172f64a4fe86fc5067c082cd77be",
         "93800c52a6f330ab3c9a438baa72089e23cd6131116487ac42e17c331d2267fa",
@@ -115,6 +123,8 @@
         "97e3df60feb7c5d0220b652c76bd02190f792ebc624f3693fca61165df7ed4a4",
         "98469a04b7d1c7a76771fa97e45f84c7d4641624e5819931c49dbe513f3dd5d3",
         "99b2b5f173c67b47685aeae340403bae119ee756006141e8e01a074436e76ece",
+        "99f04ce6a972c9e6ca683ca37c2b058ee427a33fa6a3fa902d98b751c5df796b",
+        "9baf92d11e2207feace89e2d3f332482c0b31287a716486772cd01d38c0d1ed5",
         "9c483068b48d4cfcf0f4bca9c682cd7999bfecd627b5568268fc48b19df946eb",
         "9cb64685097df405b0def8e896a21ed1a7d742718f9bec1782336c44eaeb5199",
         "9d13585d9b2a5d5bf729cba0efe7fe1ab5153b3f494c4bd78c083a331a973094",
@@ -127,6 +137,7 @@
         "a45e32d2c5543929992120571bc28a83a5cd3b8ca0ab1effd0fd9c037e52469d",
         "a4dfd49ae12c0a309771e03d756b08ea799b415d51d4f393b1f2cb8ebb97ad0e",
         "a5b9a43dc18ad91dea4e59d29d977a75ac8472fbcb3d71ce946646f9e0399a5d",
+        "a6e014759216b91e694c36626aadd2fae18512cc7f577584652ea6e443859cc5",
         "a702ba02bbb44ee4d654b1003ddcc6b433fbb8a41d9fcdac8c9dee716a45025d",
         "b0963f5b66073e381b596822e094cdfb3c093e584216791d5947527249a7111e",
         "b0df7d3c309d2401a8ded5dfd97cfc3542d36006985af0cd0b564cb865fd1216",
@@ -142,6 +153,7 @@
         "b76d1d0e0847f6e9bc10aacbff789e08eb2eb08740a182da00c36fafd13fbabe",
         "bb7b00421412ff9c07cb41414aaff7753a096dbc52dc687b391428141e6026ca",
         "bc8260b6bf090b6f7629046fedcb8ae5529a02d163732d464cee84cf82d1a016",
+        "bd939b488254080d6fbfbc398414dc276f174c9eb3dc52b75e294c7e5daf1671",
         "c10814c058410f8b56b9faa6238e37cb3edbc2577273c98ae69be796a2c628a7",
         "c35c5ec6b8de17f61afd2c79dbace077c6fdeead0691582710bd5217bf29fadc",
         "c45609c33e2406ec0a5ae5ad4539e2e74a77e3b0029e6fa8d1769ad0df4da23f",
@@ -155,6 +167,7 @@
         "cdedf5fc4ddd800bb43c6e0bdf2c49a4cf471c0f843b0c6ae299574502f56ebf",
         "ce443cb6627ce4e76404b0afd41e8c2f0958dcb68e8c80176993db922d5c7c51",
         "cf8af20be80c042335c024e2a2e9c196654595c569a0e159d7c278dc74dc8176",
+        "cfbf4ed98dfe42272526cac22998e154961f8c667f5bca48e186b444e28cc8ef",
         "d1dc0f65dbf03ef37c5dd051d466a7d88da755b033ed8a07b7da2f0da1ef8aef",
         "d25fc462e4add0c133e0b75559cf4958609a1bbb9fb3fd4744d85ac878b5745a",
         "d6d1e3de5d3bf3a17d628ca594c9fab65450270322e579174d2bfe7366bdcb3b",
@@ -183,26 +196,26 @@
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm": {
       "text_sha256": "83dd409ac8955825b97283e024b2a5ad1953947b5fa2ee09e5a608072033faac",
-      "last_success": "2026-12-16T11:42:59.968329+00:00"
+      "last_success": "2026-12-17T05:44:43.982674+00:00"
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
       "text_sha256": "682d05757237c2d71543f68251a775e5251874888a9cc2654468e547a44c15b3",
-      "last_success": "2026-12-16T11:43:00.063385+00:00"
+      "last_success": "2026-12-17T05:44:44.133627+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
       "text_sha256": "31c59f98ab43b13755b801f324988f309e7a93a4afc4feceae3c6c45b533c320",
-      "last_success": "2026-12-15T19:29:39.333536+00:00"
+      "last_success": "2026-12-17T05:44:44.524035+00:00"
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-16T11:43:00.749799+00:00"
+      "last_success": "2026-12-17T05:44:44.649247+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-16T11:43:00.820759+00:00"
+      "last_success": "2026-12-17T05:44:44.850824+00:00"
     },
     "https://foreignaffairs.house.gov/news/press-releases": {
-      "last_success": "2026-12-16T11:42:58.781174+00:00",
+      "last_success": "2026-12-17T05:44:42.630282+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
         "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
@@ -214,7 +227,7 @@
       ]
     },
     "https://chinaselectcommittee.house.gov/media/press-releases": {
-      "last_success": "2026-12-16T11:42:58.785683+00:00",
+      "last_success": "2026-12-17T05:44:42.635704+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
         "https://chinaselectcommittee.house.gov/media/press-releases/icymi-moolenaar-discusses-the-future-of-the-select-committee-and-nvidia-on-school-of-war-podcast",
@@ -232,27 +245,27 @@
       ]
     },
     "https://www.finance.senate.gov/ranking-members-news": {
-      "last_success": "2026-12-15T19:29:37.553036+00:00",
+      "last_success": "2026-12-17T05:44:42.652662+00:00",
       "seen": [
         "https://www.finance.senate.gov/ranking-members-news/wyden-and-neal-begin-to-investigate-administration-scheme-to-take-cut-of-nvidia-ai-chip-sales-to-chinese-companies-trump-and-commerce-department-reportedly-ignored-warnings-about-former-ceos",
         "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china"
       ]
     },
     "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632": {
-      "last_success": "2026-12-16T11:42:58.786433+00:00",
+      "last_success": "2026-12-17T05:44:42.653545+00:00",
       "seen": [
         "2483cc3da0ad8f14c5b06508a6b1cd69f910cbd0ec0bcebc15bd64fb2fc43628",
         "6243ba667423936039d9bae23c3cc1e67c589d6b0196bb0952a91c7bc5ad73d9"
       ]
     },
     "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang": {
-      "last_success": "2026-12-15T19:29:37.553782+00:00",
+      "last_success": "2026-12-17T05:44:42.653631+00:00",
       "seen": [
         "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
       ]
     },
     "https://investor.nvidia.com/rss/SECFiling.aspx?Exchange=CIK&Symbol=0001045810": {
-      "last_success": "2026-12-16T11:42:58.786676+00:00",
+      "last_success": "2026-12-17T05:44:42.654054+00:00",
       "seen": [
         "19955469",
         "19989834",
