@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 372,
+    "metric_hold": 390,
     "primary_review": 19,
     "known_link": 2,
-    "discovery_only": 173,
+    "discovery_only": 190,
     "changed_review": 8,
     "source_review": 4
   },
@@ -5787,6 +5787,356 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXI5blNObGh0T2Zsdnk3NDBXSkhCX0pqdUlTVE5nUEpPZUQ2TUxuUHJJdlVpRHBwQmx3dTVaUEZ0SGFOajQ1eVFabzJ2RlM3dzFSVmtqR1AxcE9WQ01CcEpQUXYwUXFBeFF4R0tGWmcxVm5jZGhKQnlBM0I4dzVTakhYX3QwTjRHNGRiLXFCN2FhenB6T2t2clBaY3BGZzVfamM5NEQ3TEo2OU81SHZtWk9lbTM?oc=5",
       "title": "NY AG Tish James launches Nvidia investigation over Jensen Huang affairs - New York Post",
+      "editorial_approval": false
+    },
+    {
+      "index": 579,
+      "id": "23b16d4297b15e52817d3601b294b0764d1bbdd8ac70993e2a7b82b7091e5321",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121345211959804234",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 580,
+      "id": "5cd7d6bba3c6a328362c6f56629c66ca0ed4448a1a29039d2042d27251bd42a8",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2124942828274925651",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 581,
+      "id": "1ff539de93ac82eb8cf36d790627f7f747c3852a4ec0addab0b96ae0a6329dec",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/elonmusk/status/2121118775210868871",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 582,
+      "id": "8a83a166adc5bb99c015eab8c3f420df1aaaa2e39a179e74c3769bbe3cda4ca2",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 583,
+      "id": "9f8287f32c293fcccd4a200656d9d4e94d4ace7ba969e2489e95773dbeead421",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 584,
+      "id": "ac68e39003a39b6145fff88b13c752c592dc331749900981c911f4653c0760a3",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 585,
+      "id": "8fdd310ed46465e16c253b90e205cb8b4c3b0abb094f78081ac471a5562c65ad",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/ctnzr/status/2121324405112635467",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 586,
+      "id": "eb39e34b53b09371dde752941532922142f17a77ba6824ad2d9aa7f194ff62dd",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/darrell_dai/status/2121804561996448005",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 587,
+      "id": "c8b0c4a8be03dd6eccc417edbc8bed1a87371a493f17ebdba109c0ffb5de4035",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/sama/status/2124887162206495228",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 588,
+      "id": "d242ef0fd22312066324fb95633a8da2bd91d7d7a13a6a8a7124b0fb2a3f2a14",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/cz_binance/status/2120888881717612576",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 589,
+      "id": "5d54286dd772ff42f119d2303eaae7ae9ef9442ec3ade0764ca29fe247ae71f9",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/garrytan/status/2121462697787342932",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 590,
+      "id": "40c424f277e0e2ea3c765b18abb2322c09e856d5ce235727bf605316f1a68a08",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TimSweeneyEpic/status/2120887322312921465",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 591,
+      "id": "645fbbfc268803e161e5d53e229d94cf8f4898f476c45d4e4f89035d69e4a4fa",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/amasad/status/2121377395244749097",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 592,
+      "id": "cf9b41c504edb8b35f8e1f252c4d818532c9386f1c2fe8afd2c8b55ef1753730",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/RoKhanna/status/2124939751316947075",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 593,
+      "id": "1675bc02b5dc1b1900f2044d914426cb3975e1c454dcdc17aa5b1acc51895ef1",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/GavinSBaker/status/2124940234932596890",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 594,
+      "id": "5903ae2a03531ac536f1b5dd3277ff5870cb14ec9461e084825229f66a18d839",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/a16z/status/2121018724262293539",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 595,
+      "id": "05f0ec881878aa358821313654a363f6259f0448490cdd57e7498246dcec403d",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/yunta_tsai/status/2121242163644412202",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 596,
+      "id": "c1a5993011ffe2833cf9110a5365b203bb36479d500105bfbb2a74917cd8aa3e",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://x.com/TheJensenLetter/status/2121339322385440842",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 597,
+      "id": "3334bec17455bd12050547b032d27d1218e2a27a555b1ac20f37fe6a39888c8b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlZhVEpqZDZ5Y29iUUdYRVNsUnExSGFrOWNGQ1VGb3RYLV9acW16aExSbmI3T19rNFR0UDh1Q2JZbnMzblZ4VDgtOXp0U3dLTjNhQzhRVGt2aWJ2UnV2WG55XzNuQW82RUlJbm9IWllwby1KLU9mZkxHLTBqZDBoQloxdW43aHc1aXo2REZUeW1kR1U3OHM3eThBTEtxYXNKNV93eTlfa0dzamx0YVNN0gG0AUFVX3lxTE5GRG1HSXRZUzBzVnpzWXVrdDhaYTFzWks1OFZZSi14TE1WX2NhQ20yOE42ZXN0a3B4U0lzbWtBSjV3N3BFay1qN0ZkVkloQVBoVmtrVjhUSzVHNVU2TWhZdmtrb25QN3U3VHBQNl9oT01zNTAzNXd6Rk1xSGdubWZXeGR3OHJyRjFmYlhlTFJDc0otdVlTcFB0RUtaOG0wQ1c5dGRlY1FYNzhwSzZJdUtTLVZWLQ?oc=5",
+      "title": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing - ABC News - Breaking News, Latest News and Videos",
+      "editorial_approval": false
+    },
+    {
+      "index": 598,
+      "id": "c44b272e2226fbddcbdc5e13035b1a19626ec4f7d4e8e95a627764a8e8bd6a7f",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "title": "Investigations deepen around Nvidia and Jensen Huang - The Verge",
+      "editorial_approval": false
+    },
+    {
+      "index": 599,
+      "id": "0249016cc9f912e9b179b21a40ed5cc753fc77519b36eb9bb9f37edac729d5c2",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVNUTXR3SXMzaXVTVmtTZFVMMGxra2xaeUhuOTcwZ2I1RFJPWU1ieTdHSnBtLVFBSXAwNWRISEVYV1hIblpUSENkTUUzVVp4d2R1dFN6cEN5VlljNXF4RjBseFdLeFdJbDVFWUtoOFlfamhXbG1teHp0dVA0MkRHNUptM0g?oc=5",
+      "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case - Financial Times",
+      "editorial_approval": false
+    },
+    {
+      "index": 600,
+      "id": "bb03bcf7430c01f0bcb7ad1480c4961c573c7bcdd2b3695faf48f37f70066eae",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUpOajA0dXZSZTRZc0o4dDEwblJtTlVCTHhYUGZZaVNQYnVwRW5TVkIyTHNUaHBoczEzODFPUlBXZVpIN0J3V2FxMDgtczhFaTRHNlZGT3Fvd3NqM3R5OUxTNDdvYzA3alRPREFELUhLSExKNXlKelM2TS1fRHpPSlluVjVuUWp6ZndGSElsczlnSGpDZUJWQUVUeUFFV05xS1h5Q2RSLXN0WExYLVR4TGVhNA?oc=5",
+      "title": "Commerce Sec. Lutnick on Nvidia's Jensen Huang: We should investigate him - CNBC",
+      "editorial_approval": false
+    },
+    {
+      "index": 601,
+      "id": "1bca7b906284e59462e2e067031251e32058e0619deac79944cf182825853bf6",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdml4alBwVlRzUDVGMFpaZktlaUZIRmNrMXZiRWZrQXZtbXdCdkdlRTU2d0poZWc1Um12SnZ1cjMxZkxxdzFsMW56aVV2VXNnS1JiNUtCM3Bva3h0YktveWV6c0V6REtwQkJ2OGRoUmRaLWgwVFJMSTFNSExPOXJTT3I3NVlpaTNIMkliMTF1dXNwTEl6RDRlVTR4bFh0Z0ptdG1aaG1TWktpOUpQZEZtMGp2MGUtWk9XaWZLci1HZEthbWpZeGpFdHZkb1pnekRJZHh1OVhucw?oc=5",
+      "title": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang - Yahoo Finance",
+      "editorial_approval": false
+    },
+    {
+      "index": 602,
+      "id": "7a0d97e3f0b250929f689c7e8e4f8dd095096278fe7cc43a2236c07b1ba57bcc",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekdkeTZaUFVubHVSYWNOV3JiZnpvd21FWVlaZ0gxY2ZiWFQyendxN1hRWjk0c19Dd2NzMWlTejhGN3BFSVZFT1hvNS1DcVV6eEpnZ3NPVmljSTc2MjhWbmI3U3Njc0N2eU0zejQxSWs5akptMDZmLUliU2c3R3E2WDFLLU1yZllCQnRvaW5uRWVIdG1xODNHZG52dlFLejhRZnVmT2U1ZlhnelU?oc=5",
+      "title": "NY Attorney General investigating Nvidia over Jensen Huang scandal - USA Today",
+      "editorial_approval": false
+    },
+    {
+      "index": 603,
+      "id": "ce01a5b191c7d4ae50f6c8b965dffd37cea5ef539817eacbf933082f78b5327c",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlZWWm5VNnVmOE94RGFrRHcxZjM3RTh3TUpsNURHN05wX0dnQnRXVmhma2kyX3E0MnIyYWFvc2RsZnRRTVBpV0hWNmg0YTBPRXJBQkZaOUdVZ0ExR0ZsQllnMkxMTUhfWlE0STQ1US1hSmtVTDBuVnZQZDV5bnhxYnl6Y0VhUGJvc3huRnZTOXoyVDhFeW96Mnl2dmZON2dEOHVVbWpod0dNNER3YlU5R1gzTXV0UnpSeFFaQXBqRXR6VnNGeUhXREQ3T1paUmMzS2ZkbFlhNkNhdk8tclB1YUhRNTR1UHNZcGU2LXNQZzlSYXRadDFDV1d5bGE5cnBJR2c?oc=5",
+      "title": "N.Y. Attorney General Letitia James launches investigation into Nvidia over Jensen Huang's affair with alleged Chinese spy - Yahoo",
+      "editorial_approval": false
+    },
+    {
+      "index": 604,
+      "id": "e8ccdf924d76c3df989202139ae25668a5654f2ca950e5af9eddb2e5e4f3f574",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnZBMGxHRG9Pa09NTkRYenlZSlVHNkFzMExkX2JBMHVyeW8xRWk5WW9mVjU4bnVWbHdXRXVzR2tLdWpiUnVSLXI2a2VPa1JTamFDLXJXcjNfUDVUUC1kMmNUWVlqTUwxUjVIWUU4MkJQYnNvZ2tuR1lQSkVkMFFQaXI0R280bUpadDJZWjY0aTNaWExKbnFRSXZyWWxLQ2JCdUFKTjhPV083SXUwbEQyX2llVl9DdThhQm1z?oc=5",
+      "title": "Jensen Huang: Lutnick says Nvidia chief should not be indicted, but backs investigation - Open Magazine",
+      "editorial_approval": false
+    },
+    {
+      "index": 605,
+      "id": "f7adf8af10856ce53edc992897178631a90e98b7d629cf6b825dd671e807c8d7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ybDkwc1JsNVlmX1NyZTJ4bnBic2k0WlNrVHRsb0h6RUpCQklkMllDcFZiRGZxRVlwdEt3MnZfSjRtT0FRX1g1SVd5d3ctYXBMeHBKSE9LVWttZk5iOERUTlI1LWRMX2VfYUQ2NWJ4SzhMaDgySTN2ZEdad0RrQQ?oc=5",
+      "title": "Raskin Wants the DOJ and FBI to Explain Why They Didn’t Investigate Jensen Huang - NOTUS",
+      "editorial_approval": false
+    },
+    {
+      "index": 606,
+      "id": "a60f2181dd1ee55b4607ad0b8b26fdde274fe9f168cc0ccf028939680044d584",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlNvZEI5Z0FWOWJ6aVkxZ2E0RjFyM0NBVzRicEFMNndYZlpFYkZPQjUtckNwTllGRE1KTk9UemdxUmM5UzV6SjYtY1RqcWp6dXVtM0Zsck4zV2M2bi1NZ0FEOHBxbzJBZUFVMW1XRzZVdmdHTFJPVTJFUDFEYlhiMUw3WWNQUFdsUU5janNZQ2xyWEltYWRMNU81Z0FsRDU2dHhWSExuLVVONlFDak9BdXRB0gG3AUFVX3lxTFBUcG5PMTB0RjgtcjJsTWdaNkIyM1VONHhIbmdRMG5XOHdPQlBINFJGbVJ3NGdta21XSFg4XzVwZGgta2xIb1VsQVVQZGk3T0l4YVd2VHc5d0prV2NxRG5WS2ZUNno0OGJNSXNRVEVMcVkwNjUzbG5WNFVOMEtMTG5WQ0txd1FKR0dfMmxIS0JsUm9meWo4NWloeDhFOXVXUDlQQ0NBa3lEUUNVX2VBTmJKb3F5bzJadw?oc=5",
+      "title": "Letitia James INVESTIGATING NVIDIA over Jensen Huang AFFAIRS | RISING - The Hill",
+      "editorial_approval": false
+    },
+    {
+      "index": 607,
+      "id": "cbd280c56f6573445121ae70fa7a60753334d1a095aa3bed243fb76a28957b11",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQczdheFByYnY0TjF3cmhKb3VSSUtsNFVXdVdpNVpDRS11VjJuNk42clM4Nm5iZGlCa2VIOVZ5UzY3MEJGeFNaOHhCdEY1UHJJOXYtdE9VNG9WbHpNSEM5NlZrcGc3LXJlZzV1VzA2X2N4R3ZGQ2dEZ2pnTEhsZHhsNnpxSHVhdldjUTI3NmMxY3JrczIxLWlNZnBPeDdOMlZNMEZMMUZjcDR3eldxeGg5dEVhakNZTC0wRURlQ3JrUjlIdXh4eE0zbXJGSzBzb0JEdW00NkcyQ0V0QUlrZnpwYVY1NG1rT1ZESW1WM1dKTzU3d21za0w1RzlwVXZGTkpXa1k5bkswdUU?oc=5",
+      "title": "Dan Ives Says Lutnick Hearing Could Shape Jensen Huang’s Future As Nvidia CEO Through 2028 — Megaspeed Timeline Key - Stocktwits",
+      "editorial_approval": false
+    },
+    {
+      "index": 608,
+      "id": "79498eeb3b8c8fab0901ed9755fab174c03f92400c9600a04eb843e357a936b0",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGNZZjdiSUM5RE40azVfbXkyXzBWS0NURUJHUUViekx0Z0FKYXZaVU5Va3JaTlg0UUlCTG1GZko0d211dHA4cVMzSUw2b2x0dG9aQkpXNE1weUFkWU5DUWJ3LTlTX2l2MWNLa2NfWGJDa2NPUEt2cHR2WVJ3c1pJTHpTVXptenhXYktYZHBwaFh3N1VNdThEUlZ30gGfAUFVX3lxTE52bXFqLV9UWlpYcHp3ZFg1bkNnRmlTLWFRSktUZXdZLVBoX0xJUFRMZXVZUTZlSzI2alFNUkVVTWhGOWV5RkhkWWx1SEJWcVE1MVkzeEFOTFZ2VTk1Q1NkSzlobEJfQkFiVjRqQTgtTzhZM1dBQUxVUTdwR0RCQVRZcmxXLXY0YzVWYS1yRUNMWU9TQi1VcXduWnRWWE15TQ?oc=5",
+      "title": "Blanche won’t back Lutnick’s claim Alice Huang will be indicted in Nvidia investigation - NewsNation",
+      "editorial_approval": false
+    },
+    {
+      "index": 609,
+      "id": "87a9101be18657619bb3e7d02e9ee5a890044b43d3f7197db5e39d20b9567a94",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHI3NTVOT3JWQlVCYUJWT3ZZZUZTZjRvMEdmRENIS2RzQUI2aW1xbHlBX0pWVWI5ME04Q3ZZc0VYZHVYNG01WGVRaTk4bnpzcS1NWDBtTFdKaGxlMUkzeTlTOGVHWjloNUpqUEo3cnE5cTl5em5fWWpweEZvZjJtem8wWUNQX2t0UlE?oc=5",
+      "title": "Jensen Huang's admission deepens probes into Nvidia and Megaspeed - qz.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 610,
+      "id": "b7fd106b3df8a1c71e191a999f71eed9c0ed1915e1f487a329ceae3bcf4914c9",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlNVRHFyYTFtZTE3UE11RUhIN0xlamlvWjRHRTlpdDl5SHM2N0V2ZkJ5R243cUluOGxlVVpSbTYzYW4yYjI5THV1ZjdYSVJmbWtqNWxWNWlJMXBhRW1ZVk1taTVtMUNneWdEVXp0Q3JrYS1hUmJndGNRWnRzeFRCTjAzdWM?oc=5",
+      "title": "Jensen Huang's affairs led to House and New York investigations - qz.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 611,
+      "id": "bf382c80b92e50b566a97e63adb55f187c7a594ced1bc0670ec18f26faeb6da6",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnZGT1NWZ1ZTdE1PbHpNSXRsLWRnbjZvMURocXFQQ3V6N3Awc1BPVnBKVWlRd3pHNmNic05uX20xZmdUUXVQU1JTNmREOEJpakI2ZzZEdEthVjVSMFJoN1JndG5yNENBT3J5blVyYkVCZXRZYlYwb0pCdjVkRmdjcS1uV2hhdExrSlU3bU1zTjJVUQ?oc=5",
+      "title": "Ranking Member Maxine Waters Demands SEC Probe into Trump’s Role in NVIDIA CEO’s Reinstatement, Board Governance Failures, and Potential Securities Law Violations, Including Inside",
+      "editorial_approval": false
+    },
+    {
+      "index": 612,
+      "id": "d5fee9551c268aedab1a4f358370749511ce8efae95cc8cacf8ab1cfb4d18925",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmxQSEczVks5REJ4S25RRGMzX2pITHZPQ0hPb2xpUzI0Y0p1bl9Rb1BFV3poUDFnZXMwNm5TT2RydUd5ZVBRYTJZZjVvMVZ6eWphZmJxX1NHU3BjVEdqSXA3Uk5BUWMxeF9yYUl0dk14S1pzUFVPSTdvczFyUk9XN3ZmdGgtU3J2UTNqeXcySGliZ3JNN1I2UndESzQtY2ZvWm15emxfUXlLaVZNNE5kTWZUSU9LWTNkbS0zQkQycGg?oc=5",
+      "title": "Why Is the US Congress Investigating Nvidia CEO Jensen Huang’s Personal Relationships? - Open Magazine",
+      "editorial_approval": false
+    },
+    {
+      "index": 613,
+      "id": "17edb1704cd456f42050d1f59146c7304ad82c46552380ae45e8878e73e37310",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlVHRmlCMHRkME5VNk1FS1Q2UGNnbHhINGhKRzd5LXp2WFNQM1E5UDZrNFQwQ0JGMmFybktsZXAzQndnd21QdXVKQ056OV9JY1RaUFdWajNtbnZvRTFYX3RPbkJCX3JUdkNkMFpsaHJBOHRQSmJtckw1dktDcDEtZ1pR0gGHAUFVX3lxTE53LVc1Q0prUF94Z3hlVUNyV1E3ajhSdExYRnZhT2p6XzRRMlgyN3oyRElIYmtOQjRCeE9OZndFZ0RwY0pQZmVwSHNha1dxSzMyaWVLWjZwT3pQMjV5R1QwYloweTQwU0h1T2Y0YXROcG9DUm9yakhEMDhsY1NmSVo1Z0pNWXJWNA?oc=5",
+      "title": "Lutnick open to DOJ investigation of Nvidia CEO - NewsNation",
       "editorial_approval": false
     }
   ]
