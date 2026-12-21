@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counts": {
-    "metric_hold": 390,
+    "metric_hold": 392,
     "primary_review": 19,
     "known_link": 2,
-    "discovery_only": 190,
+    "discovery_only": 214,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6137,6 +6137,266 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlVHRmlCMHRkME5VNk1FS1Q2UGNnbHhINGhKRzd5LXp2WFNQM1E5UDZrNFQwQ0JGMmFybktsZXAzQndnd21QdXVKQ056OV9JY1RaUFdWajNtbnZvRTFYX3RPbkJCX3JUdkNkMFpsaHJBOHRQSmJtckw1dktDcDEtZ1pR0gGHAUFVX3lxTE53LVc1Q0prUF94Z3hlVUNyV1E3ajhSdExYRnZhT2p6XzRRMlgyN3oyRElIYmtOQjRCeE9OZndFZ0RwY0pQZmVwSHNha1dxSzMyaWVLWjZwT3pQMjV5R1QwYloweTQwU0h1T2Y0YXROcG9DUm9yakhEMDhsY1NmSVo1Z0pNWXJWNA?oc=5",
       "title": "Lutnick open to DOJ investigation of Nvidia CEO - NewsNation",
+      "editorial_approval": false
+    },
+    {
+      "index": 614,
+      "id": "3d39198666582c06587a393a11ae9b63e2153ba0f98ecc16febc66cddafb1c7a",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://news.ycombinator.com/item?id=50459703",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 615,
+      "id": "59144e522f2315a0ab654fbbde138c1e46e74d1f971a5925ca2a3c56720a4143",
+      "decision": "metric_hold",
+      "rule": "CAND005",
+      "action": "对象初检相符；异常值、原响应及真实采集时间仍须复核。",
+      "url": "https://news.ycombinator.com/item?id=50418016",
+      "title": null,
+      "editorial_approval": false
+    },
+    {
+      "index": 616,
+      "id": "36b41f2cc5ad68c259037ef315cbcc27e04021748abcbe591973a6a9c3109944",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5",
+      "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang - NBC News",
+      "editorial_approval": false
+    },
+    {
+      "index": 617,
+      "id": "ea147bc7a4a25801eda4ec8a38ae34cd799c5d162a467bf45434efe6232f7104",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxQzBodVota0x2RDk4SXR5LWUxaUJsZGtaVGZiclJRc29nR1M4cGM1aE9jd1ZwQTBhNkxsY2FZNUNkQVd3UExfcjZyXy1fWXU4UlRTWk55c0M0a1ZTN2lMbUdXdVlJM3BFTlVjd282eTA?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - The Press Democrat",
+      "editorial_approval": false
+    },
+    {
+      "index": 618,
+      "id": "1eb5acbf45ba5bc5f92cb7cfa73503b74ed5d55b7f7d4c10fe0a4079b9ee0acf",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "editorial_approval": false
+    },
+    {
+      "index": 619,
+      "id": "975673563297c68e4aa533a2ad9c79b1f82b5693f64a48d3287af32779a5286a",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMUl4S1JOTkY5ZEFMeDllUjNtNjI1b0g1VzM2VjlpYUU4eVo5TXFfZkFNV1ItM3hQTS02eV9JWk9kcUctYU9ha1NGc09ndTdXRWFKUkVPTEhiR0tiaHlBU043MkYzU3pWZ2kzOUdENS1CNE14Wk5ud1laN3BaZEpRRFlhaU9wS3NnZUQwSmF2U2xmZmM5VkxWaW0yeUNpOENScFl1bWQyaHlQZXkxamVscUVJb05lcEVydlFoNG0ybFIzRkNfLTFpbWhyaUlBS1JDdTJycjRrd09uNU1UbHpRNzJZT0xVQXhoQkZmblBia01IYjk5bmMzV0VuZFRKZTRWMHV6aWNJUTRRanAxZUNhS2lxdVY?oc=5",
+      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned — letter suggests board planned to reinstate Huang even after publicly saying otherwise - ",
+      "editorial_approval": false
+    },
+    {
+      "index": 620,
+      "id": "705d2c600fd7163972f982f9145ddb6b3f72cd045d3706cfc9c21e65816d3e50",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUVZJY2p2UHBYTHVhUVA0LWx3SXVSTGlHTmVld1VOY0E5YkFhZ2Z3bERsNDBsY0tuZFdkb2dNVHAwMGJST2gxTFRvMm4xZW8zMHdQS3FKRXFtNVQyN09KblNQbHAtT3NaUGZPRXpmLWxHWWdmWHV3?oc=5",
+      "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO - CNN",
+      "editorial_approval": false
+    },
+    {
+      "index": 621,
+      "id": "a8ec1003eff90f56270f77e91b7c5f75256b468672567fae05a22912ec3962c7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBseEJKQ1FWR1ZBQXVnc2NYZ3RtLURmUlJfS3RncGpxckFSMlNJZ3l1RW5Idmk3cHpYSjdXY1ZCdU16MHRzM1JjYWYwTjlqdUlCaDdZSzMtMV9XSnFETzdzMTVxYjAzWjg1eTlMMg?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - Boston Herald",
+      "editorial_approval": false
+    },
+    {
+      "index": 622,
+      "id": "b7ca84bea65f65cc820726935868e05ce2b000a51e6c804505a0d23675c2dcb6",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nd2FhellFbGk4R2dOYUQ2ZXZCY0hjRXFCUDRteWtOc2J4Q0szaUtYZDVQdU1YaFIzSVpQSGRHc0diRHZXc2RKdTFQTWluZ000ZGxrdkc2VFk?oc=5",
+      "title": "Nvidia board says US officials assured Jensen Huang posed no security risk before reinstatement - TRT World",
+      "editorial_approval": false
+    },
+    {
+      "index": 623,
+      "id": "693cff7c9687bac203f4b257c287446086f82f34e02a490a511fbfaf6d8d6b42",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY1dVaFZubkYwQ2JDRTBHNWc3YldOMjU4eWc3SFpxQUxHbm13eFRfODM4MzNTWFd1U21qUFQxbERkaVp5QXRYS1hqQy1JSzBiQ1ExaXVkTjR0LUhwT19Sd3pPMzJlYWhnNmFmbHlEWXhMdTZqMllBbzY2VWtzV3ViM2h4WlJNd1ZZakhnYVYwN1pvdGFkNS1YTWU3Y0p4aldfd0dlNkNUZElOTnhvcXlpcUc1eWdmNjJyc1Q1cGE0UFVyZFlYc2ZpNW5yZFVweTQtWEY2VVlqR0tKLV9aMy1BY9IB5gFBVV95cUxOdTJZdDJ0TmJWVWRUekROOWowYnhsdzVkT0xUeWo3OWFmTVlLTlMybVRGd3JQZHpkLUZXRlF2MXRYeHJnSkVCblpVcWpCb1VDQjVuUG5MOFJLRHIzdk11aklsY0xDU0tURW9kYjROZlRVNDliMUVocll4NEVYVi1DZkVXVlJvMmRyWmxPRGp1Zi02emhWLU40ZXU0RmR4dXFwdE1ER2d4ekpwdmQ3TG5YZ2o3X2NrRTRMOXkwaENtWDUyZXdzc0U2WGU1Qk1PRDMzakZuZmhFalJUU1pQTzFqYThhV21uZw?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - MyStateline",
+      "editorial_approval": false
+    },
+    {
+      "index": 624,
+      "id": "b26d970d9aec4cc61a30026588e40714457d766f97e207fdb11d77b329261087",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - AP News",
+      "editorial_approval": false
+    },
+    {
+      "index": 625,
+      "id": "8576ac3a0e2b16a731f3a8035cb91d283d701cefcbb212e57bf2389536738dfc",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNzRLVktpczdiQmlvdmMxYzh5aUNINE1WTVoyU0htMXQ4UXdVMUhwWk5DOFhNbU11MzZkWkFuRGxIdVNRTEx5R2FLWXk1dlhOSVFGZkVSc0htZUZPYjFINzFmV0JPdEUwamZOMUtsRl9wMUx2Nl9nN0IwdkxnOG8tX01pandVNVc3ejFTRkJ6ZGdsWnl3Y0M1eDVzYW1IY2JTMERiNWNvSkxMczBmUldwcy0xbXRheUZNNFJn?oc=5",
+      "title": "Nvidia’s board tells US Congress it had to reinstate Jensen Huang as CEO - The Business Times",
+      "editorial_approval": false
+    },
+    {
+      "index": 626,
+      "id": "ac8ece74c092d49cd4fa9eeec9c1d153efbb94317add1a9044ffaacd29d25c68",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjZrN2ZiZ25CV3BPRFBjVWo2MjJZYXVIa3VQOFJUekxJX2ZoVmJKYWhKc3Y0S1psQTlsQVRLcFRzOTZCVUFNWDE3SXZ6cGpKdWt5dmFuYzgwVEpWTHl2SFd5WlF1T1hGV19KWXg4eWJSUGJobGNGNExCdmV5WWlNbmZRaHFCVFZIYUZGSXktZ1VSYzJIeWFybGNDMV95d9IBowFBVV95cUxPUkU2Y2RRVE5COUJ3Wm5GX0ZxUm5nRFpsRUpoWXpQTEItbFRrdjhrMC1GQkpWNnlZM1U0RkduYU41SnFBVkE3SUFIUEZOb295clUxOEtkSjcxeHJzRWpKQl9xWWxSUHFDdjkwbzF1aTlpYndIYktJWjVBcktrNnp2TUhXXzE5YUpHcGVjQjVjemJQVFpPSGc0T2szQ1JBWXdLSVZj?oc=5",
+      "title": "New York AG Opens Investigation Into Nvidia’s Board, Jensen Huang - HuffPost",
+      "editorial_approval": false
+    },
+    {
+      "index": 627,
+      "id": "4f4b3b65bf61f05fb7d12d889fa8c3f877600c1baa551f9ba2478a69f20e71b1",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
+      "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement - MS NOW",
+      "editorial_approval": false
+    },
+    {
+      "index": 628,
+      "id": "3235c4aae62cc9da5c71ff8425a9e1a3fa551d86de52abdf8e998ce02f888798",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRXZPX3RjQmpTd3diMUIySFJlNlRBSGxqUURZY0VENGNJY2U2NXJPa0FkNndQZGVsaXRLRldCY0xaU3B4Mm5sdlhLQWZsYlhsWlo3bFpjMTRuVmVuTmtfU3haeENkRXV1dUR2Qm1aU0lFbm1zb3NOdF9seVdTaTkyY1lVWkdob09UVFBIN2FMb0tzOFNZVUtGS2tGQVJBcktjMUFTX0FCaG5kbFpyM0VfUE4wVk1vVnhrN2xPRnYyR29laUNPSlVWMWNwM2JYeFlqdmwxaWxZTFVuTXc1Rkh1YzFzeUJNQXA5ZUNibUwzZVpZOXltVlpmaUxJbUxCV24xU19WVHJ3?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - yoursun.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 629,
+      "id": "3c9bda7a99d38d2090640a6bad9a5fb8152d4acc69e357b52f98938e6d348ebc",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wZXpDMFo0MnhMTmZHeHZ5VFA2eTM0QTRHQ3BfYXBkMnFVdmJHQ296amc3djRPRkNudkhGdTBSYTJLVmRiY3N4b2Fac0xEUHVVWHkzLXczWEswRW1nYmgzeVhhY3FWUy1hZEdNcWE2bw?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - Times-Standard",
+      "editorial_approval": false
+    },
+    {
+      "index": 630,
+      "id": "fa6f4a05ff19613fa55437b7ad6ec672a2afdcde103674ad5d3675b69c148736",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPU1owb2ZjaWFNNHZNOUREUVRIRVNQTWlkaHdEaHBsWlBrWlNxMm9aMHYzdjhBSmJvU0hFSm9nY20tRzFxTzQ5RGNCaW1PSkhScm9jM2dPWTlFWFZHTGhMMlVPVlo2UEU4WGVHRDI2d3c4andsTFVYbWM5VG83dTNaektlbmpNa3lkX1l4QUxEVnA1aWpPUUZaM3BaTVpvVVRfQ3J5dFRjbW9kaGxueVA1NTduTDRFZGRJOUd0bUtNb0EwZ1N2VmF2S3E3YzhaUk94OVYwamJCUXZvZkY4SDQyMXhCWkNESWZBWFRKOVYwbjVuMi1nNkFLTzVNMElYZ0pUdXB4aXl6NnJocW9ibmJwdEp2czhNbFE?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - Clinton Herald",
+      "editorial_approval": false
+    },
+    {
+      "index": 631,
+      "id": "5e74cfde5eea78699f2508074a31fb82b1aaa7ba54253b09d3f19b51b3e00442",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmpmZnYzR0ljcmlGTHdOU2ExQ2E2bWhzTnZPbUYwWVdfenZEbU1nYXZNMlpZRTFfeEpVamdBWER0OEtVc2VqSXBocVhqVkd1REU0aG5nNGR3ZXRoT1RpM1FneG9IVl9LRWt2eW50b2ZKS2ZzMWNCeVB4eXplc09aeWx1RFNEVXRCNzVyYzZZNnlqWWxxSTNyUFFRbXpPTkY4ZlhBNklNTnluUmNGcWVMSG9tRDBkdw?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - www.kbsi23.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 632,
+      "id": "e845e3f5029f6e07a1dd67356adfd1ef53d33c10f174c74c3b5cdb5b0e2013e9",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vVVdxcFZxYlRfeV83MWdfTGZibXZXWUxxN0dBTlVmYnZ1Smt4UVdCZlFDSHBFV1hJVlNvdlhGNHlmcGdHOGtidG9GV2VaMURTQm5DNllIMFk4Z01uV2JaM1EwYk1INmRpcDI2MnhWREIwa2FmOVZKUFlxUFptbHM?oc=5",
+      "title": "Nvidia board tells Congress why it reinstated CEO Jensen Huang - qz.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 633,
+      "id": "1ad641cd989ea6cb2789380257437a966385e40a48401bbaa47e3fe72da341d8",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcWswNEptcEM1Si1hcEJoZ0sxN256WU52dFR3LTlaNjZUUWR0X0RmaW56TjdROGNBWHYyVGRKVFZhd1BrbHAzY2c3cFJtVFlieXNCSjFoZW45aXB5OUR6Rm5YdkVLakgxYlVJblh0bDBzR2t3MWFYUkQ5REhoSGo0Sjl1Z2d3aHFtZHlQN2s5TTlCYXpmb01PWUdGR241T05zdjF1UnNrZlhfVVloNjVXdWZsNFpSZzVGWUo4amVGY09Eb1VkY0JxZzN3cFN2bUotdGhSWXN5LUJFZnJWWkJoZFNZanlKR0IzS1F1cFlYTnBPM1laM19sMXp6eVYyeGlyN29YaDZuOWFDdHlZTVI1R0Z3?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - Ottumwa Courier",
+      "editorial_approval": false
+    },
+    {
+      "index": 634,
+      "id": "1186ddd0010d137b584394466d78d315e25daf3a06ca40e1f45aad502f316db8",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOa0FsbnhRdTJZRE9xTkZZWG5lOGFEdDdDTHNtNVhiQlBlcFpZaEY1V1dscXQybkhFQUhvWFFaWmhHVTZSdko5R0x6amFrbjMzSW1KWjZCNk9GRFRObWtsRVFjaU5fS0ZDc1ctenFlc3Y1dWUyVFo1SDlyTzVkeFN0Q3dGYl9IUjRYbkRoRDJUVFdzSlFoWS10UHcwbVNmVHpJVmJyb2ZSYW8wSXIwQ2RET2s2Tmltcnc3WlBjQXR0TkU3Qk1fMUhUeWluVHBZZWlvNHRkbk8temNsV1RvdzJMdHBSZlp6eTFnMmhjd3NLWHhTVUZPQ2ptSVZUbW44OWxPbE9DQzU2VUEyUjRZTGJiLUg4b25iLWZlVkVLQw?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - PinalCentral.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 635,
+      "id": "2ed6ec2ca41645fded5311ac90692da9912fa755d6c231501415ee454e5cc17b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZS1kRFhxWDVGZ0tpOE9qc2NvRVR5NTA4aU10YmU1UHpxTlJHVUIwWjVuZUI4cXJub29kakpjWHhJQjVfLTVJNUZsdV9PZnVBWlUydDI5SC1jWGlvT0FMcTlVc3RzbXh1Vkx0WXB1WGkxY0NKc1NNMUR3d0VVZ3FCalRIZC1SUU55MEdUc3FTUExiR21pYkdXNlZnTmZMdHl1OGxRQ2d30gGrAUFVX3lxTE1tTnFtWVBubG4tZGx4cUVZM0RGSFpFaFhBSVdmYzJhOWo4Q0FHTFoteTdwLS1kOWVEc3U3bnkwczEtbHRqdERraWxVZlBjSFhOSTR2MEVzdXZYTk8zbGtYeHBLX3FyclNleUtFQzYtRlVVUVpLVUNMWlhESDNyQW95LTNjZkhOLXBhY0RtU2VBOVpob3oxZVVtSmJtQmFWVlU3TVpxeXhnX1lVaw?oc=5",
+      "title": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned - ABC News - Breaking News, Latest News and Videos",
+      "editorial_approval": false
+    },
+    {
+      "index": 636,
+      "id": "408347ebcebec281378372cab0abca43bb9887f02621b53077aaa130d8091ecc",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSmdzaWpORUJmdmZNUFJZUnliY25vZFk0eHF5b3FaOFltb19LQk1PVFdkb0t1RWk4UERWV0NFWDRSMjlVaTc0OVRuVFJlYWViNlBBRy1ZUDliM3RaN2FobHdmUF9Jb0F4WnBFTFRnQTRJd2Y3MDZNQ25OdkFPaVhPNXRla1BFSlJIYlpReGNPVEpoMXhRejdmMEtiRks4clNZLWpQVFZha0RTZw?oc=5",
+      "title": "Lutnick suggests Jensen Huang should be investigated over alleged Nvidia chip smuggling - Washington Examiner",
+      "editorial_approval": false
+    },
+    {
+      "index": 637,
+      "id": "d8b2c7c3a67dac51c846424bdd99b2e3cc086d21e9177b25ddcb4b9bac6434f9",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXJieVFGQ1Vqb1BRWnRjdFlDUVRqai1kYTNuYVhrYXpfdnNhYl9vYm9TM1NVMG5qdXRNRERGQ0drdU91MWxBREVWQU9aUjZuSFFaVHhUSEhKcWhUbklxeEgtd3VRaTRnX0pXOVFFU2RVc3RGbGtxMnotU2hnaDNrU9IBhgFBVV95cUxQWTdLRVhxcEZrbmV4X1h2NllJWTBkTnlncE05OFAyaHNiMTNITlhhUXA3dXYtckViU0xfRVV1dlhhbk54eVpXbGEtd0dZUG5Ecl8yMkNMQXFJNzFjT1ZVV09wb1JvSnVwbHNrbEhFdUpra0FVdGJnMFhaa19nLWZiclpvTEI1Zw?oc=5",
+      "title": "Why is Commerce Secretary Lutnick involved in the Nvidia investigation? - NewsNation",
+      "editorial_approval": false
+    },
+    {
+      "index": 638,
+      "id": "3c00895655d981ce0d43e784284f3ae76d0716a6817c2a955afdec8dcacb2ac3",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOenQtNzU0UlBiTW9yNzNBTERLdVhROXhWdV9hT05VdUthV3R2UWdteTZTYTlRX0FlQnFkWHpRQzhndTFNUXRQZFQyME45UWdGUGVGNzNwT0N4dGVMaXlqcElENnFrb3BOa1hRQm5jb19UU1lLblRRRGNOcTgtaFNVelBDS0dfRGNTZUpWQldSemlEdWloSGMwYjMxVHlEZVRyeDB2ODV4d1lHRXRLV1o4M2tIQUhQTnd4U0t4VU5YbTYxei1fM0I4NWhqRTl2UWsxQkJUWmZncUZsbWVkMEhrMlJWSDBjSFZiOEFnS04xbHBQZjQ1NmhFV3N2TVRLVlJsU3ZieXhRa2EwU3hOMC1pVkRzdw?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - Henry Herald",
+      "editorial_approval": false
+    },
+    {
+      "index": 639,
+      "id": "40e17e76400a23a2512f10f9a649b80f0f1f980e3feb5444bdc0b23965cb63e0",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fQlBjYUM4ZUExT2FUdE4taDNXb0pRTVdYbDFPLVBLWWk0d1JnVURHT0tleXhfU3h5RG42aTRscU0tYTNKX1FZek52ZWRsdklDcG1Wb1hKNEJxY3RzLS1mVll2aFQxdko2MkEwYnhuRkg4bTJBb1R0Zm5lQUU?oc=5",
+      "title": "Vance aide said rehiring Huang did ‘not pose a national security risk’ - The Next Web",
       "editorial_approval": false
     }
   ]
