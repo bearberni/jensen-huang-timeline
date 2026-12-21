@@ -83,7 +83,9 @@ jobs:
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
       - name: Package the tested output
-        run: python scripts/package_site.py
+        run: |
+          python scripts/package_site.py
+          cp site-dist/release-manifest.json reports/release-manifest.json
       - name: Preserve validated workspace changes
         if: steps.mode.outputs.collect == 'true'
         run: |
@@ -117,7 +119,9 @@ jobs:
           test ! -f reports/quality.md || cat reports/quality.md >> "$GITHUB_STEP_SUMMARY"
           test ! -f reports/collection.md || cat reports/collection.md >> "$GITHUB_STEP_SUMMARY"
   publish:
-    if: github.ref == 'refs/heads/gh-pages' && github.event_name != 'pull_request' && (needs.check.outputs.collect != 'true' || needs.check.outputs.changed == 'true')
+    # A previous run can commit successfully and fail deployment. A later run
+    # must still deploy even if collection made no new changes.
+    if: github.ref == 'refs/heads/gh-pages' && github.event_name != 'pull_request'
     needs: check
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -157,6 +161,10 @@ jobs:
           git push origin HEAD:gh-pages
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify both public editions match the tested release
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 scripts/verify_release.py downloaded/release-manifest.json "$PAGE_URL"
   review:
     if: github.ref == 'refs/heads/gh-pages' && needs.check.outputs.collect == 'true'
     needs: check
