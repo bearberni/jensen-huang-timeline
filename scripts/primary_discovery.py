@@ -157,7 +157,7 @@ def discover_primary(collector, config, now, digest):
             if urlsplit(r.get('final_url',url)).netloc!=urlsplit(url).netloc:
                 raise ValueError('unexpected final host')
             if url==EDGAR:
-                anchor=datetime.fromisoformat(last['last_success']) if last.get('last_success') else datetime.now(timezone.utc)
+                anchor=datetime.fromisoformat(last['last_success']) if last.get('last_success') else datetime.fromisoformat(now())
                 found=filings(r['body'],(anchor-timedelta(days=14)).date())
                 edgar_ok=True
             elif url==ISSUER_RSS:
