@@ -1,1 +1,1117 @@
-[]
+[
+  {
+    "record": "event:F-018",
+    "sha256": "29d8ae7beaaea407c82c6958e7ad85bb920f59560c26e897593ece7b752b2253",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    ],
+    "rationale": "11月11日8-K Item 5.02明确任命Jones日期；11月12日附件确认首任头衔。"
+  },
+  {
+    "record": "event:F-016",
+    "sha256": "d327bdf95ca2ab765a3a564ffb30ed32fc0ef571c0d0f8773651da8c3461acb9",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    ],
+    "rationale": "11月11日8-K Item 5.02明确辞任即时生效；附件日期11月12日，区别生效和公告。"
+  },
+  {
+    "record": "event:F-017",
+    "sha256": "1214355ab3a82f483fbd3129d7dbc2c8ad1d0883651c8eabe67d7cdc4a9c7257",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    ],
+    "rationale": "同份8-K说明辞任后任命Kress、继续CFO，未单列任命时刻；不推断。"
+  },
+  {
+    "record": "event:edit142",
+    "sha256": "84fa7a02e69de12d662f8cf2748a890300dcd2431dd1cdf2154730eb11c10556",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://x.com/nvidianewsroom/status/2124865060397019480"
+    ],
+    "rationale": "11月22日8-K Item 5.02与11月23日新闻稿对照，生效与公告分开；调查继续是公司表态。"
+  },
+  {
+    "record": "event:F-128",
+    "sha256": "c7be4e83e6d80c6a42be9af511ced1d400aa7089d1412bf56176f8c0b268a5af",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+    ],
+    "rationale": "委员会当前页面列Dirksen 106、12月3日10时及黄仁勋；Warren同日质询证实作证。已撤去不一致的Hart 216说法。"
+  },
+  {
+    "record": "event:F-145",
+    "sha256": "d6d5127ca2f2f83c5692ab50c0882f1a52e1420353e836239d277059cbc64b88",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+    ],
+    "rationale": "外交委员会12月4日公告直接链接的删节逐字稿印刷页183第5–11行确认黄仁勋本人陈述；原PDF本次不可读，不能认定实际停供日。"
+  },
+  {
+    "record": "event:F-146",
+    "sha256": "9caf8838166cc02857142ca5019430ee79f05eee51c65162645cc069153cb297",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+    ],
+    "rationale": "Warren质询逐字稿开头问答（她问历史转运、黄称当时所知调查未表明Megaspeed转运）与听证日程一致；只确认证词。"
+  },
+  {
+    "record": "event:F-147",
+    "sha256": "8706dc1e9cb0faa982bf51eaca02c5b58f914ebaa554b0d23b0650ce8152ebda",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+    ],
+    "rationale": "12b-25第三部分明确延迟、内控重大缺陷、12月3日不再依赖相关控制结论；公司称历史财报无相关错报，台湾交付复核未定。"
+  },
+  {
+    "record": "event:F-148",
+    "sha256": "c8a8ef758db8263a8843e677770c5dca53392c090e83004b39ced7268c50dc77",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+    ],
+    "rationale": "外交委员会12月4日发布公告链接12月1日原始删节稿；目录页跳号，不将两委员会发布算作两份独立证据。"
+  },
+  {
+    "record": "event:F-149",
+    "sha256": "4ba553a8bd0a074a0d4a046f754f08680c52d4733972b2e4d532c8dcde9f934e",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    ],
+    "rationale": "书记官119632显示改期至12月10日14:00；主席12月4日公告确认预计作证。排期与后来举行分开。"
+  },
+  {
+    "record": "event:F-150",
+    "sha256": "82c56a9f0c822e3efaa070d1de86488cdd6fd78a9f63bcdc7293796b699c094a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23",
+      "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+    ],
+    "rationale": "Teter逐字稿印刷页23第17–24行：10月当天或次日通知黄，并不确定6月；DOJ/Commerce网页11月17日称2025年6月列no-sell。保留冲突。"
+  },
+  {
+    "record": "event:F-151",
+    "sha256": "86ae12a4aa1b4feadc004bc8dd3ce53730ce17d3a872eb5a0f1b20324ef25c4a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7",
+      "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf"
+    ],
+    "rationale": "Blumenthal签署信函第3–4页要求1月4日回复，附第7–10页两笔承诺日期及金额；公司回函不提供到账证明，不认定交换。"
+  },
+  {
+    "record": "event:F-154",
+    "sha256": "9492b3b76de85c1b0ea324b5e8a5ca28df00360bd86a91258eb19065e2bd429c",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    ],
+    "rationale": "12月7日8-K Item 5.02（12月9日提交）薪酬段、留任RSU表、Kress临时CEO薪酬段；1.89亿是未归属估值假设，不是现金罚款。"
+  },
+  {
+    "record": "event:F-155",
+    "sha256": "c90ac83bac8efac448b236952a907faa405317cde62b99b1f5bee18958aef8f1",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+    ],
+    "rationale": "12月8日SDNY公告、追加起诉书标题及被告列表支持三名被告和指控范围，明确无罪推定、NVIDIA及黄仁勋不在该起诉书被告名单。"
+  },
+  {
+    "record": "event:F-152",
+    "sha256": "64fd67b190fa2f55707656ca5585ecf4230db5d3fa3f2234502fd8307c5e7477",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+    ],
+    "rationale": "SEC收件索引确认美东16:41:29，10-Q Part I Item 4与Note 10支持控制结论、整改、台湾交付潜在损失未估；内控意见与财报意见区分。"
+  },
+  {
+    "record": "event:F-166",
+    "sha256": "73de530b92d51187624964e5a223b3e4d0ee9229b83f5da9618fceabc61dee6d",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    "rationale": "10-Q交易附注及MD&A分别说明Poolside非独占许可、雇用、66亿美元含40亿递延，Hugging Face 119亿现金及最多10亿留任股权，预计2027上半年待批准，非同一交易。"
+  },
+  {
+    "record": "event:F-153",
+    "sha256": "cefa2fd85b44fe058511dfb0e5dafea84b7ee0ea38a0c941757ac76a4143f828",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+    ],
+    "rationale": "Crawford 12月10日听证后声明确认实际作证、新信息及部分问题未答；未公开细节，不能认定调查结果。"
+  },
+  {
+    "record": "event:F-156",
+    "sha256": "2a74c54283d7cffee3a8dd1fd0014529f42b7cf135d6fd20769299f73b5cf080",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+    ],
+    "rationale": "Waters 12月11日致Atkins签署信函请求调查及12月23日答复；仅记录议员要求。"
+  },
+  {
+    "record": "event:F-157",
+    "sha256": "e3e882b04cf498dc1c0e2747f63fa40ba09809d3f024b4445f018153db448c93",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+    ],
+    "rationale": "Hawley 12月14日官网明确提出No AI Chips to China Act及目标；不是已通过或成法。"
+  },
+  {
+    "record": "event:F-158",
+    "sha256": "73449d6548e40b091ebf80ca453d791649e96067b7773dc13fd02d09ebb011a1",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
+    ],
+    "rationale": "Reuters 12月16日原稿援引知情人描述调查焦点；无纽约州总检察长官方公开公告，保持T3。"
+  },
+  {
+    "record": "event:F-159",
+    "sha256": "005ca81b75a5ae52e257df3a35bf0b7669e6549a108111d0d573f004c793192f",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/",
+      "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability"
+    ],
+    "rationale": "12月17日Warren逐字稿及Cramer办公室问答分别显示Lutnick否认阻挠、不同意Bessent及拟出台定位规则；证词不是独立认定。"
+  },
+  {
+    "record": "event:F-160",
+    "sha256": "a95f5847ffb8581d593d168477dea5ade2480a810b16e28dd6f6459045977c21",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+    ],
+    "rationale": "参院银行委员会12月17日联合公告列六位公开证人及六位董事访谈、潜在传票；尚不是出席。"
+  },
+  {
+    "record": "event:F-161",
+    "sha256": "2ec9036ac93ba5b6315f48421d94d9ed33ef1e62ff3fb11afd9d336cbf669fff",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
+    ],
+    "rationale": "12月17日情报委员会主席声明称报道语境不准确、拒谈具体内容；未公开原始情报，不推定报道所有细节真伪。"
+  },
+  {
+    "record": "event:F-162",
+    "sha256": "865da54f44ac517b1365cf49b59996e761506580ff1eef769d88ed79809810e2",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+    ],
+    "rationale": "Booker 12月17日签署信函、18日公布，转述16日律师回函及Bessent和Clayton沟通，列17个问题与1月3日限期；没有证明交换条件。"
+  },
+  {
+    "record": "event:F-163",
+    "sha256": "d995093f309e3c26328acf928c912ea8b31f525e0d6702c77877bd9d7cf4a7d3",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+    ],
+    "rationale": "12月20日Warren声明列出口管制组合三项措施，GovInfo S.6088参院通过文本；并非签署生效。"
+  },
+  {
+    "record": "event:F-164",
+    "sha256": "dcab93447fa717de6a54bf16f015ffc2b9d73e076cd9a1cc52bae1256d6bef65",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+      "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
+    ],
+    "rationale": "12月21日Banks及McCormick办公室公告表明众院通过并送签；截至核查查无总统签署公告。"
+  },
+  {
+    "record": "event:F-165",
+    "sha256": "fcb2ff321277258b36b80c55f49429aa9a7338d2c94428994538700d8f90a31c",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA"
+    ],
+    "rationale": "Investing历史行情12月21日141.44、12月18日141.22、12月15日119.22；141.44/239.24−1=-40.87945%；12月22日常规交易未闭市。"
+  },
+  {
+    "record": "source:S38",
+    "sha256": "e21d2bc954b5f28040a68e4a2319bd8698cfc744481d326d992544e405366bc4",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    ],
+    "rationale": "来源登记：当前日程：12月3日10:00（美东），Dirksen 106，列名证人黄仁勋；实际作证另见质询逐字稿。 对照对应记录：委员会当前页面列Dirksen 106、12月3日10时及黄仁勋；Warren同日质询证实作证。已撤去不一致的Hart 216说法。"
+  },
+  {
+    "record": "source:P-SEC-8K-1122",
+    "sha256": "9a8ff59e169c22d745f4e3c8dfefe6c7dc6d627808a8430233396bdd606ad82a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    ],
+    "rationale": "来源登记：董事会11月22日恢复职务并即时生效，11月23日对外宣布。 对照对应记录：11月22日8-K Item 5.02与11月23日新闻稿对照，生效与公告分开；调查继续是公司表态。"
+  },
+  {
+    "record": "source:P-HOUSE-HUANG-1201",
+    "sha256": "639edf880f3cde5e6ef5d25c1274d83fd6c58a65baf1fac38b383bc4b4766d15",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+    ],
+    "rationale": "来源登记：12月1日问答；引用回答不等于核实回答中的指控或判断。 对照对应记录：外交委员会12月4日公告直接链接的删节逐字稿印刷页183第5–11行确认黄仁勋本人陈述；原PDF本次不可读，不能认定实际停供日。；外交委员会12月4日发布公告链接12月1日原始删节稿；目录页跳号，不将两委员会发布算作两份独立证据。 本次PDF受限，直接使用委员会链接的公开版。"
+  },
+  {
+    "record": "source:P-HOUSE-RELEASE-1204",
+    "sha256": "9d75938f4adc5839fa2134b258d720bf34ddc8a6c27f08938538febbe18d623b",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+    ],
+    "rationale": "来源登记：公布的是12月1日访谈；与12月10日闭门听证是不同事件。 对照对应记录：外交委员会12月4日公告直接链接的删节逐字稿印刷页183第5–11行确认黄仁勋本人陈述；原PDF本次不可读，不能认定实际停供日。；外交委员会12月4日发布公告链接12月1日原始删节稿；目录页跳号，不将两委员会发布算作两份独立证据。"
+  },
+  {
+    "record": "source:P-SENATE-WARREN-1203",
+    "sha256": "2c4c2c22eaf7af141426b8ee3aee1b66d217c7bb4a622f64488aa8e07d9189c8",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+    ],
+    "rationale": "来源登记：直接记录质询和作答，不是委员会调查结论。 对照对应记录：委员会当前页面列Dirksen 106、12月3日10时及黄仁勋；Warren同日质询证实作证。已撤去不一致的Hart 216说法。；Warren质询逐字稿开头问答（她问历史转运、黄称当时所知调查未表明Megaspeed转运）与听证日程一致；只确认证词。"
+  },
+  {
+    "record": "source:P-SEC-NT-1204",
+    "sha256": "5d9d674ad8ef3f5dba0321d592a2357b3cd2f096c2b3e94f3c6ceb0a4cd3fea2",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    "rationale": "来源登记：延期通知及公司披露的内控重大缺陷；不是季度报告、财报重述或违规裁定。 对照对应记录：12b-25第三部分明确延迟、内控重大缺陷、12月3日不再依赖相关控制结论；公司称历史财报无相关错报，台湾交付复核未定。"
+  },
+  {
+    "record": "source:P-HOUSE-EVENT-119632",
+    "sha256": "8d3b58dd2822dfaf31077e33d4f7f19d7df5bc1af553b5c6e652faadc2ff989c",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+    ],
+    "rationale": "来源登记：确认改期和列名证人，不证明出席或听证已举行。 对照对应记录：书记官119632显示改期至12月10日14:00；主席12月4日公告确认预计作证。排期与后来举行分开。"
+  },
+  {
+    "record": "source:P-HOUSE-TETER-TI-1207",
+    "sha256": "ac09551f9367bd2d41a0c1207d7c5c08e2f604db19155e72aa0b92fe6cf795d8",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23"
+    ],
+    "rationale": "来源登记：核对Teter的答复，不证明实际停止供货的时间。 对照对应记录：Teter逐字稿印刷页23第17–24行：10月当天或次日通知黄，并不确定6月；DOJ/Commerce网页11月17日称2025年6月列no-sell。保留冲突。"
+  },
+  {
+    "record": "source:P-SEN-BLUMENTHAL-LETTER-1207",
+    "sha256": "0349cdbc7f8ac8ed9130fd9744978024e1149716076bf05a38b90164c11213b7",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3"
+    ],
+    "rationale": "来源登记：确认索取材料的范围与期限，不是传票或认定。 对照对应记录：Blumenthal签署信函第3–4页要求1月4日回复，附第7–10页两笔承诺日期及金额；公司回函不提供到账证明，不认定交换。"
+  },
+  {
+    "record": "source:P-SEN-BLUMENTHAL-PLEDGES-1207",
+    "sha256": "82c5e386c51fea05404491c9f07b1eb966e6f98e53fe975b1e0771c2f21e0642",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
+    ],
+    "rationale": "来源登记：确认两份承诺的金额、签注日期和匿名列名选项，不证明款项何时到账。 对照对应记录：Blumenthal签署信函第3–4页要求1月4日回复，附第7–10页两笔承诺日期及金额；公司回函不提供到账证明，不认定交换。"
+  },
+  {
+    "record": "source:P-HOUSE-INTEL-CHAIR-1204",
+    "sha256": "8f2f9a98881203e3b95fb2de4f5f256d8a645f4dda93648f137ff87ad5f24af5",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    ],
+    "rationale": "来源登记：确认主席宣布预定作证，不证明听证已举行或黄仁勋已出席。 对照对应记录：书记官119632显示改期至12月10日14:00；主席12月4日公告确认预计作证。排期与后来举行分开。"
+  },
+  {
+    "record": "source:P-SEC-10Q-1209",
+    "sha256": "233650193d278ce97d36c518f20bdfa88d124cb1aa030708b754431184915b34",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    "rationale": "来源登记：正式季报、公司披露的控制结论及未决复核；不是财报重述、违规裁定或调查终结。 对照对应记录：SEC收件索引确认美东16:41:29，10-Q Part I Item 4与Note 10支持控制结论、整改、台湾交付潜在损失未估；内控意见与财报意见区分。；10-Q交易附注及MD&A分别说明Poolside非独占许可、雇用、66亿美元含40亿递延，Hugging Face 119亿现金及最多10亿留任股权，预计2027上半年待批准，非同一交易。"
+  },
+  {
+    "record": "source:P-HOUSE-INTEL-CHAIR-1210",
+    "sha256": "c1449f2f03280fb6f0873fdd87ee7a0970ddae291aa2b4b38a5796ac0716983b",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+    ],
+    "rationale": "来源登记：确认12月10日实际作证及主席所述听证进展，不证明闭门证词的具体内容或最终调查结论。 对照对应记录：Crawford 12月10日听证后声明确认实际作证、新信息及部分问题未答；未公开细节，不能认定调查结果。"
+  },
+  {
+    "record": "source:P-SEC-8K-1207",
+    "sha256": "f901ecf38f64d5e6025f8f968e715a5bf0894898b741ac0ea3f9f9cd772948a8",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    ],
+    "rationale": "来源登记：公司披露的薪酬决议、辞任原因及未归属奖励估算；不是刑事裁定。 对照对应记录：12月7日8-K Item 5.02（12月9日提交）薪酬段、留任RSU表、Kress临时CEO薪酬段；1.89亿是未归属估值假设，不是现金罚款。"
+  },
+  {
+    "record": "source:P-DOJ-1208",
+    "sha256": "9c7412d2d7139ed38e706173ba5aa1a74d96a9e234610ffac357d11df72b2b7d",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    ],
+    "rationale": "来源登记：确认追加起诉的被告、日期与指控范围。 对照对应记录：12月8日SDNY公告、追加起诉书标题及被告列表支持三名被告和指控范围，明确无罪推定、NVIDIA及黄仁勋不在该起诉书被告名单。"
+  },
+  {
+    "record": "source:P-DOJ-1208-IND",
+    "sha256": "1884f58b7d3d9dd6ffd6700d27f211528a863950e989011aeb4b7635119c8835",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+    ],
+    "rationale": "来源登记：检方指控文本，不是定罪判决。 对照对应记录：12月8日SDNY公告、追加起诉书标题及被告列表支持三名被告和指控范围，明确无罪推定、NVIDIA及黄仁勋不在该起诉书被告名单。"
+  },
+  {
+    "record": "source:P-HOUSE-WATERS-1211",
+    "sha256": "c9a6a62866ba59b01b5fe84a14f7c3695c23f5306399bb31eb742d423283e9ca",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+    ],
+    "rationale": "来源登记：确认请求范围和回复期限。 对照对应记录：Waters 12月11日致Atkins签署信函请求调查及12月23日答复；仅记录议员要求。"
+  },
+  {
+    "record": "source:P-SEN-HAWLEY-1214",
+    "sha256": "cd7a7c122497002afa6cd7fa170fd85a202d0b9b9c41da7797c22ac90dedb67a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+    ],
+    "rationale": "来源登记：确认提案与议员公布的目标，不代表成法。 对照对应记录：Hawley 12月14日官网明确提出No AI Chips to China Act及目标；不是已通过或成法。"
+  },
+  {
+    "record": "source:M-REUTERS-NYAG-1216",
+    "sha256": "1e3858bedcd3f2ec0717043214e851717c18d35b5962d0e68c88f4970c1da5a9",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
+    ],
+    "rationale": "来源登记：匿名消息称存在州级调查；尚无公开官方材料。 对照对应记录：Reuters 12月16日原稿援引知情人描述调查焦点；无纽约州总检察长官方公开公告，保持T3。"
+  },
+  {
+    "record": "source:P-SEN-WARREN-LUTNICK-1217",
+    "sha256": "153a23b8bc970233800c7680a21e8b84d1e6eb79242e68761b3df6f41737ced9",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/"
+    ],
+    "rationale": "来源登记：参议员质询及部长回应。 对照对应记录：12月17日Warren逐字稿及Cramer办公室问答分别显示Lutnick否认阻挠、不同意Bessent及拟出台定位规则；证词不是独立认定。"
+  },
+  {
+    "record": "source:P-SEN-CRAMER-1217",
+    "sha256": "5f03fdc843745310fe671aa1730748e0006c2623075e04ee10871032da60ad61",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability"
+    ],
+    "rationale": "来源登记：部长否认阻挠调查及关于拟出台规则的表态。 对照对应记录：12月17日Warren逐字稿及Cramer办公室问答分别显示Lutnick否认阻挠、不同意Bessent及拟出台定位规则；证词不是独立认定。"
+  },
+  {
+    "record": "source:P-SEN-BANKING-INVITES-1217",
+    "sha256": "d0ef68e69e2f805f9f085482e89e515b87dce352f47610969be8762bb5309131",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+    ],
+    "rationale": "来源登记：确认邀请对象和可能采取的程序。 对照对应记录：参院银行委员会12月17日联合公告列六位公开证人及六位董事访谈、潜在传票；尚不是出席。"
+  },
+  {
+    "record": "source:P-HOUSE-INTEL-CHAIR-1217",
+    "sha256": "856222baa5f6d1619b5a299b5c80577019c9c44661880a6be2d22149fcb3db9e",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
+    ],
+    "rationale": "来源登记：确认主席对媒体报道语境的回应，不证明情报指控真伪。 对照对应记录：12月17日情报委员会主席声明称报道语境不准确、拒谈具体内容；未公开原始情报，不推定报道所有细节真伪。"
+  },
+  {
+    "record": "source:P-SEN-BOOKER-1218",
+    "sha256": "3ce3bd704f89cbe5bf2182efb634f294868461ae290031e8bc786e015f293094",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+    ],
+    "rationale": "来源登记：确认追问、律师回函所述沟通及期限。 对照对应记录：Booker 12月17日签署信函、18日公布，转述16日律师回函及Bessent和Clayton沟通，列17个问题与1月3日限期；没有证明交换条件。"
+  },
+  {
+    "record": "source:P-SEN-BOOKER-1217",
+    "sha256": "a8eb4c96947e09a8770a4ed75bdc3af0c59f7a81c2659a50a2c083ee6e509729",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+    ],
+    "rationale": "来源登记：确认议员提出的问题，不是行政调查发现。 对照对应记录：Booker 12月17日签署信函、18日公布，转述16日律师回函及Bessent和Clayton沟通，列17个问题与1月3日限期；没有证明交换条件。"
+  },
+  {
+    "record": "source:P-SEN-EXPORT-1220",
+    "sha256": "9dfa78604cdf2afae6a70ab5ce849eb04c924bc0c27381a04ce3a9db77d714aa",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    "rationale": "来源登记：确认参院通过与法案组合。 对照对应记录：12月20日Warren声明列出口管制组合三项措施，GovInfo S.6088参院通过文本；并非签署生效。"
+  },
+  {
+    "record": "source:P-GOVINFO-S6088",
+    "sha256": "10e355642319a6f2fd51746bee067fb1484632997ed6bdb510490da2fd3275dc",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+    ],
+    "rationale": "来源登记：参院通过文本，不是已生效公法。 对照对应记录：12月20日Warren声明列出口管制组合三项措施，GovInfo S.6088参院通过文本；并非签署生效。"
+  },
+  {
+    "record": "source:P-SEN-BANKS-1221",
+    "sha256": "45559836c8505887ea1ff4da8d3f10d993d4e7565de408d9fa0dd4145cf6b621",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/"
+    ],
+    "rationale": "来源登记：确认议员公开宣布众院通过并送签；不确认总统签署。 对照对应记录：12月21日Banks及McCormick办公室公告表明众院通过并送签；截至核查查无总统签署公告。"
+  },
+  {
+    "record": "source:P-SEN-MCCORMICK-1221",
+    "sha256": "9268aaa900f26b5fc5fb8cf0873b984071f4aff52220a22e409773ab1932a0b8",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
+    ],
+    "rationale": "来源登记：独立议员公告确认众院通过。 对照对应记录：12月21日Banks及McCormick办公室公告表明众院通过并送签；截至核查查无总统签署公告。"
+  },
+  {
+    "record": "source:M-PRICE-1221",
+    "sha256": "821967827bcfd684306fc0ea357f371e56777cb5ad385b8635e837af9932b5ab",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA"
+    ],
+    "rationale": "来源登记：12月21日常规交易收盘141.44美元；12月15日收盘119.22美元。12月22日收盘尚未出现。 对照对应记录：Investing历史行情12月21日141.44、12月18日141.22、12月15日119.22；141.44/239.24−1=-40.87945%；12月22日常规交易未闭市。"
+  },
+  {
+    "record": "document:5",
+    "sha256": "d816b485a87789c415e07c64567b5cfbcf01eea0e37a98d803b0d59ab39dfbc6",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+    ],
+    "rationale": "文档卡与时间线同一证据：11月11日8-K Item 5.02明确辞任即时生效；附件日期11月12日，区别生效和公告。"
+  },
+  {
+    "record": "document:12",
+    "sha256": "9c4797a0bf3acff100d866a823e28f0c69576b5c3abe44684629c4b3377a1874",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    ],
+    "rationale": "文档卡与时间线同一证据：委员会当前页面列Dirksen 106、12月3日10时及黄仁勋；Warren同日质询证实作证。已撤去不一致的Hart 216说法。"
+  },
+  {
+    "record": "document:15",
+    "sha256": "5e2d6a8f57e586bcc85f1ee59591017f7482ae28ad6015c59d3bbebeb248bc30",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    ],
+    "rationale": "文档卡与时间线同一证据：11月22日8-K Item 5.02与11月23日新闻稿对照，生效与公告分开；调查继续是公司表态。"
+  },
+  {
+    "record": "document:16",
+    "sha256": "a2872055d7017faf7d233d7154e1f647a04b33a9b94bc2e8466c8809d9e14c10",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+    ],
+    "rationale": "文档卡与时间线同一证据：外交委员会12月4日公告直接链接的删节逐字稿印刷页183第5–11行确认黄仁勋本人陈述；原PDF本次不可读，不能认定实际停供日。"
+  },
+  {
+    "record": "document:17",
+    "sha256": "420c5b8697a0e3d3dd8c67402143441d3a782c57adfecdb187b9b8a411391e72",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+    ],
+    "rationale": "文档卡与时间线同一证据：Warren质询逐字稿开头问答（她问历史转运、黄称当时所知调查未表明Megaspeed转运）与听证日程一致；只确认证词。"
+  },
+  {
+    "record": "document:18",
+    "sha256": "74cb63199846ec110f17903a1c1d30e27e45b3c71ac4d7909b4c9d0ced973b8a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    "rationale": "文档卡与时间线同一证据：12b-25第三部分明确延迟、内控重大缺陷、12月3日不再依赖相关控制结论；公司称历史财报无相关错报，台湾交付复核未定。"
+  },
+  {
+    "record": "document:19",
+    "sha256": "a8f168adff2b409c8beb77c418215c6280bf6b514377ef9d98f7bec5a045bf34",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    ],
+    "rationale": "文档卡与时间线同一证据：书记官119632显示改期至12月10日14:00；主席12月4日公告确认预计作证。排期与后来举行分开。"
+  },
+  {
+    "record": "document:20",
+    "sha256": "0fd31bc20ba19d30f7e43ad680b0e57407c8cdbdbd120f96ce8762af52dfd49a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23",
+      "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+    ],
+    "rationale": "文档卡与时间线同一证据：Teter逐字稿印刷页23第17–24行：10月当天或次日通知黄，并不确定6月；DOJ/Commerce网页11月17日称2025年6月列no-sell。保留冲突。"
+  },
+  {
+    "record": "document:21",
+    "sha256": "9811418e939797aa7eafa77f57dc18be689b3f76edb2584769dd27bb6844d86b",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7",
+      "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf"
+    ],
+    "rationale": "文档卡与时间线同一证据：Blumenthal签署信函第3–4页要求1月4日回复，附第7–10页两笔承诺日期及金额；公司回函不提供到账证明，不认定交换。"
+  },
+  {
+    "record": "document:22",
+    "sha256": "76388c303cadeaa799441b8b9346aed9078937c34fad9ea3e0d64506db5d5876",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+    ],
+    "rationale": "文档卡与时间线同一证据：SEC收件索引确认美东16:41:29，10-Q Part I Item 4与Note 10支持控制结论、整改、台湾交付潜在损失未估；内控意见与财报意见区分。"
+  },
+  {
+    "record": "document:23",
+    "sha256": "2247dfa4709729dbfa82770de64bc16df43a6dea229d04518f6f68e17d04cf91",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+    ],
+    "rationale": "文档卡与时间线同一证据：Crawford 12月10日听证后声明确认实际作证、新信息及部分问题未答；未公开细节，不能认定调查结果。"
+  },
+  {
+    "record": "document:24",
+    "sha256": "868c52bc1c69b11e2b0dc8fd3fe6635f127314c5d8af08bcd9a94dd497abcf32",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月7日8-K Item 5.02（12月9日提交）薪酬段、留任RSU表、Kress临时CEO薪酬段；1.89亿是未归属估值假设，不是现金罚款。"
+  },
+  {
+    "record": "document:25",
+    "sha256": "735477e6146ad604c1225af4281ffaae5556ce3c2e9d160a495732eef6957609",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月8日SDNY公告、追加起诉书标题及被告列表支持三名被告和指控范围，明确无罪推定、NVIDIA及黄仁勋不在该起诉书被告名单。"
+  },
+  {
+    "record": "document:26",
+    "sha256": "50b412b50cc2e4e2800879a73298c7762b3be27a232cfe34e3bf2728a440b4ba",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+    ],
+    "rationale": "文档卡与时间线同一证据：Waters 12月11日致Atkins签署信函请求调查及12月23日答复；仅记录议员要求。"
+  },
+  {
+    "record": "document:27",
+    "sha256": "c5cc96c4fd6f27e343c9500a81e5d6fa9c909b04b2663e5cd91fe157a5d0719a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+    ],
+    "rationale": "文档卡与时间线同一证据：Hawley 12月14日官网明确提出No AI Chips to China Act及目标；不是已通过或成法。"
+  },
+  {
+    "record": "document:28",
+    "sha256": "b800de63fc1bb95b339c1bf60a32d770bcd8f3f6264f977fabe230640fd3cb0a",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
+    ],
+    "rationale": "文档卡与时间线同一证据：Reuters 12月16日原稿援引知情人描述调查焦点；无纽约州总检察长官方公开公告，保持T3。"
+  },
+  {
+    "record": "document:29",
+    "sha256": "54d4df42aa82305423337fbfb948bc194e316edf2390cd91e9853ff99d568bd8",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/",
+      "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月17日Warren逐字稿及Cramer办公室问答分别显示Lutnick否认阻挠、不同意Bessent及拟出台定位规则；证词不是独立认定。"
+  },
+  {
+    "record": "document:30",
+    "sha256": "970b0cc80b884826d594fb613b2653b2ab3f302c1faccecdb026a65c4ef9b61d",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+    ],
+    "rationale": "文档卡与时间线同一证据：参院银行委员会12月17日联合公告列六位公开证人及六位董事访谈、潜在传票；尚不是出席。"
+  },
+  {
+    "record": "document:31",
+    "sha256": "b59515d208adab991a5501e510ba220e97e68ac3a1c121feb1650216b804aa31",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月17日情报委员会主席声明称报道语境不准确、拒谈具体内容；未公开原始情报，不推定报道所有细节真伪。"
+  },
+  {
+    "record": "document:32",
+    "sha256": "7b9b511e4361b792915c3b17f352dda1d132653200e9f0ca42a540f1fe7d6e09",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+    ],
+    "rationale": "文档卡与时间线同一证据：Booker 12月17日签署信函、18日公布，转述16日律师回函及Bessent和Clayton沟通，列17个问题与1月3日限期；没有证明交换条件。"
+  },
+  {
+    "record": "document:33",
+    "sha256": "16506af7dabc88f6b397ce06bd36674e2c7b35daae90d65ab9fb55196c4d002e",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月20日Warren声明列出口管制组合三项措施，GovInfo S.6088参院通过文本；并非签署生效。"
+  },
+  {
+    "record": "document:34",
+    "sha256": "c2f6dd8c66ca37286ff7ba3a7114592a2761f4f0132baab221e2af59faa8a36d",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+      "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
+    ],
+    "rationale": "文档卡与时间线同一证据：12月21日Banks及McCormick办公室公告表明众院通过并送签；截至核查查无总统签署公告。"
+  },
+  {
+    "record": "summary.json",
+    "sha256": "6cd7641d428778a3cba9c6ace0243a6f99ce747ad226feb832f04493312d3422",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted",
+      "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm",
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23",
+      "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7",
+      "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+      "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+      "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/",
+      "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability",
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/",
+      "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/",
+      "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf",
+      "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+      "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation",
+      "https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA"
+    ],
+    "rationale": "逐项对照本批事件原文及时间线：公司治理、内控、国会问询、出口管制、匿名报道和市场价格分列；12月17日及21日状态、12月23日/1月3日/1月4日截止日期与对应原文一致；Poolside与Hugging Face单列业务背景。"
+  },
+  {
+    "record": "relationships.json",
+    "sha256": "4b98b7f3280ad3b1c3d91f724af2b52ad64d085afe86657ee378cf95388095c6",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+      "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/",
+      "https://nvidianews.nvidia.com/multimedia/corporate/nvidia-logos"
+    ],
+    "rationale": "核对关系图变更四条：董事会恢复日期11月22日、Jones任命11月11日、Kress临时CEO日期仅公告、国会12月1/3/10实际作证及17日邀请；与上述8-K及委员会声明一致。保留其余关系和证据边界。"
+  },
+  {
+    "record": "visuals.json",
+    "sha256": "8b8d036de6c64afe19ac49815307bf4f98ded215545d5ae80e85865cda7c0f38",
+    "reviewed_by": "Barbo (OpenAI AI editorial reviewer)",
+    "reviewer_type": "ai",
+    "owner_authorization": "Repository owner expressly authorized AI self-review, approval and release in the private owner conversation on 2026-12-22 22:21 Asia/Shanghai (自己审核，自己通过). This is an AI editorial review, not human or independent GitHub approval.",
+    "reviewed_at": "2026-12-22T14:23:56.104241+00:00",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://x.com/nvidianewsroom/status/2124865060397019480",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted",
+      "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm",
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+      "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf#page=23",
+      "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=3",
+      "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7",
+      "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+      "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf",
+      "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+      "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/",
+      "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/",
+      "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability",
+      "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/",
+      "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/",
+      "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf",
+      "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+      "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation",
+      "https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA"
+    ],
+    "rationale": "核对三轨图公司治理、出口监管、情报说法的新增节点与已审时间线；议员要求、媒体匿名说法、法案送签和实际作证分别保留原定级；日期窗口扩展至12月22日。"
+  }
+]
