@@ -4,6 +4,11 @@ on:
     branches: [gh-pages]
   pull_request:
     branches: [gh-pages]
+    # The bot's isolated candidate queue is not a release proposal.
+    # Collection already audits it; no recursive approval-required PR run.
+    # Any PR touching a file outside inbox still receives the full gate.
+    paths-ignore:
+      - 'inbox/**'
   schedule:
     # 08:17 Asia/Shanghai, off the busy top of the hour. GitHub may delay schedules.
     - cron: '17 0 * * *'

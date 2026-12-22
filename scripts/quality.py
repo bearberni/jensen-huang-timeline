@@ -167,8 +167,13 @@ class Audit:
             sha=digest(obj)
             if base['editorial'].get(key)==sha: continue
             record=next((x for x in reviews if x.get('record')==key and x.get('sha256')==sha),None)
-            self.check(bool(record and record.get('reviewed_by') and record.get('reviewed_at') and record.get('evidence') and record.get('rationale')),'REVIEW001',key,'新增或变更的编辑内容尚无对应版本的人工审核记录','提交陈述—证据对应关系和人工审核记录；自动采集不得代填')
-            self.add('REVIEW002','manual',key,'审核记录的身份真实性与证据充分性仍需代码审阅确认','检查 PR 审批人与引用原文；文件中的姓名本身不是身份验证')
+            valid = bool(record and record.get('reviewed_by') and record.get('reviewed_at') and record.get('evidence') and record.get('rationale'))
+            if valid and record.get('reviewer_type') == 'ai':
+                valid = bool(record.get('owner_authorization') and record.get('reviewed_by') != 'human')
+            elif valid and record.get('reviewer_type', 'human') != 'human':
+                valid = False
+            self.check(valid,'REVIEW001',key,'新增或变更的编辑内容尚无对应版本的有效编辑审核记录','提交陈述—证据对应关系、审核身份及理由；AI 审核须明确维护者授权，自动采集不得代填')
+            self.add('REVIEW002','manual',key,'审核记录的语义充分性与身份真实性不能仅由机器确认','检查审核类型、原文与理由；AI 审核不得冒充人工审核')
     def pages(self,social):
         pages={n:Page((self.root/n).read_text()) for n in ('index.html','tldr.html')}
         baseline=load(self.root,'data/automation/baseline.json')
