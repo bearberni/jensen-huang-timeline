@@ -85,6 +85,10 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 
 `check` job 只有 `contents: read`；PR 代码不获得发布权限，不使用 `pull_request_target`。`publish` job 仅在默认 `gh-pages` 分支运行，使用 `contents: write` 提交已验证指标、`pages: write` 与 `id-token: write` 部署同一份 Pages artifact。`review` job 仅为审核分支写入候选并创建 PR，不批准或合并 PR。仓库须允许 Actions 创建 PR；否则 review job 明确失败，候选仍留在报告 artifact，安全指标可以独立发布。
 
+候选队列 PR 只含 `inbox/**`，由正式采集任务生成并初筛，不需要再启动发布质量检查。GitHub Actions 对 GITHUB_TOKEN 创建或更新的 PR 默认要求额外运行审批；针对仅有 inbox 变化的 PR 使用路径过滤，避免每日重复产生 Action required。凡涉及 `data/`、生成页面、代码、配置或其他非 inbox 文件的 PR，仍执行完整质量门禁；默认分支 push、定时采集和手动运行不受过滤影响。候选 PR 不用来发布，也不应通过合并来替代真实编辑审核。
+
+维护者提交编辑更新时，先在临时分支完成所有相关数据、审核账本、构建产物和测试，再创建 PR；若无法单次推送，先在尚未开 PR 的分支完整提交，核对最终提交后才开启 PR。不要把尚未完整审核的中间提交推至已开启的 PR。历史失败运行保留，不重新运行旧版本来制造绿灯。
+
 Pages 来源必须设为 **GitHub Actions**，关闭旧的“分支每次提交即发布”路径，否则旧路径可绕过质量门槛。生产运行串行，不取消正在发布的任务。提交前检查默认分支仍是被验证的版本；出现并发人工提交就停止，下一次运行重新检查，禁止自动重放未经验证的合并结果。
 
 Actions 自动提交使用 GITHUB_TOKEN 不会再次触发 push 工作流，因此同一工作流直接部署已经检查的 artifact。不会重新采集或重新构建。`site-dist/release-manifest.json` 保存所有发布文件的完整 SHA-256，便于与线上内容逐文件对比。发布任务还会读取线上清单，并逐一校验完整版、速读版与本次已测试产物的哈希；若连续不一致，Actions 显示失败而非假成功。审核队列、运行缓存和开发工具不会打包到网站。
