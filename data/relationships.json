@@ -353,9 +353,9 @@
       "short": "要求简报与证词",
       "title": "国会委员会要求材料、访谈及公开证词",
       "grade": "T1",
-      "date": "2026-11-18、11-23发布；12月安排",
-      "body": "众院不同委员会分别提出简报、访谈与听证要求；黄仁勋12月1日接受众院访谈、12月3日到参院公开作证。",
-      "boundary": "不同委员会、文件和日期分别记录。下次闭门听证的排期与实际出席分开；问询不是调查结论。",
+      "date": "2026-11-18起；12-01、12-03、12-10作证；12-17邀请更多证人",
+      "body": "众院不同委员会分别要求简报、访谈与听证；黄仁勋12月1日接受众院宣誓访谈，12月3日参院公开作证，12月10日出席众院情报委员会闭门听证。12月17日参院两党邀请更多NVIDIA董事及高管继续作证。",
+      "boundary": "已举行的访谈与听证和后续邀请分别记录；问询不是调查结论。",
       "sources": [
         {
           "label": "众院能源商务委员会：要求Nvidia及商务部提供简报",
@@ -380,13 +380,21 @@
         {
           "label": "众院书记官 · 闭门听证排期（119632）",
           "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+        },
+        {
+          "label": "众院情报委员会 · Crawford主席听证后声明",
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+        },
+        {
+          "label": "参院银行委员会 · 两党联合公告",
+          "url": "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
         }
       ],
       "subject": "congress",
       "object": "nvidia",
       "kind": "oversight",
       "action": "要求简报与证词",
-      "key_boundary": "访谈和参院听证已举行；另一场闭门听证仍是排期。"
+      "key_boundary": "12月10日闭门听证已举行；后续证人邀请不等于出席。"
     },
     {
       "id": "alice-intelligence",

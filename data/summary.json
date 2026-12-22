@@ -242,7 +242,7 @@
     {
       "date": "2026-12-01",
       "title": "黄仁勋接受众院两委员会访谈",
-      "body": "众院外交委员会和中国问题特设委员会访谈黄仁勋。逐字稿中，黄说他知道有关Megaspeed的芯片转运报道，并称团队在他获悉时已经调查。",
+      "body": "众院外交委员会和中国问题特设委员会于12月1日对黄仁勋进行宣誓访谈。黄仁勋称，他在某个时候获悉Megaspeed被停止供货，但不记得获悉日期或原因；总法律顾问后来要求他停止与Alice Huang联系，他称两件事相互独立。 见委员会链接的公开逐字稿印刷页183、第5–11行。这是黄仁勋本人的陈述，不证明实际停供日期、原因或两件事确实独立。",
       "links": [
         {
           "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
@@ -251,6 +251,10 @@
         {
           "label": "众院外交委员会 · 发布访谈逐字稿",
           "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "众院外交委员会链接的逐字稿（公开版）",
+          "url": "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
         }
       ]
     },
@@ -310,7 +314,7 @@
     {
       "date": "2026-12-07",
       "title": "众院公开NVIDIA总法律顾问Tim Teter宣誓访谈逐字稿",
-      "body": "众院两个委员会12月7日发布Teter于12月2日接受宣誓访谈的逐字稿。Teter称，他确定NVIDIA于2025年10月把Megaspeed列入封锁名单，并表示立即告诉了黄仁勋；对于是否已于同年6月列入，他表示不确定。",
+      "body": "众院两个委员会12月7日发布Teter于12月2日接受宣誓访谈的逐字稿。Teter称，他确定NVIDIA于2025年10月把Megaspeed列入封锁名单，并表示在当天或次日告诉了黄仁勋；对于是否已于同年6月列入，他表示不确定。",
       "links": [
         {
           "label": "众院两委员会 · Teter宣誓访谈逐字稿（第23–26页）",
