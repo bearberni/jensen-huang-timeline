@@ -1,11 +1,11 @@
 # 黄仁勋时间线 · 本批原文修订审核清单
 
-本清单基于 gh-pages ebe2436 与 PR #4 697dd1f 的本地合并预览，更新至北京时间 12 月 22 日晚上。仅列候选版本与证据定位，不代表人工审批。
+本清单基于 gh-pages ebe2436 与 PR #4 697dd1f 的本地合并预览，更新至北京时间 12 月 22 日晚上。2026-12-22 维护者明确授权AI自行审核及发布；以下为实际AI证据审核，非人工审批。
 
 - [SEC 8-K（2026-11-11）Item 5.02](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)：11 月 11 日接受辞任即时生效、任命 Jones；11 月 12 日提交及公告。Kress 在辞任后出任临时 CEO，文件未单列任命日期。
 - SEC 8-K（2026-11-22）Item 5.02：董事会恢复职务即时生效；次日公司公告；[黄仁勋 Form 3](https://www.sec.gov/Archives/edgar/data/1045810/000119764926000015/xslF345X06/wk-form3_1796262602.xml)也将 11 月 22 日列为事件日期。
-- 众院逐字稿（12 月 1 日问答，12 月 4 日公布的删节版）：印刷页 30、第 1–11 行；公开版页码有跳号。
-- 参院 12 月 3 日公开听证：最终日程 Hart 216；Warren 质询原文与预先提交的书面证词分别列示。
+- 众院逐字稿（12 月 1 日问答，12 月 4 日公布的删节版）：委员会官网链接公开版印刷页183、第5–11行；公开版页码有跳号。
+- 参院 12 月 3 日公开听证：本次可读日程 Dirksen 106；Warren 质询原文与预先提交的书面证词分别列示。
 - SEC NT 10-Q 第三部分：延迟、内控重大缺陷及不依赖原内控结论；不是重述或违规结论。
 - 众院书记官事件 119632：12 月 4 日改期，12 月 10 日 14:00 华盛顿；列名不等于出席。
 - 行情表 165.05 / 125.53 − 1 ≈ +31.48%，仅修正与同页历史日线矛盾的表格符号及比较值。
@@ -22,7 +22,7 @@
 
 ## 12月22日增量证据
 
-以下链接与记录均为待人工审核的候选；源文件核对不等同于由人审批。
+以下链路已进行AI证据审核；审核类型和版本见账本。
 
 - **event:F-154 NVIDIA调整黄仁勋及其他高管薪酬**：薪酬委员会12月7日决定将黄仁勋年基本薪金降至1美元（扣除员工福利缴款后）；至FY2028结束不参加现金奖励计划，2027年3月预计进行的FY2028年度高管薪酬流程中不获新股权奖励。 12月9日提交的8-K称，11月11日辞任源于违反公司行为准则和利益冲突政策；辞任时放弃全部未归属股权奖励，按当日收盘价及最高绩效假设估值约1.89亿美元，并非现金罚款。四名高管获各1,500万美元留任RSU目标值；Kress另获25万美元现金津贴及2,000万美元RSU目标值。 来源：[SEC · 8-K Item 5.02（12月9日提交）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
 - **event:F-155 纽约南区联邦检方公布Megaspeed相关追加起诉**：司法部公布针对Shuwei（Sam）Shao、Yih-Shyan（Wally）Liaw、Ruei-Tsang（Steven）Chang的追加起诉，指控他们合谋将集成NVIDIA技术的受出口管制服务器转运至中国，包括为Megaspeed及其客户采购。 起诉书中的陈述是检方指控，三名被告享有无罪推定；该文件没有起诉NVIDIA或黄仁勋。 来源：[纽约南区联邦检察官 · 12月8日公告](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)；[追加起诉书（PDF）](https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf)
@@ -38,19 +38,27 @@
 - **event:F-164 众院通过出口管制立法，待总统签署**：参议员Jim Banks办公室12月21日宣布众院通过包含Overwatch Act的出口管制立法并送总统签署；该法案拟强化先进AI芯片出口限制和许可审批。 截至北京时间12月22日晚核查，未找到总统签署公告；不能写作已经生效。 来源：[Banks · 众院通过及送签公告](https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/)；[McCormick · 众院通过出口管制立法公告](https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation)
 - **event:F-165 NVDA最新已完成交易日收盘141.44美元**：12月21日美股常规交易收盘141.44美元，较12月18日上涨0.16%，较10月6日比较基准239.24美元低40.88%。12月15日收盘119.22美元。 北京时间12月22日核查时，12月22日美股常规交易尚未收盘；不把盘前报价当收盘。行情变化不单独证明某事件对股价的影响。 来源：[Investing.com · NVDA历史收盘价](https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA)
 
-| 待审核记录 | 版本 SHA-256 |
+
+## 自审后的纠正
+
+- 12月3日委员会当前列 Dirksen 106，撤销未能重新核实的 Hart 216。
+- 12月1日访谈改引委员会直接链接公开版印刷页183第5–11行，原PDF本次访问受限；Teter通知改为当天或次日。
+- 关系图更新12月10日实际闭门作证及12月17日继续邀请证人。
+- 完整审核记录（审核者类型、授权、逐条依据与精确版本）：[editorial-reviews.json](data/automation/editorial-reviews.json)。
+
+| 已审核记录 | 对应 SHA-256 |
 |---|---|
 | `event:F-018` | `29d8ae7beaaea407c82c6958e7ad85bb920f59560c26e897593ece7b752b2253` |
 | `event:F-016` | `d327bdf95ca2ab765a3a564ffb30ed32fc0ef571c0d0f8773651da8c3461acb9` |
 | `event:F-017` | `1214355ab3a82f483fbd3129d7dbc2c8ad1d0883651c8eabe67d7cdc4a9c7257` |
 | `event:edit142` | `84fa7a02e69de12d662f8cf2748a890300dcd2431dd1cdf2154730eb11c10556` |
-| `event:F-128` | `108852d23acb2e5f374d035cad1c26852b83592f8599916469f58b3df21f66a4` |
-| `event:F-145` | `ca75172d5119239486b3d2b0e3efbdcf8bd1e94916c5328aa2a2d9fe1164f4b5` |
+| `event:F-128` | `c7be4e83e6d80c6a42be9af511ced1d400aa7089d1412bf56176f8c0b268a5af` |
+| `event:F-145` | `d6d5127ca2f2f83c5692ab50c0882f1a52e1420353e836239d277059cbc64b88` |
 | `event:F-146` | `9caf8838166cc02857142ca5019430ee79f05eee51c65162645cc069153cb297` |
 | `event:F-147` | `8706dc1e9cb0faa982bf51eaca02c5b58f914ebaa554b0d23b0650ce8152ebda` |
-| `event:F-148` | `ea707ff31a5263ebeb32d7d8481f1aa330a45756b0844ff31b069a48d37e4803` |
+| `event:F-148` | `c8a8ef758db8263a8843e677770c5dca53392c090e83004b39ced7268c50dc77` |
 | `event:F-149` | `4ba553a8bd0a074a0d4a046f754f08680c52d4733972b2e4d532c8dcde9f934e` |
-| `event:F-150` | `7f0386563ccdc37414845dc73b6e0daee25e2208ea61c68a974324ec71d65822` |
+| `event:F-150` | `82c56a9f0c822e3efaa070d1de86488cdd6fd78a9f63bcdc7293796b699c094a` |
 | `event:F-151` | `86ae12a4aa1b4feadc004bc8dd3ce53730ce17d3a872eb5a0f1b20324ef25c4a` |
 | `event:F-154` | `9492b3b76de85c1b0ea324b5e8a5ca28df00360bd86a91258eb19065e2bd429c` |
 | `event:F-155` | `c90ac83bac8efac448b236952a907faa405317cde62b99b1f5bee18958aef8f1` |
@@ -67,9 +75,9 @@
 | `event:F-163` | `d995093f309e3c26328acf928c912ea8b31f525e0d6702c77877bd9d7cf4a7d3` |
 | `event:F-164` | `dcab93447fa717de6a54bf16f015ffc2b9d73e076cd9a1cc52bae1256d6bef65` |
 | `event:F-165` | `fcb2ff321277258b36b80c55f49429aa9a7338d2c94428994538700d8f90a31c` |
-| `source:S38` | `284e05b9deab5fcb5283c13e15d609a1b61813bf9ea3924597a4ed027ce10d4d` |
+| `source:S38` | `e21d2bc954b5f28040a68e4a2319bd8698cfc744481d326d992544e405366bc4` |
 | `source:P-SEC-8K-1122` | `9a8ff59e169c22d745f4e3c8dfefe6c7dc6d627808a8430233396bdd606ad82a` |
-| `source:P-HOUSE-HUANG-1201` | `08f52d58175b603f89ed1f2b071dd8ec159e02422ade120042a3707e23ef0e04` |
+| `source:P-HOUSE-HUANG-1201` | `639edf880f3cde5e6ef5d25c1274d83fd6c58a65baf1fac38b383bc4b4766d15` |
 | `source:P-HOUSE-RELEASE-1204` | `9d75938f4adc5839fa2134b258d720bf34ddc8a6c27f08938538febbe18d623b` |
 | `source:P-SENATE-WARREN-1203` | `2c4c2c22eaf7af141426b8ee3aee1b66d217c7bb4a622f64488aa8e07d9189c8` |
 | `source:P-SEC-NT-1204` | `5d9d674ad8ef3f5dba0321d592a2357b3cd2f096c2b3e94f3c6ceb0a4cd3fea2` |
@@ -98,13 +106,13 @@
 | `source:P-SEN-MCCORMICK-1221` | `9268aaa900f26b5fc5fb8cf0873b984071f4aff52220a22e409773ab1932a0b8` |
 | `source:M-PRICE-1221` | `821967827bcfd684306fc0ea357f371e56777cb5ad385b8635e837af9932b5ab` |
 | `document:5` | `d816b485a87789c415e07c64567b5cfbcf01eea0e37a98d803b0d59ab39dfbc6` |
-| `document:12` | `0af3a7d2096adf656f7a59619cc603f4ea555c558dcd803251c4c6309e868c21` |
+| `document:12` | `9c4797a0bf3acff100d866a823e28f0c69576b5c3abe44684629c4b3377a1874` |
 | `document:15` | `5e2d6a8f57e586bcc85f1ee59591017f7482ae28ad6015c59d3bbebeb248bc30` |
-| `document:16` | `76b8e4c0185433e516b5882520d4dfe3f06cc08e6ac14ee850c84ffb99410023` |
+| `document:16` | `a2872055d7017faf7d233d7154e1f647a04b33a9b94bc2e8466c8809d9e14c10` |
 | `document:17` | `420c5b8697a0e3d3dd8c67402143441d3a782c57adfecdb187b9b8a411391e72` |
 | `document:18` | `74cb63199846ec110f17903a1c1d30e27e45b3c71ac4d7909b4c9d0ced973b8a` |
 | `document:19` | `a8f168adff2b409c8beb77c418215c6280bf6b514377ef9d98f7bec5a045bf34` |
-| `document:20` | `b09366ecd7297d17bcb75e73beabffcaa4fa426ca916f9fa57e83052743c7e56` |
+| `document:20` | `0fd31bc20ba19d30f7e43ad680b0e57407c8cdbdbd120f96ce8762af52dfd49a` |
 | `document:21` | `9811418e939797aa7eafa77f57dc18be689b3f76edb2584769dd27bb6844d86b` |
 | `document:22` | `76388c303cadeaa799441b8b9346aed9078937c34fad9ea3e0d64506db5d5876` |
 | `document:23` | `2247dfa4709729dbfa82770de64bc16df43a6dea229d04518f6f68e17d04cf91` |
@@ -119,6 +127,6 @@
 | `document:32` | `7b9b511e4361b792915c3b17f352dda1d132653200e9f0ca42a540f1fe7d6e09` |
 | `document:33` | `16506af7dabc88f6b397ce06bd36674e2c7b35daae90d65ab9fb55196c4d002e` |
 | `document:34` | `c2f6dd8c66ca37286ff7ba3a7114592a2761f4f0132baab221e2af59faa8a36d` |
-| `summary.json` | `b97c18814b37300b010b93714c9e47fb4573aaf34cbd53a70eb37fe11f6709c6` |
-| `relationships.json` | `56179546b28f03374112ee5f3f432da3b98d4f223c708c1dc34134a7f30220ef` |
+| `summary.json` | `6cd7641d428778a3cba9c6ace0243a6f99ce747ad226feb832f04493312d3422` |
+| `relationships.json` | `4b98b7f3280ad3b1c3d91f724af2b52ad64d085afe86657ee378cf95388095c6` |
 | `visuals.json` | `8b8d036de6c64afe19ac49815307bf4f98ded215545d5ae80e85865cda7c0f38` |

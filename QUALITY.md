@@ -33,7 +33,7 @@ python3 scripts/package_site.py
 | HISTORY002 | 已隔离的16条历史时间冲突 | warning，保留 T4 和未知时间可继续发布其他独立更新 |
 | RAW001–003 | 新响应缺失、哈希不符、对象/指标无法复算 | error，阻止发布 |
 | RAW004 | 已审核基线旧响应未随仓库提供 | warning，不能声称已复算；下一次有效采集保存响应 |
-| REVIEW001 | 编辑内容变更没有匹配版本的人工审核 | error，阻止发布 |
+| REVIEW001 | 编辑内容变更没有匹配版本的有效编辑审核 | error，阻止发布 |
 | REVIEW002 / HUMAN001 | 审核身份、语义、因果、充分性 | manual，不是机器核实通过 |
 | ANCHOR / HTML | 历史锚点、内链、ARIA、重复 ID | error，阻止发布 |
 | HASH / ASSET / BUILD / EDITION | 哈希、资源、确定性构建、生成页面与共享数据一致 | error，阻止发布 |
@@ -54,7 +54,7 @@ HTTP 200 仅表示取得响应。登录页、错误模板、重定向、正文�
 
 HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB响应上限及条件请求缓存。304 保留原响应实际采集时间。成功源采用7天重叠窗口，失败不前移进度；初次发现窗口14天。以规范URL、标题和摘录哈希去重。时间不明的新内容进入人工审核。
 
-指标下降、异常跃升、字段消失、对象/作者/发布时间不匹配、摘录变化会隔离到候选队列，保留正式记录的数值和原时间。普通有效变更将原始响应按 SHA-256 保存到 `data/automation/raw/`；修改前的数据文件保存到 `data/automation/snapshots/`。同一对象一次快照完整替换，避免拼接不同时间字段。没有数值变化时不刷新页面时间，也不产生指标提交。
+指标下降、异常跃升、字段消失、对象/作者/发布时间不匹配、摘录变化会隔离到候选队列，保留正式记录的数值和原时间。普通有效变更将原始响应按 SHA-256 保存到 `data/automation/raw/`；修改前的数据文件保存到 `data/automation/snapshots/`。同一对象一次快照完整替换，避免拼接不同时间字段。没有数值变化时不刷新页面时间，也不产生指标提交；发布任务仍部署检查过的产物，避免上次已提交、部署却失败后无法补发。
 
 ## 候选自动审核
 
@@ -67,7 +67,7 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 
 对已有队列可离线复现：`python3 scripts/audit_candidates.py candidates.json --output reports/candidate-audit`。
 
-## 人工审核
+## 编辑审核（维护者授权的 AI 自审或人工审查）
 
 每日的候选进入独立 `automation/review` 分支的 `inbox/candidates.json`，并创建/更新 PR。它们不参与页面构建；合并候选队列本身不会改写结论。该 PR 和安全指标更新独立，候选疑点不会拦截其他已通过检查的指标。
 
@@ -76,7 +76,7 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 1. 打开原始文件/原帖/原报道，核对准确对象、正文、日期、原始字段及转载关系。
 2. 对拟新增或改变的陈述记录原文支持范围、引用定位、证据等级及不支持的推断。按需修改共享 `data/content.json`、`summary.json`、`relationships.json`、`visuals.json`。
 3. 在 `data/automation/editorial-reviews.json` 增加 `record`、`sha256`、`reviewed_by`、`reviewed_at`、`evidence` 和 `rationale`。`record` 为 `event:F-...`、`source:S...`、`document:索引` 或文件名；`sha256` 使用 `scripts/quality.py` 的 `digest` 对完整对应记录计算。摘要、关系图和三轨图按整份文件记录审核。基线指纹只标识既有内容，不证明语义真伪。
-4. 审核姓名字段不构成身份认证；通过 GitHub PR 的真实人工 review 确认作者与证据，再运行全套检查、生成两版页面并合并。
+4. 维护者于 2026-12-22 明确授权由 AI 自行审核、通过及发布。授权的 AI 编辑审核须逐项核对原文、记录 `reviewer_type: ai`、`owner_authorization`、证据位置及具体理由；不得冒充人类审阅者或伪造 GitHub 人工 approval。没有实际可核证据的记录不得通过，自动采集任务仍不得写入审核账本。人工审核记录标为 `reviewer_type: human`（历史记录可省略）。审核姓名字段不构成身份认证。复核后仍须执行全套检查、生成两版并合并；不跳过 REVIEW001 或浏览器测试。
 5. 在候选记录中保留 ID，改 `status` 为 `reviewed` 或 `rejected`，附处理理由，避免反复创建同一候选。
 
 计数下降可能是真实的平台变化；核实后可以人工接受相应快照，不强行保持单调递增。历史阅读量只能在找回逐帖实际采集证据后专门修订；不能用当天时间填补。
@@ -87,7 +87,7 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 
 Pages 来源必须设为 **GitHub Actions**，关闭旧的“分支每次提交即发布”路径，否则旧路径可绕过质量门槛。生产运行串行，不取消正在发布的任务。提交前检查默认分支仍是被验证的版本；出现并发人工提交就停止，下一次运行重新检查，禁止自动重放未经验证的合并结果。
 
-Actions 自动提交使用 GITHUB_TOKEN 不会再次触发 push 工作流，因此同一工作流直接部署已经检查的 artifact。不会重新采集或重新构建。`site-dist/release-manifest.json` 保存所有发布文件的完整 SHA-256，便于与线上内容逐文件对比。审核队列、运行缓存和开发工具不会打包到网站。
+Actions 自动提交使用 GITHUB_TOKEN 不会再次触发 push 工作流，因此同一工作流直接部署已经检查的 artifact。不会重新采集或重新构建。`site-dist/release-manifest.json` 保存所有发布文件的完整 SHA-256，便于与线上内容逐文件对比。发布任务还会读取线上清单，并逐一校验完整版、速读版与本次已测试产物的哈希；若连续不一致，Actions 显示失败而非假成功。审核队列、运行缓存和开发工具不会打包到网站。
 
 ## 失败、通知与回滚
 
@@ -96,3 +96,9 @@ Actions 自动提交使用 GITHUB_TOKEN 不会再次触发 push 工作流，因�
 部署阶段若失败，已验证的指标提交可能已落在分支，而线上仍是旧版。修复部署配置后手动运行 `collect=false`，不要伪造上线成功。
 
 回滚：在仓库通过 `git revert <异常提交>` 恢复前一份数据与生成页面，再让同一质量工作流检查并发布。也可以暂时禁用定时任务，修复后手动运行。不得硬重置远程分支删除审核历史。首次迁移前的基线为 `160a6706668bd58d5bbc9c6b3b92bbdef936f3c8`；如完全撤回本系统，需要同时恢复原 Pages 分支发布设置。
+
+### 官方法定披露和国会文件
+
+候选补采包括 NVIDIA 的 EDGAR CIK 1045810（8-K、10-Q、10-K、延期通知及所列修订，按 accession 去重，另存 SEC 收件时间），众院外交/中国问题特设委员会和参院银行/财委的定向公告索引，以及众院书记官事件 119632。众院两个委员会联合公布的同一份 PDF 只排一条候选并保留发布入口；单独保留访谈、公布和另一场听证的日期。书记官首次读取产生当前排期候选；日期、状态、地点或列名证人变化再产生新候选，忽略导航。原文链接入队不代表读过或采纳其中说法。采集失败不推进对应记录，且不改变正式页面或人审要求。
+
+When the EDGAR submissions feed fails, NVIDIA's issuer-published SEC filings RSS supplies discovery candidates by issuer filing ID. The issuer date is not the SEC acceptance timestamp and the ID is not the accession number. If EDGAR later recovers, reviewers reconcile the official copies rather than assuming filings of the same form on the same date are identical.
