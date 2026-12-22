@@ -1,12 +1,12 @@
 {
   "eyebrow": "TL;DR",
   "title": "黄仁勋事件 · 速读",
-  "lead": "黄仁勋已复职并在国会作证。NVIDIA独立调查仍在进行，公司推迟提交季报并披露内控重大缺陷。贸易限制已有正式文件；情报指控仍无公开机构一致结论。",
+  "lead": "截至2026年12月22日（北京时间），黄仁勋已复职、薪酬调整并在国会作证；NVIDIA正式季报已提交，独立调查和内控整改继续。Megaspeed相关追加起诉、两院通过出口管制立法，另有更多董事会与监管问询。未见公开的情报调查最终结论。",
   "cards": [
     {
       "label": "公司治理",
-      "title": "复职已确认，独立调查继续",
-      "body": "SEC文件显示，董事会11月22日恢复黄仁勋总裁、CEO及董事职务并即时生效；公司11月23日对外宣布，并表示独立调查继续。",
+      "title": "复职后薪酬调整，独立调查继续",
+      "body": "SEC文件显示，董事会11月22日恢复黄仁勋总裁、CEO及董事职务并即时生效；公司11月23日对外宣布，并表示独立调查继续。 12月9日提交的8-K披露辞任原因及薪酬调整，黄仁勋基本年薪降至1美元；未归属股权奖励估值约1.89亿美元被放弃。",
       "grade": "T1",
       "links": [
         {
@@ -16,15 +16,27 @@
         {
           "label": "NVIDIA · 11月23日公告",
           "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        },
+        {
+          "label": "SEC · 8-K Item 5.02（12月9日提交）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
         }
       ]
     },
     {
       "label": "财务披露",
-      "title": "季报延迟，财务报告内控有重大缺陷",
-      "body": "NVIDIA于12月4日提交延迟通知，披露高管利益冲突申报、举报升级和内部信息传达方面的内控缺陷。公司称缺陷未造成已发布历史合并财报错报；该通知不是完整季报。公司不再依赖的PwC意见仅涉及财务报告内控，不是其对财务报表的审计意见。",
+      "title": "正式季报已提交，内控重大缺陷仍待整改",
+      "body": "NVIDIA于12月4日提交延迟通知，12月9日提交正式10-Q。公司表示截至10月25日披露控制无效，内控整改仍在进行；此前部分内控与披露控制结论不再可依赖。公司称未造成相关财务报表错报；PwC不再可依赖的意见仅指财务报告内控部分。",
       "grade": "T1",
       "links": [
+        {
+          "label": "SEC · 正式10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "SEC · 收件索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+        },
         {
           "label": "SEC · NVIDIA 延迟申报通知（NT 10-Q）",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
@@ -33,10 +45,14 @@
     },
     {
       "label": "国会问询",
-      "title": "众院公开两份宣誓访谈；参院追加捐款质询",
-      "body": "众院先后公开黄仁勋与Teter的访谈逐字稿。Teter说公司于2025年10月封锁Megaspeed，美司法部与商务部的声明则称同年6月列单；实际停供日期仍未确认。Blumenthal另要求NVIDIA于2027年1月4日前提交白宫宴会厅捐款等材料。附件显示承诺合计2,500万美元，不是到账证明。",
+      "title": "国会问询扩大，律师回应引发追问",
+      "body": "12月10日，众院情报委员会主席确认黄仁勋已在闭门听证作证；未公开具体证词或最终结论。众院此前公开两份宣誓访谈。Teter回忆2025年10月封锁Megaspeed，司法部与商务部声明称同年6月列单；实际停供日期未确认。Blumenthal要求NVIDIA于2027年1月4日前提交捐款等材料；2,500万美元承诺不等于到账。 12月17日商务部长接受质询，两党邀请NVIDIA董事及高管继续作证。Booker要求2027年1月3日前答复，Waters要求SEC在12月23日前回复。",
       "grade": "T1",
       "links": [
+        {
+          "label": "众院情报委员会 · 12月10日听证后声明",
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+        },
         {
           "label": "众院两委员会 · 黄仁勋访谈逐字稿（PDF）",
           "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf"
@@ -56,25 +72,57 @@
         {
           "label": "随函公布 · 两份捐款承诺书（第7–10页）",
           "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
+        },
+        {
+          "label": "参院银行委员会 · 两党联合公告",
+          "url": "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+        },
+        {
+          "label": "Booker · 12月18日发布公告",
+          "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+        },
+        {
+          "label": "Booker · 12月17日签署回函",
+          "url": "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+        },
+        {
+          "label": "Waters · 12月11日致SEC签署信函",
+          "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
         }
       ]
     },
     {
       "label": "出口管制",
-      "title": "Megaspeed实体列单已生效",
-      "body": "BIS将Megaspeed等七家实体列入实体清单：11月23日生效、25日刊登公报。相关EAR物项须申请许可，原则为推定拒绝；列单不等于刑事定罪。",
+      "title": "Megaspeed列单、追加起诉、出口法案送签",
+      "body": "BIS将Megaspeed等七家实体列入实体清单：11月23日生效、25日刊登公报。相关EAR物项须申请许可，原则为推定拒绝；列单不等于刑事定罪。 12月8日司法部公布追加起诉，NVIDIA与黄仁勋未在该起诉书中被起诉；12月20–21日两院通过出口管制立法，截至核查未确认签署。",
       "grade": "T1",
       "links": [
         {
           "label": "《联邦公报》· 最终规则2026-23999",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+        },
+        {
+          "label": "纽约南区联邦检察官 · 12月8日公告",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "label": "追加起诉书（PDF）",
+          "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+        },
+        {
+          "label": "Banks · 众院通过及送签公告",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/"
+        },
+        {
+          "label": "McCormick · 众院通过出口管制立法公告",
+          "url": "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
         }
       ]
     },
     {
       "label": "情报评估",
       "title": "匿名情报评估仍有分歧",
-      "body": "Reuters于11月26日援引匿名知情人士称，美方官员对情报的解释存在分歧。这是媒体对匿名评估的报道，尚无公开机构一致结论。",
+      "body": "Reuters于11月26日援引匿名知情人士称，美方官员对情报的解释存在分歧。这是媒体对匿名评估的报道，尚无公开机构一致结论。 12月17日Crawford批评闭门听证报道失去提问语境，未披露证词。",
       "grade": "T3",
       "links": [
         {
@@ -84,18 +132,34 @@
         {
           "label": "WSJ · 闭门简报相关报道",
           "url": "https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7"
+        },
+        {
+          "label": "众院情报委员会 · 12月17日主席声明",
+          "url": "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
         }
       ]
     },
     {
       "label": "市场价格",
-      "title": "11月25日收盘149.30美元",
-      "body": "NVDA较10月6日收盘239.24美元下跌37.59%。两端均为常规交易收盘价；价格变化不能单独证明某一事件对股价的影响。",
+      "title": "12月21日收盘141.44美元",
+      "body": "12月21日美股常规交易收盘141.44美元，较12月18日上涨0.16%，较10月6日比较基准239.24美元低40.88%。12月15日收盘119.22美元。 北京时间12月22日核查时，12月22日美股常规交易尚未收盘；不把盘前报价当收盘。行情变化不单独证明某事件对股价的影响。",
       "grade": "T2",
       "links": [
         {
-          "label": "Yahoo Finance · NVDA历史收盘价",
-          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+          "label": "Investing.com · NVDA历史收盘价",
+          "url": "https://www.investing.com/equities/nvidia-corp-historical-data?p=NVDA"
+        }
+      ]
+    },
+    {
+      "label": "公司业务（独立背景）",
+      "title": "Poolside许可与Hugging Face待交割收购",
+      "body": "NVIDIA披露：8月与Poolside签订非独占技术许可并雇用部分员工，总对价约66亿美元（约40亿美元延期支付）；9月签订收购Hugging Face协议，拟付约119亿美元现金（可调整），另有最高约10亿美元员工留任股权安排。 Hugging Face预计2027年上半年完成交割，仍待监管批准等条件；Poolside是许可及人才交易而非收购整家公司。此处为季报披露的业务背景，不是辞任、出口案、复职或监管调查结果。",
+      "grade": "T1",
+      "links": [
+        {
+          "label": "SEC · 正式10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
       ]
     }
@@ -280,30 +344,186 @@
           "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf"
         }
       ]
-    }
-  ],
-  "watchlist": [
+    },
     {
-      "title": "众院情报委员会闭门听证",
-      "body": "已改至12月10日14:00（华盛顿；北京时间12月11日03:00）；主席Crawford宣布黄仁勋预计作证。尚未举行，实际出席待核。",
+      "date": "2026-12-07",
+      "title": "NVIDIA调整黄仁勋及其他高管薪酬",
+      "body": "薪酬委员会12月7日决定将黄仁勋年基本薪金降至1美元（扣除员工福利缴款后）；至FY2028结束不参加现金奖励计划，2027年3月预计进行的FY2028年度高管薪酬流程中不获新股权奖励。 12月9日提交的8-K称，11月11日辞任源于违反公司行为准则和利益冲突政策；辞任时放弃全部未归属股权奖励，按当日收盘价及最高绩效假设估值约1.89亿美元，并非现金罚款。四名高管获各1,500万美元留任RSU目标值；Kress另获25万美元现金津贴及2,000万美元RSU目标值。",
       "links": [
         {
-          "label": "众院书记官 · 闭门听证排期（119632）",
-          "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
-        },
-        {
-          "label": "众院情报委员会 · 主席Crawford公告",
-          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+          "label": "SEC · 8-K Item 5.02（12月9日提交）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
         }
       ]
     },
     {
-      "title": "正式季报及内控整改",
-      "body": "NVIDIA表示拟在延长期内提交截至10月25日的10-Q。看正式季报如何披露内控整改和仍在复核事项。",
+      "date": "2026-12-08",
+      "title": "纽约南区联邦检方公布Megaspeed相关追加起诉",
+      "body": "司法部公布针对Shuwei（Sam）Shao、Yih-Shyan（Wally）Liaw、Ruei-Tsang（Steven）Chang的追加起诉，指控他们合谋将集成NVIDIA技术的受出口管制服务器转运至中国，包括为Megaspeed及其客户采购。 起诉书中的陈述是检方指控，三名被告享有无罪推定；该文件没有起诉NVIDIA或黄仁勋。",
       "links": [
         {
-          "label": "SEC · NVIDIA 延迟申报通知（NT 10-Q）",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+          "label": "纽约南区联邦检察官 · 12月8日公告",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "label": "追加起诉书（PDF）",
+          "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "NVIDIA提交正式季报，确认披露控制失效及持续整改",
+      "body": "SEC于12月9日16:41:29（美东时间，北京时间12月10日05:41:29）收件。NVIDIA称截至10月25日，披露控制及程序因内控重大缺陷而无效；管理层不再依赖此前若干内控与披露控制有效性的结论。",
+      "links": [
+        {
+          "label": "SEC · NVIDIA 正式 10-Q（Item 4、Note 10）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "SEC · 申报收件索引（0001045810-26-000101）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "黄仁勋出席众院情报委员会闭门听证",
+      "body": "众院情报委员会主席Rick Crawford当天发布声明，确认黄仁勋已在闭门听证中作证。他称委员会取得新信息，但部分问题未获黄仁勋回答。",
+      "links": [
+        {
+          "label": "众院情报委员会 · Crawford主席听证后声明",
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Waters致函SEC要求调查复职及证券披露",
+      "body": "众院金融服务委员会资深民主党成员Maxine Waters致信SEC主席Paul Atkins，要求核查黄仁勋复职过程、董事会治理、潜在证券法违规及内幕交易问题，并要求12月23日前回复。 这是议员的调查请求，并非SEC宣布新立案或证明违规。",
+      "links": [
+        {
+          "label": "Waters · 12月11日致SEC签署信函",
+          "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Reuters报道纽约州总检察长调查NVIDIA",
+      "body": "Reuters援引知情人士，报道纽约州总检察长办公室正在了解NVIDIA董事会对黄仁勋相关关系及与Megaspeed业务往来的知情情况。 纽约州总检察长办公室未找到公开立案公告；此处仅录原始媒体报道，不将匿名消息认定为执法机关确认或违法结论。",
+      "links": [
+        {
+          "label": "Reuters · 12月16日原始报道",
+          "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Lutnick出席参院出口管制听证并回应Megaspeed争议",
+      "body": "商务部长Howard Lutnick在参院银行委员会公开听证中否认阻挠调查、拖延将Megaspeed列单的说法，并对Bessent此前的公开说法提出异议。 Warren和Cramer公布的问答记录支持这些表态；不证明争议事实已得到独立调查认定。Lutnick称芯片位置验证规则即将出台，该说法也不是已发布规则。",
+      "links": [
+        {
+          "label": "参院银行委员会 · Warren与Lutnick问答",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-commerce-secretary-howard-lutnick/"
+        },
+        {
+          "label": "Cramer · 听证问答及视频",
+          "url": "https://www.cramer.senate.gov/news/press-releases/cramer-presses-commerce-secretary-lutnick-on-china-chip-diversion-export-control-enforcement-and-accountability"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "参院两党邀请NVIDIA董事、高管及BIS负责人继续作证",
+      "body": "参院银行委员会主席Tim Scott和资深成员Elizabeth Warren联合邀请NVIDIA总法律顾问Tim Teter、商务部Jeffrey Kessler、董事长Harvey Jones及三名出口控制监督委员会成员公开自愿作证，并要求另外六名NVIDIA董事接受逐字访谈。 委员会表示，如拒绝自愿出席，准备使用传票等工具；公告未确认各证人已出席、已发传票或最终听证日期。",
+      "links": [
+        {
+          "label": "参院银行委员会 · 两党联合公告",
+          "url": "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Crawford质疑闭门听证流出报道的语境",
+      "body": "众院情报委员会主席Crawford表示，媒体有关12月10日闭门听证的报道称述未准确反映提问和上下文，并批评未经授权披露。 主席拒绝公开听证内容；此声明既非公开证词全文，也未证实或逐项否认媒体转述中的具体指控。",
+      "links": [
+        {
+          "label": "众院情报委员会 · 12月17日主席声明",
+          "url": "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Booker公布对NVIDIA独立董事律师回函的追问",
+      "body": "Booker于12月17日致函并于18日公布：据其披露，独立董事律师12月16日回函确认董事会与财政部长Bessent及国家情报总监Clayton有沟通，但未回答特朗普本人如何介入复职。 Booker要求2027年1月3日前回答17个问题并安排简报，继续保存相关记录；该信息来自议员回函及所引律师答复，不能证明存在交换条件。",
+      "links": [
+        {
+          "label": "Booker · 12月18日发布公告",
+          "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+        },
+        {
+          "label": "Booker · 12月17日签署回函",
+          "url": "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "参院通过出口管制法案组合",
+      "body": "参院通过2026年出口管制现代化法案（S.6088）及相关条款，涉及AI OVERWATCH、Chip Security、MATCH等出口管制措施。 参院通过不是签署生效；具体实施须看最终文本与后续行政规则。",
+      "links": [
+        {
+          "label": "参院银行委员会 · 12月20日声明",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+        },
+        {
+          "label": "GovInfo · S.6088参院通过文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "众院通过出口管制立法，待总统签署",
+      "body": "参议员Jim Banks办公室12月21日宣布众院通过包含Overwatch Act的出口管制立法并送总统签署；该法案拟强化先进AI芯片出口限制和许可审批。 截至北京时间12月22日晚核查，未找到总统签署公告；不能写作已经生效。",
+      "links": [
+        {
+          "label": "Banks · 众院通过及送签公告",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/"
+        },
+        {
+          "label": "McCormick · 众院通过出口管制立法公告",
+          "url": "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "title": "众院情报委员会听证后续",
+      "body": "12月10日闭门听证实际出席已确认。关注委员会后续公开披露与处置；目前不能从主席声明推断具体证词。 12月17日Crawford对媒体报道语境提出异议。",
+      "links": [
+        {
+          "label": "Crawford主席 · 听证后声明",
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+        },
+        {
+          "label": "众院情报委员会 · 12月17日主席声明",
+          "url": "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/"
+        }
+      ]
+    },
+    {
+      "title": "内控整改及出口复核",
+      "body": "正式10-Q已于12月9日提交。关注整改有效性测试、独立调查和台湾部分受管制产品交付复核的后续披露。",
+      "links": [
+        {
+          "label": "SEC · 正式10-Q（Item 4、Note 10）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
       ]
     },
@@ -360,9 +580,51 @@
           "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-12-07_letter_from_senator_blumenthal_to_jensen_huang.pdf#page=7"
         }
       ]
+    },
+    {
+      "title": "12月23日 SEC 回应期限",
+      "body": "Waters要求SEC回应调查请求，等待公开回复。",
+      "links": [
+        {
+          "label": "Waters · 12月11日致SEC签署信函",
+          "url": "https://democrats-financialservices.house.gov/uploadedfiles/12.11.26_ltr_to_sec_re_nvidiaf.pdf"
+        }
+      ]
+    },
+    {
+      "title": "1月3日 Booker 回复期限",
+      "body": "等待NVIDIA答复17个问题及简报安排。",
+      "links": [
+        {
+          "label": "Booker · 12月18日发布公告",
+          "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+        },
+        {
+          "label": "Booker · 12月17日签署回函",
+          "url": "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+        }
+      ]
+    },
+    {
+      "title": "新增听证及出口法案签署",
+      "body": "核实受邀证人出席日期，以及S.6088签署和实施规则。",
+      "links": [
+        {
+          "label": "参院银行委员会 · 两党联合公告",
+          "url": "https://www.banking.senate.gov/newsroom/majority/senate-banking-committee-calls-next-set-of-witnesses-in-us-export-controls-oversight-hearing-series/"
+        },
+        {
+          "label": "Banks · 众院通过及送签公告",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/"
+        },
+        {
+          "label": "McCormick · 众院通过出口管制立法公告",
+          "url": "https://www.mccormick.senate.gov/news/press-releases/senator-mccormick-applauds-house-passage-of-bipartisan-export-control-legislation"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-22",
   "audit_update": {
     "date": "2026-11-27",
     "google_news_urls_replaced": 73,
