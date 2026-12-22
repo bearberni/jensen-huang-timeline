@@ -33,7 +33,7 @@ python3 scripts/package_site.py
 | HISTORY002 | 已隔离的16条历史时间冲突 | warning，保留 T4 和未知时间可继续发布其他独立更新 |
 | RAW001–003 | 新响应缺失、哈希不符、对象/指标无法复算 | error，阻止发布 |
 | RAW004 | 已审核基线旧响应未随仓库提供 | warning，不能声称已复算；下一次有效采集保存响应 |
-| REVIEW001 | 编辑内容变更没有匹配版本的人工审核 | error，阻止发布 |
+| REVIEW001 | 编辑内容变更没有匹配版本的有效编辑审核 | error，阻止发布 |
 | REVIEW002 / HUMAN001 | 审核身份、语义、因果、充分性 | manual，不是机器核实通过 |
 | ANCHOR / HTML | 历史锚点、内链、ARIA、重复 ID | error，阻止发布 |
 | HASH / ASSET / BUILD / EDITION | 哈希、资源、确定性构建、生成页面与共享数据一致 | error，阻止发布 |
@@ -67,7 +67,7 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 
 对已有队列可离线复现：`python3 scripts/audit_candidates.py candidates.json --output reports/candidate-audit`。
 
-## 人工审核
+## 编辑审核（维护者授权的 AI 自审或人工审查）
 
 每日的候选进入独立 `automation/review` 分支的 `inbox/candidates.json`，并创建/更新 PR。它们不参与页面构建；合并候选队列本身不会改写结论。该 PR 和安全指标更新独立，候选疑点不会拦截其他已通过检查的指标。
 
@@ -76,7 +76,7 @@ HTTP 请求使用15秒超时、最多3次重试、最多4个并发请求、8MB�
 1. 打开原始文件/原帖/原报道，核对准确对象、正文、日期、原始字段及转载关系。
 2. 对拟新增或改变的陈述记录原文支持范围、引用定位、证据等级及不支持的推断。按需修改共享 `data/content.json`、`summary.json`、`relationships.json`、`visuals.json`。
 3. 在 `data/automation/editorial-reviews.json` 增加 `record`、`sha256`、`reviewed_by`、`reviewed_at`、`evidence` 和 `rationale`。`record` 为 `event:F-...`、`source:S...`、`document:索引` 或文件名；`sha256` 使用 `scripts/quality.py` 的 `digest` 对完整对应记录计算。摘要、关系图和三轨图按整份文件记录审核。基线指纹只标识既有内容，不证明语义真伪。
-4. 审核姓名字段不构成身份认证；通过 GitHub PR 的真实人工 review 确认作者与证据，再运行全套检查、生成两版页面并合并。
+4. 维护者于 2026-12-22 明确授权由 AI 自行审核、通过及发布。授权的 AI 编辑审核须逐项核对原文、记录 `reviewer_type: ai`、`owner_authorization`、证据位置及具体理由；不得冒充人类审阅者或伪造 GitHub 人工 approval。没有实际可核证据的记录不得通过，自动采集任务仍不得写入审核账本。人工审核记录标为 `reviewer_type: human`（历史记录可省略）。审核姓名字段不构成身份认证。复核后仍须执行全套检查、生成两版并合并；不跳过 REVIEW001 或浏览器测试。
 5. 在候选记录中保留 ID，改 `status` 为 `reviewed` 或 `rejected`，附处理理由，避免反复创建同一候选。
 
 计数下降可能是真实的平台变化；核实后可以人工接受相应快照，不强行保持单调递增。历史阅读量只能在找回逐帖实际采集证据后专门修订；不能用当天时间填补。

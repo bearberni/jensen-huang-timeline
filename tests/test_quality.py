@@ -40,6 +40,22 @@ class GateTests(unittest.TestCase):
         d['summary.json']['lead']='调查已全面免责'
         a=Audit(); a.reviews(d); self.assertIn('REVIEW001',{f['rule'] for f in a.findings})
 
+
+    def test_ai_review_needs_explicit_owner_authorization_and_exact_version(self):
+        from unittest.mock import patch
+        d={n:load(ROOT,'data/'+n) for n in ['content.json','summary.json','relationships.json','visuals.json']}
+        base={'editorial': {k:digest(v) for k,v in __import__('quality').editorial(d).items()}}
+        d['summary.json']['lead']='test only'
+        review={'record':'summary.json','sha256':digest(d['summary.json']),'reviewed_by':'AI editor','reviewer_type':'ai','reviewed_at':'2026-12-22T14:00:00Z','evidence':['https://example.com/source'],'rationale':'test only'}
+        def check(records):
+            with patch('quality.load',side_effect=lambda root,path: base if path.endswith('baseline.json') else records):
+                a=Audit();a.reviews(d);return {f['rule'] for f in a.findings if f['severity']=='error'}
+        self.assertIn('REVIEW001',check([review]))
+        review['owner_authorization']='explicit owner instruction'
+        self.assertEqual(check([review]),set())
+        d['summary.json']['lead']='edited again'
+        self.assertIn('REVIEW001',check([review]))
+
 class CollectionTests(unittest.TestCase):
     def setUp(self):
         self.p=copy.deepcopy(load(ROOT,'data/social-engagement.json')['primary_records'][0])
