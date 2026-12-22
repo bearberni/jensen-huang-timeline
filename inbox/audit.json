@@ -4,7 +4,7 @@
     "metric_hold": 392,
     "primary_review": 19,
     "known_link": 2,
-    "discovery_only": 214,
+    "discovery_only": 219,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6397,6 +6397,56 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fQlBjYUM4ZUExT2FUdE4taDNXb0pRTVdYbDFPLVBLWWk0d1JnVURHT0tleXhfU3h5RG42aTRscU0tYTNKX1FZek52ZWRsdklDcG1Wb1hKNEJxY3RzLS1mVll2aFQxdko2MkEwYnhuRkg4bTJBb1R0Zm5lQUU?oc=5",
       "title": "Vance aide said rehiring Huang did ‘not pose a national security risk’ - The Next Web",
+      "editorial_approval": false
+    },
+    {
+      "index": 640,
+      "id": "64e05f6b773c875ebadc1cf875509edc4604c87f63ee5aff0bf7da5415f19492",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRV91dXhvUmxZV1VYdk1oOGVISXM1T1Nxalc0MFktNzNINzU3UXZRdXNNcGJlTV9kN2tVbEFMYm1vVUx5RGp5VlJmSTZtaXNOei1rNnNINC1CSWdaa0tkYUhDZDBVQU5QSlZ6djZ1NWZOTkEtVGhvUGl2RWRHV2s?oc=5",
+      "title": "Alice Huang's Megaspeed Nowhere To Be Found In Singapore Amid Nvidia Chip Smuggling Claims - TMZ",
+      "editorial_approval": false
+    },
+    {
+      "index": 641,
+      "id": "62230a3413565d1241a617563e4a8db74aaf5a7032c25d1ba8ee3573f8ca4c06",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHQzZGJJOE9yLXhoYXFFQXBRakkyMmdQWVNSWkdMY09oeERwYU9RUVhPX043TE15OC1oZ2NGT1JMazgtSzEyNHFBV1hJekVBaE5pN0xHOWltaTF0SkxwUWp5OWwtRWZ6cVllWVVZNDhjQUlPSFZPMS1MQkM1Rmd1djV4SjJBTHFnQ3phSm5PWm5QU0oyLTJlcEo3ejY2SXdpVkJMUVlmekpnM19VdnFMd2hPeElSamvSAbcBQVVfeXFMTnBTUkRQWjlJRjJGOXlubHlxUXNxeTFqQXZCb2haMS1LSHpjLTdwSkppeWRxaVJhSl8xcFVQWExOc2tuSXFrSVgtQ1VmUnNjUGxRZDRZTV9JbUp0NDJGMW9VNjhzN054ZzBqTVJJSUJrS0trbFBSWXRpRnpfVlhESGZmODhtV0VjdGo5MF9vbFN5LXlPZGdoSlNaR3NBMGdoTUhuVkFSQW03WEtRTk1iUzVrVTRYVmdv?oc=5",
+      "title": "Nvidia’s Jensen Huang stresses US national security in letter to staff - South China Morning Post",
+      "editorial_approval": false
+    },
+    {
+      "index": 642,
+      "id": "aec9a2ac5794f98645ac023f9a03d7f6d7ce2cc4eb3b8290a9154030b7693c0d",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDdRb3VpeHRpVEhfejRrRXRrSHFQZDFvejc4OVZSaklkNnNHbGlnZVFFV3FWbGx5RFpkVkdsaThMenZaR3ktbUpNSmw2eEg4ZzZIZV9wTjRFOUROMWFVQ0h0X1pjY1UwaGI2OVlCN1M0bUh4MWZuRmZ4SHBucWhzdnZlNjZUdzVJajVGS3hDSU1ka255OUNmZHpMZWJKbERtb2JmM2hLakJqNE1hTEp6Y1F6bkpEOXNfeGF4M0twS3VtOVV3TkpqUVhpYS1iRUk?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - The Independent",
+      "editorial_approval": false
+    },
+    {
+      "index": 643,
+      "id": "780ea5eef914c8bb5ce32e61e3f16c9206188775e84679571ca6fe85dbc72831",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYmNwVmdhTHJHMUhqanktdkI4S3l2djkzR1o5QmpTNG9HOUdHTWdNZzVDZVIyalBJcGVXS0dTbTlqWUtvTDEyLVl0dHM2ZjZFM29iVUtXSHRRUzd6RlpSenZGbnJlUjg0dmtsWng5VGZtZW5fOF9MdUhINm5RUkI0TUxCV3dlcGtLeDYxbDJZZjJENDVNZXl0UG4tUDdSQmRhQk1BVDZ0ei1BSUFHNlRiTTMwM3gxWkVyQWlHSDV1X1dNTnhLWEFkNElmSlZvTWVkXzZv?oc=5",
+      "title": "In a letter to Senator Cory Booker, Nvidia's board of directors explained its decision to reinstate Jensen Huang as chief executive, while detailing some interactions with Trump ad",
+      "editorial_approval": false
+    },
+    {
+      "index": 644,
+      "id": "81ac1213e7f3fd1ff2b8bea3a9ee178f63cd8a051584ffbb767bc5cec4afaf01",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTI1MmNJWU1JX1dpYkNqcTJvd2xXV0hnWnV0YTRHcGFPWlRZdm5DSHBRd0MxTDc3TEJFT1RiMGdBZkdaSHM5V29kcGppc2pTUk0xVXpIWnFhTkFBLWxRS3F6VjFNcmRrT0FWTjhQX2stMEw3LTJwWXV6SGlQVFhQbzZ5UXJGUGszMzd2cE1ENmQyODJpX1pQcHk5emZ0d3VaZ0U2NDJudzJtU2tQV3NaNTAxeW5sNGtCSDNOblJhdm9BbnVhSE1F?oc=5",
+      "title": "N.Y. Attorney General Letitia James investigating Nvidia, source says - NBC News",
       "editorial_approval": false
     }
   ]

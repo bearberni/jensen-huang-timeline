@@ -1,7 +1,7 @@
 {
   "sources": {
     "https://nvidianews.nvidia.com/releases.xml": {
-      "last_success": "2026-12-21T09:52:01.914866+00:00",
+      "last_success": "2026-12-22T06:38:58.196480+00:00",
       "seen": [
         "5f0877d84b1ef8e04a1bbc17a042cdb613449229bfaba293f59a0c3855ce642f",
         "ccdfdae010af241ad17e13d5515385dc0fbc115d87c008b728d2d3eccc8ecf39",
@@ -9,15 +9,15 @@
       ]
     },
     "https://www.justice.gov/news/rss?type=press_release": {
-      "last_success": "2026-12-21T09:52:01.967720+00:00",
+      "last_success": "2026-12-22T06:38:58.284925+00:00",
       "seen": []
     },
     "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Megaspeed&order=newest&per_page=50": {
-      "last_success": "2026-12-21T09:52:02.012159+00:00",
+      "last_success": "2026-12-22T06:38:58.382568+00:00",
       "seen": []
     },
     "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
-      "last_success": "2026-12-21T09:52:02.502155+00:00",
+      "last_success": "2026-12-22T06:38:59.057926+00:00",
       "seen": [
         "00797eddce864800653c34c9b1a296c68ce90679c821bb0021a071e15c1bd403",
         "037d38ca3d859217f0bbd9e55db34725d9a00af084270bf7578e5ba5967fcb1e",
@@ -44,6 +44,7 @@
         "1e2509ec1cbb700e7da68fccc46d30e14c01c6d54ad9d69c641e8138f4cf8e78",
         "1fffeba761a7a92caccf709b4c524c6eee6b4fe39d6f1dc0bbd81b7500e2fb37",
         "2138b3785afb0b695a80a46b2525d8f76293892e3523ce424f64c1e1ef5cc7dc",
+        "213c2b9dd3ba338c619efc37961c09a014b540d59c3078b551de6ea09a05f6fa",
         "2522563c30f6a5e2caad317872ba501390dca56edfa814e3d8e27d90300f5a1e",
         "265d9c3f2d96d165e27dc95e887053339e4316a6ced517b0cad6ca0c01659ae9",
         "26e83908d0e7127c1c6533ca833b1f68602c799219b5a459d46dbd103197aa38",
@@ -90,6 +91,7 @@
         "567421b7d10e0556542885f3701853c2c231003eb994cd39f159441a27313ee1",
         "580d55129262c538256cd48441b73fabb37242a2b441dfaa6c9b5443baa7f2e7",
         "59af95a381ab2caf12baec54f6aece3bb79bafe97fc7164de26743ea407b403c",
+        "5b8f49a19dacf83608f396bbf9d08571602ac573fa1c434380e2bfca9f8b6fb4",
         "5c4c50ac7d5e4238299ca49dd82beb5bc028eaf93fbce2366062c9dfbd1618bb",
         "5c9593f47762db45d8b2c4415f6b6bfadc6d1870661bcc39f0c933bad0d8f92f",
         "5d0f004b751e08a5f6760497caff8c13a4c32262ac33752e5fab185d86637cb8",
@@ -106,6 +108,7 @@
         "67f0a0cccf95323d791c8706d0eb304d687c162b1aa10ed17235579af1f32053",
         "69b4d499411777ecaa95615734a318c9e96d2b76dcd2b21201f1f05c9fee6d3c",
         "69c10f7f94ac24bff93f0dd9d6db203abb591f33a69e2872fb359bb0d685c056",
+        "6b622911f6183b1833cebdf93fa2c2a9a240bad617dc5b9f7f49d239aa977cf6",
         "6c6b143cb4d86e1b1b8b4c5b234a3d070b4bb82288e05f03393ebc237b860aa9",
         "6d413649c118f6a5ef26d3a210d49d5aaa7c612d525c337160d9b87ead44be68",
         "6d5a1e62363c8386062f34f16f6b7a24c8fe4e08b0c9f73789d9b9077d5db7d8",
@@ -160,9 +163,11 @@
         "a003eb56688607c126617c5a3007302898f7b07725fca6ca2ec6b2fc564ffa2f",
         "a048bf8dc8017d47d5a30224544c258ebdd26e7e7aeea5a46eb3b68f7f6fedca",
         "a102ad2664c505886a45439b226a60373420d1f746237cca78a6bd245a64a9d0",
+        "a2fd9c3afc2cc1a7dc20e97e1bdbc81316effc8c490b182db60011d2cd9be0ab",
         "a441215ae6099991828edc93400ef70574fe739d79b9bc19c4b7934314a2021e",
         "a45e32d2c5543929992120571bc28a83a5cd3b8ca0ab1effd0fd9c037e52469d",
         "a4dfd49ae12c0a309771e03d756b08ea799b415d51d4f393b1f2cb8ebb97ad0e",
+        "a563ab985326a91e11699eda3fdd8c31658dbeae4333d2e0a2989647e1942b7b",
         "a5b9a43dc18ad91dea4e59d29d977a75ac8472fbcb3d71ce946646f9e0399a5d",
         "a60f6b9f096c8ee1d52b2a8aee6469c23e7d8b9856a281dae72e69cdbad1148f",
         "a6e014759216b91e694c36626aadd2fae18512cc7f577584652ea6e443859cc5",
@@ -237,11 +242,11 @@
     },
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm": {
       "text_sha256": "83dd409ac8955825b97283e024b2a5ad1953947b5fa2ee09e5a608072033faac",
-      "last_success": "2026-12-21T09:52:02.564018+00:00"
+      "last_success": "2026-12-22T06:38:59.214673+00:00"
     },
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
       "text_sha256": "682d05757237c2d71543f68251a775e5251874888a9cc2654468e547a44c15b3",
-      "last_success": "2026-12-21T09:52:02.612348+00:00"
+      "last_success": "2026-12-22T06:38:59.341628+00:00"
     },
     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls": {
       "text_sha256": "31c59f98ab43b13755b801f324988f309e7a93a4afc4feceae3c6c45b533c320",
@@ -249,14 +254,14 @@
     },
     "https://chinaselectcommittee.house.gov/media/press-releases/statement-on-jensen-huang-s-reinstatement-at-nvidia": {
       "text_sha256": "50a99e4e2f4914d3ba6ce806d0769d60a8ce9a537e0864d48f3bb883f4d3f506",
-      "last_success": "2026-12-21T09:52:03.022081+00:00"
+      "last_success": "2026-12-22T06:38:59.696269+00:00"
     },
     "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
       "text_sha256": "e158c27c2efe08629582b5f970dfe9f127b1ce9850d95c4ef557ae23d4ee4ce9",
-      "last_success": "2026-12-21T09:52:03.084992+00:00"
+      "last_success": "2026-12-22T06:38:59.804086+00:00"
     },
     "https://foreignaffairs.house.gov/news/press-releases": {
-      "last_success": "2026-12-21T09:52:01.736636+00:00",
+      "last_success": "2026-12-22T06:38:58.009581+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
         "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
@@ -268,7 +273,7 @@
       ]
     },
     "https://chinaselectcommittee.house.gov/media/press-releases": {
-      "last_success": "2026-12-21T09:52:01.744831+00:00",
+      "last_success": "2026-12-22T06:38:58.016155+00:00",
       "seen": [
         "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
         "https://chinaselectcommittee.house.gov/media/press-releases/icymi-moolenaar-discusses-the-future-of-the-select-committee-and-nvidia-on-school-of-war-podcast",
@@ -293,7 +298,7 @@
       ]
     },
     "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632": {
-      "last_success": "2026-12-21T09:52:01.770766+00:00",
+      "last_success": "2026-12-22T06:38:58.017223+00:00",
       "seen": [
         "2483cc3da0ad8f14c5b06508a6b1cd69f910cbd0ec0bcebc15bd64fb2fc43628",
         "6243ba667423936039d9bae23c3cc1e67c589d6b0196bb0952a91c7bc5ad73d9"
@@ -306,7 +311,7 @@
       ]
     },
     "https://investor.nvidia.com/rss/SECFiling.aspx?Exchange=CIK&Symbol=0001045810": {
-      "last_success": "2026-12-21T09:52:01.771470+00:00",
+      "last_success": "2026-12-22T06:38:58.017604+00:00",
       "seen": [
         "19955469",
         "19989834",

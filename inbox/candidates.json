@@ -109325,5 +109325,120 @@
     "status": "needs_human_review",
     "id": "40e17e76400a23a2512f10f9a649b80f0f1f980e3feb5444bdc0b23965cb63e0",
     "discovered_at": "2026-12-21T09:52:02.502090+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRV91dXhvUmxZV1VYdk1oOGVISXM1T1Nxalc0MFktNzNINzU3UXZRdXNNcGJlTV9kN2tVbEFMYm1vVUx5RGp5VlJmSTZtaXNOei1rNnNINC1CSWdaa0tkYUhDZDBVQU5QSlZ6djZ1NWZOTkEtVGhvUGl2RWRHV2s?oc=5",
+    "payload": {
+      "title": "Alice Huang's Megaspeed Nowhere To Be Found In Singapore Amid Nvidia Chip Smuggling Claims - TMZ",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRV91dXhvUmxZV1VYdk1oOGVISXM1T1Nxalc0MFktNzNINzU3UXZRdXNNcGJlTV9kN2tVbEFMYm1vVUx5RGp5VlJmSTZtaXNOei1rNnNINC1CSWdaa0tkYUhDZDBVQU5QSlZ6djZ1NWZOTkEtVGhvUGl2RWRHV2s?oc=5",
+      "published_at": "Mon, 21 Dec 2026 15:00:34 GMT",
+      "excerpt": "Alice Huang's Megaspeed Nowhere To Be Found In Singapore Amid Nvidia Chip Smuggling Claims TMZ",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "4926de564f7657f41e862c5ad92350dcf96880868cc919af38184a2ba8eea2e8",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "64e05f6b773c875ebadc1cf875509edc4604c87f63ee5aff0bf7da5415f19492",
+    "discovered_at": "2026-12-22T06:38:59.056623+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHQzZGJJOE9yLXhoYXFFQXBRakkyMmdQWVNSWkdMY09oeERwYU9RUVhPX043TE15OC1oZ2NGT1JMazgtSzEyNHFBV1hJekVBaE5pN0xHOWltaTF0SkxwUWp5OWwtRWZ6cVllWVVZNDhjQUlPSFZPMS1MQkM1Rmd1djV4SjJBTHFnQ3phSm5PWm5QU0oyLTJlcEo3ejY2SXdpVkJMUVlmekpnM19VdnFMd2hPeElSamvSAbcBQVVfeXFMTnBTUkRQWjlJRjJGOXlubHlxUXNxeTFqQXZCb2haMS1LSHpjLTdwSkppeWRxaVJhSl8xcFVQWExOc2tuSXFrSVgtQ1VmUnNjUGxRZDRZTV9JbUp0NDJGMW9VNjhzN054ZzBqTVJJSUJrS0trbFBSWXRpRnpfVlhESGZmODhtV0VjdGo5MF9vbFN5LXlPZGdoSlNaR3NBMGdoTUhuVkFSQW03WEtRTk1iUzVrVTRYVmdv?oc=5",
+    "payload": {
+      "title": "Nvidia’s Jensen Huang stresses US national security in letter to staff - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHQzZGJJOE9yLXhoYXFFQXBRakkyMmdQWVNSWkdMY09oeERwYU9RUVhPX043TE15OC1oZ2NGT1JMazgtSzEyNHFBV1hJekVBaE5pN0xHOWltaTF0SkxwUWp5OWwtRWZ6cVllWVVZNDhjQUlPSFZPMS1MQkM1Rmd1djV4SjJBTHFnQ3phSm5PWm5QU0oyLTJlcEo3ejY2SXdpVkJMUVlmekpnM19VdnFMd2hPeElSamvSAbcBQVVfeXFMTnBTUkRQWjlJRjJGOXlubHlxUXNxeTFqQXZCb2haMS1LSHpjLTdwSkppeWRxaVJhSl8xcFVQWExOc2tuSXFrSVgtQ1VmUnNjUGxRZDRZTV9JbUp0NDJGMW9VNjhzN054ZzBqTVJJSUJrS0trbFBSWXRpRnpfVlhESGZmODhtV0VjdGo5MF9vbFN5LXlPZGdoSlNaR3NBMGdoTUhuVkFSQW03WEtRTk1iUzVrVTRYVmdv?oc=5",
+      "published_at": "Tue, 22 Dec 2026 06:00:21 GMT",
+      "excerpt": "Nvidia’s Jensen Huang stresses US national security in letter to staff South China Morning Post",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "4926de564f7657f41e862c5ad92350dcf96880868cc919af38184a2ba8eea2e8",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "62230a3413565d1241a617563e4a8db74aaf5a7032c25d1ba8ee3573f8ca4c06",
+    "discovered_at": "2026-12-22T06:38:59.057162+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDdRb3VpeHRpVEhfejRrRXRrSHFQZDFvejc4OVZSaklkNnNHbGlnZVFFV3FWbGx5RFpkVkdsaThMenZaR3ktbUpNSmw2eEg4ZzZIZV9wTjRFOUROMWFVQ0h0X1pjY1UwaGI2OVlCN1M0bUh4MWZuRmZ4SHBucWhzdnZlNjZUdzVJajVGS3hDSU1ka255OUNmZHpMZWJKbERtb2JmM2hLakJqNE1hTEp6Y1F6bkpEOXNfeGF4M0twS3VtOVV3TkpqUVhpYS1iRUk?oc=5",
+    "payload": {
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDdRb3VpeHRpVEhfejRrRXRrSHFQZDFvejc4OVZSaklkNnNHbGlnZVFFV3FWbGx5RFpkVkdsaThMenZaR3ktbUpNSmw2eEg4ZzZIZV9wTjRFOUROMWFVQ0h0X1pjY1UwaGI2OVlCN1M0bUh4MWZuRmZ4SHBucWhzdnZlNjZUdzVJajVGS3hDSU1ka255OUNmZHpMZWJKbERtb2JmM2hLakJqNE1hTEp6Y1F6bkpEOXNfeGF4M0twS3VtOVV3TkpqUVhpYS1iRUk?oc=5",
+      "published_at": "Fri, 18 Dec 2026 21:33:00 GMT",
+      "excerpt": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO The Independent",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "4926de564f7657f41e862c5ad92350dcf96880868cc919af38184a2ba8eea2e8",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "aec9a2ac5794f98645ac023f9a03d7f6d7ce2cc4eb3b8290a9154030b7693c0d",
+    "discovered_at": "2026-12-22T06:38:59.057311+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYmNwVmdhTHJHMUhqanktdkI4S3l2djkzR1o5QmpTNG9HOUdHTWdNZzVDZVIyalBJcGVXS0dTbTlqWUtvTDEyLVl0dHM2ZjZFM29iVUtXSHRRUzd6RlpSenZGbnJlUjg0dmtsWng5VGZtZW5fOF9MdUhINm5RUkI0TUxCV3dlcGtLeDYxbDJZZjJENDVNZXl0UG4tUDdSQmRhQk1BVDZ0ei1BSUFHNlRiTTMwM3gxWkVyQWlHSDV1X1dNTnhLWEFkNElmSlZvTWVkXzZv?oc=5",
+    "payload": {
+      "title": "In a letter to Senator Cory Booker, Nvidia's board of directors explained its decision to reinstate Jensen Huang as chief executive, while detailing some interactions with Trump administration officials. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYmNwVmdhTHJHMUhqanktdkI4S3l2djkzR1o5QmpTNG9HOUdHTWdNZzVDZVIyalBJcGVXS0dTbTlqWUtvTDEyLVl0dHM2ZjZFM29iVUtXSHRRUzd6RlpSenZGbnJlUjg0dmtsWng5VGZtZW5fOF9MdUhINm5RUkI0TUxCV3dlcGtLeDYxbDJZZjJENDVNZXl0UG4tUDdSQmRhQk1BVDZ0ei1BSUFHNlRiTTMwM3gxWkVyQWlHSDV1X1dNTnhLWEFkNElmSlZvTWVkXzZv?oc=5",
+      "published_at": "Sat, 19 Dec 2026 03:52:09 GMT",
+      "excerpt": "In a letter to Senator Cory Booker, Nvidia's board of directors explained its decision to reinstate Jensen Huang as chief executive, while detailing some interactions with Trump administration officials. Facebook",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "4926de564f7657f41e862c5ad92350dcf96880868cc919af38184a2ba8eea2e8",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "780ea5eef914c8bb5ce32e61e3f16c9206188775e84679571ca6fe85dbc72831",
+    "discovered_at": "2026-12-22T06:38:59.057384+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTI1MmNJWU1JX1dpYkNqcTJvd2xXV0hnWnV0YTRHcGFPWlRZdm5DSHBRd0MxTDc3TEJFT1RiMGdBZkdaSHM5V29kcGppc2pTUk0xVXpIWnFhTkFBLWxRS3F6VjFNcmRrT0FWTjhQX2stMEw3LTJwWXV6SGlQVFhQbzZ5UXJGUGszMzd2cE1ENmQyODJpX1pQcHk5emZ0d3VaZ0U2NDJudzJtU2tQV3NaNTAxeW5sNGtCSDNOblJhdm9BbnVhSE1F?oc=5",
+    "payload": {
+      "title": "N.Y. Attorney General Letitia James investigating Nvidia, source says - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTI1MmNJWU1JX1dpYkNqcTJvd2xXV0hnWnV0YTRHcGFPWlRZdm5DSHBRd0MxTDc3TEJFT1RiMGdBZkdaSHM5V29kcGppc2pTUk0xVXpIWnFhTkFBLWxRS3F6VjFNcmRrT0FWTjhQX2stMEw3LTJwWXV6SGlQVFhQbzZ5UXJGUGszMzd2cE1ENmQyODJpX1pQcHk5emZ0d3VaZ0U2NDJudzJtU2tQV3NaNTAxeW5sNGtCSDNOblJhdm9BbnVhSE1F?oc=5",
+      "published_at": "Wed, 16 Dec 2026 18:09:34 GMT",
+      "excerpt": "N.Y. Attorney General Letitia James investigating Nvidia, source says NBC News",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "4926de564f7657f41e862c5ad92350dcf96880868cc919af38184a2ba8eea2e8",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "81ac1213e7f3fd1ff2b8bea3a9ee178f63cd8a051584ffbb767bc5cec4afaf01",
+    "discovered_at": "2026-12-22T06:38:59.057856+00:00"
   }
 ]
