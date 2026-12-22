@@ -2,9 +2,9 @@
   "schema_version": 1,
   "counts": {
     "metric_hold": 392,
-    "primary_review": 19,
-    "known_link": 2,
-    "discovery_only": 219,
+    "primary_review": 15,
+    "known_link": 6,
+    "discovery_only": 221,
     "changed_review": 8,
     "source_review": 4
   },
@@ -2712,9 +2712,9 @@
     {
       "index": 271,
       "id": "00cb009ed3f7000d8970f723ad5df22cecc6dabc7a67457bcf5871b1fbf56781",
-      "decision": "primary_review",
-      "rule": "HUMAN001",
-      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "decision": "known_link",
+      "rule": "CAND003",
+      "action": "已在正式数据中引用；仅去重链接，不判断已有陈述是否准确。",
       "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf",
       "title": "众院两委员会公布黄仁勋访谈逐字稿",
       "editorial_approval": false
@@ -2842,9 +2842,9 @@
     {
       "index": 284,
       "id": "810f310a128cb4c1e10aebb56758e63f012027b536dea04691854354c60e9843",
-      "decision": "primary_review",
-      "rule": "HUMAN001",
-      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "decision": "known_link",
+      "rule": "CAND003",
+      "action": "已在正式数据中引用；仅去重链接，不判断已有陈述是否准确。",
       "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
       "title": "Hearing: Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
       "editorial_approval": false
@@ -2852,9 +2852,9 @@
     {
       "index": 285,
       "id": "22b38be875e841e15329fd36bff68dd31f65002e0f05995cdcd2077279e6cc6f",
-      "decision": "primary_review",
-      "rule": "HUMAN001",
-      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "decision": "known_link",
+      "rule": "CAND003",
+      "action": "已在正式数据中引用；仅去重链接，不判断已有陈述是否准确。",
       "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
       "title": "参院银行委员会 · Warren质询黄仁勋逐字稿",
       "editorial_approval": false
@@ -3422,9 +3422,9 @@
     {
       "index": 342,
       "id": "ef5a504bdebbfd298a31fbbc647237af65da70057ffc9eed1b423edd10858290",
-      "decision": "primary_review",
-      "rule": "HUMAN001",
-      "action": "核读原文、核对日期和陈述支持范围；不自动定级。",
+      "decision": "known_link",
+      "rule": "CAND003",
+      "action": "已在正式数据中引用；仅去重链接，不判断已有陈述是否准确。",
       "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
       "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
       "editorial_approval": false
@@ -6447,6 +6447,26 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTI1MmNJWU1JX1dpYkNqcTJvd2xXV0hnWnV0YTRHcGFPWlRZdm5DSHBRd0MxTDc3TEJFT1RiMGdBZkdaSHM5V29kcGppc2pTUk0xVXpIWnFhTkFBLWxRS3F6VjFNcmRrT0FWTjhQX2stMEw3LTJwWXV6SGlQVFhQbzZ5UXJGUGszMzd2cE1ENmQyODJpX1pQcHk5emZ0d3VaZ0U2NDJudzJtU2tQV3NaNTAxeW5sNGtCSDNOblJhdm9BbnVhSE1F?oc=5",
       "title": "N.Y. Attorney General Letitia James investigating Nvidia, source says - NBC News",
+      "editorial_approval": false
+    },
+    {
+      "index": 645,
+      "id": "32292ff91bd5362547027ec723b40869c03cf5842910d1da47b2edb69d675d33",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+      "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight - CNN",
+      "editorial_approval": false
+    },
+    {
+      "index": 646,
+      "id": "150002d8e26263988107044d80ea31642ed146a34174f1bf2f363f17f0060153",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSXh4a2MtYTU4NDhXeU5IMERDbXNrS2NaQjJsbkJkam81eFJyTXVNWmx1TXR1SHAtLWdMWVBKSVRZMkhvU05mMzdwd3I1ZUJjZmtINlFZajlqUTNxOXpHbXhLNzVlRXVzMTZmdXNlUkM4ZVEzU0VEUllIVTYzdDhDN1lsaXFNazd0aW9aemhhTHZtNFJxUTYxWTgyeXpETTFia0dHNFgyb0w5ZzhzVlAwemFjMk8wUXhGNzBlLW1zYXg1dzJZNXA0cXRXeUkyVFB5N0tzU3BLeEhtSUhXYlY5b19rR1lpdjNBLV8zLUp3NzRWb3VZYkpuaWFtcWE0ZWxkV1FzcWNabVhsbXE4Rnc?oc=5",
+      "title": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return - Rutland Herald",
       "editorial_approval": false
     }
   ]

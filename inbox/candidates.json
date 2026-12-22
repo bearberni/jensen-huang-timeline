@@ -109440,5 +109440,51 @@
     "status": "needs_human_review",
     "id": "81ac1213e7f3fd1ff2b8bea3a9ee178f63cd8a051584ffbb767bc5cec4afaf01",
     "discovered_at": "2026-12-22T06:38:59.057856+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+    "payload": {
+      "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:58:12 GMT",
+      "excerpt": "‘I let you down’: Nvidia CEO promises board and compliance oversight CNN",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "fe75b0cd0c621c5268dc8fbb684e15dd9b2dc72a4296fd3375be5024c7af4762",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "32292ff91bd5362547027ec723b40869c03cf5842910d1da47b2edb69d675d33",
+    "discovered_at": "2026-12-22T23:50:58.609941+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSXh4a2MtYTU4NDhXeU5IMERDbXNrS2NaQjJsbkJkam81eFJyTXVNWmx1TXR1SHAtLWdMWVBKSVRZMkhvU05mMzdwd3I1ZUJjZmtINlFZajlqUTNxOXpHbXhLNzVlRXVzMTZmdXNlUkM4ZVEzU0VEUllIVTYzdDhDN1lsaXFNazd0aW9aemhhTHZtNFJxUTYxWTgyeXpETTFia0dHNFgyb0w5ZzhzVlAwemFjMk8wUXhGNzBlLW1zYXg1dzJZNXA0cXRXeUkyVFB5N0tzU3BLeEhtSUhXYlY5b19rR1lpdjNBLV8zLUp3NzRWb3VZYkpuaWFtcWE0ZWxkV1FzcWNabVhsbXE4Rnc?oc=5",
+    "payload": {
+      "title": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return - Rutland Herald",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSXh4a2MtYTU4NDhXeU5IMERDbXNrS2NaQjJsbkJkam81eFJyTXVNWmx1TXR1SHAtLWdMWVBKSVRZMkhvU05mMzdwd3I1ZUJjZmtINlFZajlqUTNxOXpHbXhLNzVlRXVzMTZmdXNlUkM4ZVEzU0VEUllIVTYzdDhDN1lsaXFNazd0aW9aemhhTHZtNFJxUTYxWTgyeXpETTFia0dHNFgyb0w5ZzhzVlAwemFjMk8wUXhGNzBlLW1zYXg1dzJZNXA0cXRXeUkyVFB5N0tzU3BLeEhtSUhXYlY5b19rR1lpdjNBLV8zLUp3NzRWb3VZYkpuaWFtcWE0ZWxkV1FzcWNabVhsbXE4Rnc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 02:40:37 GMT",
+      "excerpt": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return Rutland Herald",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "fe75b0cd0c621c5268dc8fbb684e15dd9b2dc72a4296fd3375be5024c7af4762",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "150002d8e26263988107044d80ea31642ed146a34174f1bf2f363f17f0060153",
+    "discovered_at": "2026-12-22T23:50:58.610770+00:00"
   }
 ]
