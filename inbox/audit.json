@@ -4,7 +4,7 @@
     "metric_hold": 392,
     "primary_review": 15,
     "known_link": 6,
-    "discovery_only": 221,
+    "discovery_only": 225,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6467,6 +6467,46 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSXh4a2MtYTU4NDhXeU5IMERDbXNrS2NaQjJsbkJkam81eFJyTXVNWmx1TXR1SHAtLWdMWVBKSVRZMkhvU05mMzdwd3I1ZUJjZmtINlFZajlqUTNxOXpHbXhLNzVlRXVzMTZmdXNlUkM4ZVEzU0VEUllIVTYzdDhDN1lsaXFNazd0aW9aemhhTHZtNFJxUTYxWTgyeXpETTFia0dHNFgyb0w5ZzhzVlAwemFjMk8wUXhGNzBlLW1zYXg1dzJZNXA0cXRXeUkyVFB5N0tzU3BLeEhtSUhXYlY5b19rR1lpdjNBLV8zLUp3NzRWb3VZYkpuaWFtcWE0ZWxkV1FzcWNabVhsbXE4Rnc?oc=5",
       "title": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return - Rutland Herald",
+      "editorial_approval": false
+    },
+    {
+      "index": 647,
+      "id": "908724af5d381cdb38882bb01b5858c054b84a546f6eb6e592aa9e1f3038b28a",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZlVFUE4ydTJsWVJPN0NRNWRwcHF4V0p1ZDFDZldodmE2TG9sN2xES0I0dHRpVmR2Nmc2a0ZFSl84aW5CLXhyY2VkOGNqbHI0VGZKRUlEdmdWRGJFdE5ZWG1weGR5VVduSnloY3hISTN2MXR0ZFU0SVhPTDZGb3Foa0k3YkNXYkxVMzVoOGg4Zjc2ZHdQa1k1WHNUeXRhcGExX0dzdjk4dC12QTJCZ241NmVkdUdnaVJJR1MwekpSUDlKM3NGNENUWFV4RlZMWUZ6VVNUYUpzYU9IbTdYYTFKd0xvVU95WEU?oc=5",
+      "title": "NY AG Letitia James Investigates What Nvidia Knew About Jensen Huang's Affair With Alleged Chinese Asset - Bushwick Daily",
+      "editorial_approval": false
+    },
+    {
+      "index": 648,
+      "id": "75a8b64f4dcbd9273928b660d8768397621d2ff6e56287a6dde526c47d9c005e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlRQUjJoWlJfdTJuVDNIYm5QUFRka1JBaTU0T3ZCRWFJWEJQXzBvQW42dFdSX04yT3FCYS0zU2lXMkFQaTZzUzk4TzN2QXFWRjRGUnNPeWR0anEwZk5UNkNzV0pIZHoxY21GeVRqVnpsbFpET2pJLWRFSWZDd1Y5SzRQX0pqQ3M?oc=5",
+      "title": "Nvidia reveals board spoke with Bessent, intel chief before reinstating Jensen Huang - Quartz",
+      "editorial_approval": false
+    },
+    {
+      "index": 649,
+      "id": "5ce525929c986acb38cb8649f0f5c4dda8405938adb26141e73f71079dee870a",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZl9iakt3R2JfWWZnbkRxUlVFQUhxM3E5bmoxNUtsVlFmZXd3SGI0TWNzS2cyTDFLd1dSY1NCSkExdnQxQktCZ3lJZ1pfc3VPS09QRTBUN3BsSEZQN0x5RzA3NFYyRFp1VFBaSDdDYjlBcVpMYVJieEFNNUV4T2xCbGxya2xxX0V0alR5RVhPbDdpLXM2NmV4TGpmdFBtNWZGWEcyV200cFpmaDZGME13b3FfTmpfTmEwZjU2UHFiUTctY2RRb3Zodg?oc=5",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO - CityNews Toronto",
+      "editorial_approval": false
+    },
+    {
+      "index": 650,
+      "id": "b15ea87aa6103a915a67b13758c70aa8a7793f407e55ea3aaf5086248e1c7d5f",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFFQbVFsdWJZZ19zVEdqdFBnbHppVWlib3pWb1FCV0tYc0xWRndmVElNZV85alh1VW44dEMyS0N4NWY3MEJNMkZtem1HVXM3cFRydGJKdmx0OENzVm5TTmVSb21rbkF6b00wMWdMOWdaVHg5bnI0eDdOZFRkWHhmMjZrcw?oc=5",
+      "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO - Complex",
       "editorial_approval": false
     }
   ]
