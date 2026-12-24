@@ -109578,5 +109578,143 @@
     "status": "needs_human_review",
     "id": "b15ea87aa6103a915a67b13758c70aa8a7793f407e55ea3aaf5086248e1c7d5f",
     "discovered_at": "2026-12-23T05:53:24.236345+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+    "payload": {
+      "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight | CNN Business - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:00:36 GMT",
+      "excerpt": "‘I let you down’: Nvidia CEO promises board and compliance oversight | CNN Business CNN",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "998e9baddef5d8a4aaee8e08a25ce82dbc60f9aff82bb2ffb4721f9ea5f64d51",
+    "discovered_at": "2026-12-24T05:57:18.437498+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEVHUmE1NTF2ZzBreVJNX2I2SVFUeHY1YUtuOEhrVEJaOHkwWm5IRDVsekE3R05MSHo5czRXT0FPeGdGSlFOa2ZjT2lBbGxISk1NUThhdk5lUnBRUTU1YjlmNERGemxubGNYQTNaTDBDZm1vaWVIVVBQbnpQQ0ZEZzU0eEVlWjgtU1Z1R0stdHIzaTNBZmpaRFVFWXp2X3lyaUs2eGtKVjYzRFBJZGpSbk9JUEFlUDhrMm9xTUNVNVVEcGlVczNDanZxbmZfS2ZLaUZKRUh3?oc=5",
+    "payload": {
+      "title": "Senators don't have confidence in Justice Department to investigate Jensen Huang: Fmr. Assistant AG - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEVHUmE1NTF2ZzBreVJNX2I2SVFUeHY1YUtuOEhrVEJaOHkwWm5IRDVsekE3R05MSHo5czRXT0FPeGdGSlFOa2ZjT2lBbGxISk1NUThhdk5lUnBRUTU1YjlmNERGemxubGNYQTNaTDBDZm1vaWVIVVBQbnpQQ0ZEZzU0eEVlWjgtU1Z1R0stdHIzaTNBZmpaRFVFWXp2X3lyaUs2eGtKVjYzRFBJZGpSbk9JUEFlUDhrMm9xTUNVNVVEcGlVczNDanZxbmZfS2ZLaUZKRUh3?oc=5",
+      "published_at": "Thu, 17 Dec 2026 22:51:00 GMT",
+      "excerpt": "Senators don't have confidence in Justice Department to investigate Jensen Huang: Fmr. Assistant AG CNBC",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "d23b6f4894ea57d30ed59749278ebf60c4d348bbed842d34164ae275d507c0f7",
+    "discovered_at": "2026-12-24T05:57:18.438577+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWZQeEk3TmhCbGpCdkRfaFVrOVB6MElGeTFLN2hBSXJMbDlCSEp4YUxUUklWQWFILVllMU5WWEJFcGxnN1k2MlZfMEtYaWZsU2pmSFJTaGowdm5hbXpDVGsydC1tNHo3MnhPZDk5MmlUTFBPNEhUSTJSNFc4ZTRDbXF1QXBaVElTUmJVZE9adFJ0RHNRbkhrSkU1dkxLekVLQ1VXS3NTb2NzNzh6alZHVk9xZkdrd3VEek13VXB0ZUhRMmRwcjNtWk8ybzg?oc=5",
+    "payload": {
+      "title": "Nvidia Board Tells Congress They Had to Reinstate Jensen Huang, Reveal Timeline of Trump Admin Talks - Mediaite",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWZQeEk3TmhCbGpCdkRfaFVrOVB6MElGeTFLN2hBSXJMbDlCSEp4YUxUUklWQWFILVllMU5WWEJFcGxnN1k2MlZfMEtYaWZsU2pmSFJTaGowdm5hbXpDVGsydC1tNHo3MnhPZDk5MmlUTFBPNEhUSTJSNFc4ZTRDbXF1QXBaVElTUmJVZE9adFJ0RHNRbkhrSkU1dkxLekVLQ1VXS3NTb2NzNzh6alZHVk9xZkdrd3VEek13VXB0ZUhRMmRwcjNtWk8ybzg?oc=5",
+      "published_at": "Fri, 18 Dec 2026 18:19:00 GMT",
+      "excerpt": "Nvidia Board Tells Congress They Had to Reinstate Jensen Huang, Reveal Timeline of Trump Admin Talks Mediaite",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "f2179dca1dcec86c3c1e9e68cab637b5e8fc357f7a71b1f51001198956fe28a3",
+    "discovered_at": "2026-12-24T05:57:18.438714+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmRmQ1YxUTFMRUtCMk4tdHpkR2dqdHMzYV9oSm0xUDlQM3VMUlVGMkUwMHRQaERkUlBHc19fdjMtYTNBTkdlc2ZTSFVWcUFXOHdOXzAxNEV0U24xQ2REZnEzblhINzNKYmtlZUZSMUZDLWVJelpBaTN3bklNUG0ydFdVdU9DQS1mTDFyM1JrSFc2czA4Y1JpUEVHblRvNjkzSlg4V0lmenVZTzVTWTlpR2p6NU1wU1RFc0owRVJkQmtnbm1YLUkxWko4X0dOSTlRdWRZYzhybFl4WDBDYlE?oc=5",
+    "payload": {
+      "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmRmQ1YxUTFMRUtCMk4tdHpkR2dqdHMzYV9oSm0xUDlQM3VMUlVGMkUwMHRQaERkUlBHc19fdjMtYTNBTkdlc2ZTSFVWcUFXOHdOXzAxNEV0U24xQ2REZnEzblhINzNKYmtlZUZSMUZDLWVJelpBaTN3bklNUG0ydFdVdU9DQS1mTDFyM1JrSFc2czA4Y1JpUEVHblRvNjkzSlg4V0lmenVZTzVTWTlpR2p6NU1wU1RFc0owRVJkQmtnbm1YLUkxWko4X0dOSTlRdWRZYzhybFl4WDBDYlE?oc=5",
+      "published_at": "Thu, 17 Dec 2026 09:30:34 GMT",
+      "excerpt": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship Yahoo Finance",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "9a0773bfdf6bd48e3cc9b5554cc12b200150d3cebd320d631302ccc8700a950a",
+    "discovered_at": "2026-12-24T05:57:18.439085+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkhtSHRTdVNfd1pMM2VOOUFjT2dNN0Joc1R5Z3BJaExMWXZXOU5NM0otV2tnQlVrT0dhaHhibXBfMmNXLVNVUy0yRzFvT1A1NFIyckQ3VWRYa0JYb19JR3J1M2F4b2dVYS1vVUFfazFRa3VHQ2JCa1RjNks0Z1d6R2g4VGtoRHhZUk5sb2VhM3gzNDNpNXNjMXFrSTNaS0g4d0FwRDJseHVWdHBhVzVpcHV3b3FJV1FERFhWY0NkRGU3QVhqS0lkaXFXNXZRYnctbzFNTkp5cEFLQXlzZTBz0gHmAUFVX3lxTE9ERE9raEF3MkpnT011MkYxRkhUc09CNlk1TlQ5bTh3enZja1FmYmRHUWpCVHA0dk9fQk54TURTUHp2emVNRGxZb1UxTnNCM1NCOWZEaG1wMTEtWVdvN1hhdy02bTBsSGFPYzZqNjgzUFJaUk1HaFdsT1Y1OUpDWVljR1FVX2YxMTlCSmVTX290NTU2dWNkTXlOalRva2FTUnRMeUpLT1NLVDA2LWlnbUlJR0J3dzJqNkdhNjBkU3VSazNNNEliamZrUmtUbGFMVW9vZXRxR1U0V05hOGY3UFpNYUlMRG9n?oc=5",
+    "payload": {
+      "title": "Nvidia board consulted U.S. national security officials before Jensen Huang's return - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkhtSHRTdVNfd1pMM2VOOUFjT2dNN0Joc1R5Z3BJaExMWXZXOU5NM0otV2tnQlVrT0dhaHhibXBfMmNXLVNVUy0yRzFvT1A1NFIyckQ3VWRYa0JYb19JR3J1M2F4b2dVYS1vVUFfazFRa3VHQ2JCa1RjNks0Z1d6R2g4VGtoRHhZUk5sb2VhM3gzNDNpNXNjMXFrSTNaS0g4d0FwRDJseHVWdHBhVzVpcHV3b3FJV1FERFhWY0NkRGU3QVhqS0lkaXFXNXZRYnctbzFNTkp5cEFLQXlzZTBz0gHmAUFVX3lxTE9ERE9raEF3MkpnT011MkYxRkhUc09CNlk1TlQ5bTh3enZja1FmYmRHUWpCVHA0dk9fQk54TURTUHp2emVNRGxZb1UxTnNCM1NCOWZEaG1wMTEtWVdvN1hhdy02bTBsSGFPYzZqNjgzUFJaUk1HaFdsT1Y1OUpDWVljR1FVX2YxMTlCSmVTX290NTU2dWNkTXlOalRva2FTUnRMeUpLT1NLVDA2LWlnbUlJR0J3dzJqNkdhNjBkU3VSazNNNEliamZrUmtUbGFMVW9vZXRxR1U0V05hOGY3UFpNYUlMRG9n?oc=5",
+      "published_at": "Sat, 19 Dec 2026 05:20:36 GMT",
+      "excerpt": "Nvidia board consulted U.S. national security officials before Jensen Huang's return The Hindu",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "656cc5e4b8958caa27cd1417dc8709609e427ea0918f3449ce93442f77843a8e",
+    "discovered_at": "2026-12-24T05:57:18.439235+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZQSWxFWE9qSXBsUldNSnVSMm9ieXdPQjh4MzZpeUZqWmVzbGIxX0hQanBSOTdYaWdqR3RhekhQaC1qbFRfOFRyS0p1Q25LVjRzWnBaVjVuZ25mTm9ZcnlVYnhNczFvM3FUY3l4cklnMGphR0s1SFA5THVsVVFvYzJfZVNTVUdlMkhxbWxZVVZXRE53b2Z1YkwwTUViNnVmNTQ4dy1lQkRKSUVi?oc=5",
+    "payload": {
+      "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again - AppleInsider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZQSWxFWE9qSXBsUldNSnVSMm9ieXdPQjh4MzZpeUZqWmVzbGIxX0hQanBSOTdYaWdqR3RhekhQaC1qbFRfOFRyS0p1Q25LVjRzWnBaVjVuZ25mTm9ZcnlVYnhNczFvM3FUY3l4cklnMGphR0s1SFA5THVsVVFvYzJfZVNTVUdlMkhxbWxZVVZXRE53b2Z1YkwwTUViNnVmNTQ4dy1lQkRKSUVi?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:57:00 GMT",
+      "excerpt": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again AppleInsider",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "30913f1cd4b14469505c8b28772e6e36bbd55b22973d53556a8e4471d4e9b9cc",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "527ac57d4fedf9819896ae4e579a58eb10aa7d9a11a6d427181bbbad57676004",
+    "discovered_at": "2026-12-24T05:57:18.439401+00:00"
   }
 ]

@@ -4,7 +4,7 @@
     "metric_hold": 392,
     "primary_review": 15,
     "known_link": 6,
-    "discovery_only": 225,
+    "discovery_only": 231,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6507,6 +6507,66 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFFQbVFsdWJZZ19zVEdqdFBnbHppVWlib3pWb1FCV0tYc0xWRndmVElNZV85alh1VW44dEMyS0N4NWY3MEJNMkZtem1HVXM3cFRydGJKdmx0OENzVm5TTmVSb21rbkF6b00wMWdMOWdaVHg5bnI0eDdOZFRkWHhmMjZrcw?oc=5",
       "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO - Complex",
+      "editorial_approval": false
+    },
+    {
+      "index": 651,
+      "id": "998e9baddef5d8a4aaee8e08a25ce82dbc60f9aff82bb2ffb4721f9ea5f64d51",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ?oc=5",
+      "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight | CNN Business - CNN",
+      "editorial_approval": false
+    },
+    {
+      "index": 652,
+      "id": "d23b6f4894ea57d30ed59749278ebf60c4d348bbed842d34164ae275d507c0f7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEVHUmE1NTF2ZzBreVJNX2I2SVFUeHY1YUtuOEhrVEJaOHkwWm5IRDVsekE3R05MSHo5czRXT0FPeGdGSlFOa2ZjT2lBbGxISk1NUThhdk5lUnBRUTU1YjlmNERGemxubGNYQTNaTDBDZm1vaWVIVVBQbnpQQ0ZEZzU0eEVlWjgtU1Z1R0stdHIzaTNBZmpaRFVFWXp2X3lyaUs2eGtKVjYzRFBJZGpSbk9JUEFlUDhrMm9xTUNVNVVEcGlVczNDanZxbmZfS2ZLaUZKRUh3?oc=5",
+      "title": "Senators don't have confidence in Justice Department to investigate Jensen Huang: Fmr. Assistant AG - CNBC",
+      "editorial_approval": false
+    },
+    {
+      "index": 653,
+      "id": "f2179dca1dcec86c3c1e9e68cab637b5e8fc357f7a71b1f51001198956fe28a3",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWZQeEk3TmhCbGpCdkRfaFVrOVB6MElGeTFLN2hBSXJMbDlCSEp4YUxUUklWQWFILVllMU5WWEJFcGxnN1k2MlZfMEtYaWZsU2pmSFJTaGowdm5hbXpDVGsydC1tNHo3MnhPZDk5MmlUTFBPNEhUSTJSNFc4ZTRDbXF1QXBaVElTUmJVZE9adFJ0RHNRbkhrSkU1dkxLekVLQ1VXS3NTb2NzNzh6alZHVk9xZkdrd3VEek13VXB0ZUhRMmRwcjNtWk8ybzg?oc=5",
+      "title": "Nvidia Board Tells Congress They Had to Reinstate Jensen Huang, Reveal Timeline of Trump Admin Talks - Mediaite",
+      "editorial_approval": false
+    },
+    {
+      "index": 654,
+      "id": "9a0773bfdf6bd48e3cc9b5554cc12b200150d3cebd320d631302ccc8700a950a",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmRmQ1YxUTFMRUtCMk4tdHpkR2dqdHMzYV9oSm0xUDlQM3VMUlVGMkUwMHRQaERkUlBHc19fdjMtYTNBTkdlc2ZTSFVWcUFXOHdOXzAxNEV0U24xQ2REZnEzblhINzNKYmtlZUZSMUZDLWVJelpBaTN3bklNUG0ydFdVdU9DQS1mTDFyM1JrSFc2czA4Y1JpUEVHblRvNjkzSlg4V0lmenVZTzVTWTlpR2p6NU1wU1RFc0owRVJkQmtnbm1YLUkxWko4X0dOSTlRdWRZYzhybFl4WDBDYlE?oc=5",
+      "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship - Yahoo Finance",
+      "editorial_approval": false
+    },
+    {
+      "index": 655,
+      "id": "656cc5e4b8958caa27cd1417dc8709609e427ea0918f3449ce93442f77843a8e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkhtSHRTdVNfd1pMM2VOOUFjT2dNN0Joc1R5Z3BJaExMWXZXOU5NM0otV2tnQlVrT0dhaHhibXBfMmNXLVNVUy0yRzFvT1A1NFIyckQ3VWRYa0JYb19JR3J1M2F4b2dVYS1vVUFfazFRa3VHQ2JCa1RjNks0Z1d6R2g4VGtoRHhZUk5sb2VhM3gzNDNpNXNjMXFrSTNaS0g4d0FwRDJseHVWdHBhVzVpcHV3b3FJV1FERFhWY0NkRGU3QVhqS0lkaXFXNXZRYnctbzFNTkp5cEFLQXlzZTBz0gHmAUFVX3lxTE9ERE9raEF3MkpnT011MkYxRkhUc09CNlk1TlQ5bTh3enZja1FmYmRHUWpCVHA0dk9fQk54TURTUHp2emVNRGxZb1UxTnNCM1NCOWZEaG1wMTEtWVdvN1hhdy02bTBsSGFPYzZqNjgzUFJaUk1HaFdsT1Y1OUpDWVljR1FVX2YxMTlCSmVTX290NTU2dWNkTXlOalRva2FTUnRMeUpLT1NLVDA2LWlnbUlJR0J3dzJqNkdhNjBkU3VSazNNNEliamZrUmtUbGFMVW9vZXRxR1U0V05hOGY3UFpNYUlMRG9n?oc=5",
+      "title": "Nvidia board consulted U.S. national security officials before Jensen Huang's return - The Hindu",
+      "editorial_approval": false
+    },
+    {
+      "index": 656,
+      "id": "527ac57d4fedf9819896ae4e579a58eb10aa7d9a11a6d427181bbbad57676004",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZQSWxFWE9qSXBsUldNSnVSMm9ieXdPQjh4MzZpeUZqWmVzbGIxX0hQanBSOTdYaWdqR3RhekhQaC1qbFRfOFRyS0p1Q25LVjRzWnBaVjVuZ25mTm9ZcnlVYnhNczFvM3FUY3l4cklnMGphR0s1SFA5THVsVVFvYzJfZVNTVUdlMkhxbWxZVVZXRE53b2Z1YkwwTUViNnVmNTQ4dy1lQkRKSUVi?oc=5",
+      "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again - AppleInsider",
       "editorial_approval": false
     }
   ]
