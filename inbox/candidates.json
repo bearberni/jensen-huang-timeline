@@ -109716,5 +109716,120 @@
     "status": "needs_human_review",
     "id": "527ac57d4fedf9819896ae4e579a58eb10aa7d9a11a6d427181bbbad57676004",
     "discovered_at": "2026-12-24T05:57:18.439401+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5",
+    "payload": {
+      "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5",
+      "published_at": "Thu, 24 Dec 2026 12:40:00 GMT",
+      "excerpt": "Megaspeed is facing criminal charges in Singapore NBC News",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "f0805394ae64ef90d6e9423837bec1b195e04ed0527424ae14a0b54d73a48388",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "5b8d250ff1ef5a2fac5ccf34a6060bb174ede6855168faba8c81347bca5d8d4d",
+    "discovered_at": "2026-12-25T05:52:48.129908+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHFhUTJ2WmZNV0NCbHRSMU1uUzk3Q3R2YkxHRi1Ta0prQW1Nd293eTd3Mk1ibU0wazBoZ2I4aFFTVHVhYjVUaVpaNEdMVFk5d2VIOUVhRXJOYmR2ZEEyZDFla1FaMjhlUjhhSkczd25QS01CanRlZFdfUW1TNVRPdVF2ZXdMRWxMLUE2YzdlQjNpM3ZTX0ZvVGx3MjdIMUVYOV9jcm5kVWpPSVJ2c1ZMdE13TXFBQTgyT19CcjZMVXY3cVFoY2dRZE5vaGszNjlSODMwMNIB1AFBVV95cUxPSFhpcG03a19tTUlFQ2RIMzFFWjQwbW9TZS1SNDUxUkM5ZFZHeHV0ejNoVWtlVklKbDVlQVh1T1h4eElELVl2d1FfVXNQdnpJTklfa3NsbTM3cGdRQkczWm96Tk8zNjJseGJKRXR3OFdaUWszUWF0TDEza0pBSjhYSFFQTE53czJ5dUdKMC1PTldQdFRIU1BMbDVRLWFaYWNqNUQ4NU8zTnRzWEoyd25fRFUydGZpelNlM0tSVzNGN2c4TUwzaVl1MHYta05DdmczVzlxbA?oc=5",
+    "payload": {
+      "title": "Singapore files charges against Megaspeed, darkening firm’s cloud of controversy - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHFhUTJ2WmZNV0NCbHRSMU1uUzk3Q3R2YkxHRi1Ta0prQW1Nd293eTd3Mk1ibU0wazBoZ2I4aFFTVHVhYjVUaVpaNEdMVFk5d2VIOUVhRXJOYmR2ZEEyZDFla1FaMjhlUjhhSkczd25QS01CanRlZFdfUW1TNVRPdVF2ZXdMRWxMLUE2YzdlQjNpM3ZTX0ZvVGx3MjdIMUVYOV9jcm5kVWpPSVJ2c1ZMdE13TXFBQTgyT19CcjZMVXY3cVFoY2dRZE5vaGszNjlSODMwMNIB1AFBVV95cUxPSFhpcG03a19tTUlFQ2RIMzFFWjQwbW9TZS1SNDUxUkM5ZFZHeHV0ejNoVWtlVklKbDVlQVh1T1h4eElELVl2d1FfVXNQdnpJTklfa3NsbTM3cGdRQkczWm96Tk8zNjJseGJKRXR3OFdaUWszUWF0TDEza0pBSjhYSFFQTE53czJ5dUdKMC1PTldQdFRIU1BMbDVRLWFaYWNqNUQ4NU8zTnRzWEoyd25fRFUydGZpelNlM0tSVzNGN2c4TUwzaVl1MHYta05DdmczVzlxbA?oc=5",
+      "published_at": "Fri, 25 Dec 2026 05:30:06 GMT",
+      "excerpt": "Singapore files charges against Megaspeed, darkening firm’s cloud of controversy South China Morning Post",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "f0805394ae64ef90d6e9423837bec1b195e04ed0527424ae14a0b54d73a48388",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "20828faf5543ba008bb1ce2fa462a4c49d52e737eb07a27fc4fd014793bf682e",
+    "discovered_at": "2026-12-25T05:52:48.131126+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
+    "payload": {
+      "title": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation - Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
+      "published_at": "Wed, 23 Dec 2026 22:47:00 GMT",
+      "excerpt": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation Law Commentary",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "f0805394ae64ef90d6e9423837bec1b195e04ed0527424ae14a0b54d73a48388",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "2214d3449eaa8c1ab4b1322f30f5c0e6e61daf5c53759836ad973484a540c782",
+    "discovered_at": "2026-12-25T05:52:48.132284+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeHRmZWRXU0ZoM3c4b3JlNEhGdWJhLXc1NGJvelg3N3FVY2tiQ28zT1ptOGpkekIwY2l0MW9mMVd4aE5xZ0s5V1hCY19zYXhmMnZjQ191amgtNl9SQUZrRzM1RGZPZHpoWjdQOF82NDBCRDlHa3M5bExoNWtqa2JBVUhxR2FYQU1MRG95NExWVFN1NFNYNV8ycUhfODdEV2t1Yjc5MHV1RlBQaFJLeDFGY3l4M2RhSnFsaGhJcUhzYk5jU0RMYmhaRUdIYjBkdVNLUmlmRHRkRHQ2a2J5M3JTTVNBdlIyVHlXeFk3a1pEV3N6b2s4NEtWTUxXOXVxUmNo0gGGAkFVX3lxTE92b1U4Tzd5cG5jMTNQa01tZXdyYnEyMHdsWXdmQjNmTWtkdGY0Z2RHbm95NDZuNHJGbUdPWXJ3RFVyQ29nNTZWeW44TkdtS0ZwVVdKcV9hRVhqQXNUYlJjdEo5OENscmwtODYxSFNQUWhDcDhZQmxTNHpKTEIzRV9abE1pSUlVWlNDNV9lWW1ZTzlFZGxKTnpHeGxjaVl4THVwTHQ1dmx0S0liREdsQWRDazc5OV82TEtJcU9Xc1RmUlVhV1piRWFjbWIxUEJyQ0I2REpkRHlGWmE3TjZKbHVSV1ltamZJUEhfejBhbm1PNk8wVi1pUkpTLWttck1GdDd0NzRCQmc?oc=5",
+    "payload": {
+      "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeHRmZWRXU0ZoM3c4b3JlNEhGdWJhLXc1NGJvelg3N3FVY2tiQ28zT1ptOGpkekIwY2l0MW9mMVd4aE5xZ0s5V1hCY19zYXhmMnZjQ191amgtNl9SQUZrRzM1RGZPZHpoWjdQOF82NDBCRDlHa3M5bExoNWtqa2JBVUhxR2FYQU1MRG95NExWVFN1NFNYNV8ycUhfODdEV2t1Yjc5MHV1RlBQaFJLeDFGY3l4M2RhSnFsaGhJcUhzYk5jU0RMYmhaRUdIYjBkdVNLUmlmRHRkRHQ2a2J5M3JTTVNBdlIyVHlXeFk3a1pEV3N6b2s4NEtWTUxXOXVxUmNo0gGGAkFVX3lxTE92b1U4Tzd5cG5jMTNQa01tZXdyYnEyMHdsWXdmQjNmTWtkdGY0Z2RHbm95NDZuNHJGbUdPWXJ3RFVyQ29nNTZWeW44TkdtS0ZwVVdKcV9hRVhqQXNUYlJjdEo5OENscmwtODYxSFNQUWhDcDhZQmxTNHpKTEIzRV9abE1pSUlVWlNDNV9lWW1ZTzlFZGxKTnpHeGxjaVl4THVwTHQ1dmx0S0liREdsQWRDazc5OV82TEtJcU9Xc1RmUlVhV1piRWFjbWIxUEJyQ0I2REpkRHlGWmE3TjZKbHVSV1ltamZJUEhfejBhbm1PNk8wVi1pUkpTLWttck1GdDd0NzRCQmc?oc=5",
+      "published_at": "Sun, 20 Dec 2026 03:33:53 GMT",
+      "excerpt": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress Livemint",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "f0805394ae64ef90d6e9423837bec1b195e04ed0527424ae14a0b54d73a48388",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "f3d0705fbd4bd6ec1bdb444ccca38e1ee9342547d7836b286693e824bc4fec5e",
+    "discovered_at": "2026-12-25T05:52:48.132565+00:00"
+  },
+  {
+    "kind": "new_source",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0pyTV9pTF9Hdk9vWG5sSlowLVVOM1BKNEk1bW1xYTBDQU5RTmVOdEVfSFFQdk5NWHBlLThESXpZcmFJMXg3WnZqTXFUT1Y3eVh3VmJLWUIyVFNGSW14MjBkZWl1RUFtNEFKakxqaW1lVG4tSHZ0bDNQZmF6cUUzSGN0VWJ5d0FoWm9NWnJQTDN4TU55RVlIMVE2SWFxTG0zYWk0TGl4RUhzZUZjbXIwd3FBQThNU01DeC1sRlNQQmczUHZxSWEweg?oc=5",
+    "payload": {
+      "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0pyTV9pTF9Hdk9vWG5sSlowLVVOM1BKNEk1bW1xYTBDQU5RTmVOdEVfSFFQdk5NWHBlLThESXpZcmFJMXg3WnZqTXFUT1Y3eVh3VmJLWUIyVFNGSW14MjBkZWl1RUFtNEFKakxqaW1lVG4tSHZ0bDNQZmF6cUUzSGN0VWJ5d0FoWm9NWnJQTDN4TU55RVlIMVE2SWFxTG0zYWk0TGl4RUhzZUZjbXIwd3FBQThNU01DeC1sRlNQQmczUHZxSWEweg?oc=5",
+      "published_at": "Sat, 19 Dec 2026 17:16:21 GMT",
+      "excerpt": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes The Standard (HK)",
+      "feed": "https://news.google.com/rss/search?q=%22Jensen+Huang%22+%28Megaspeed+OR+investigation+OR+board+OR+reinstatement%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "discovery_only": true,
+      "source_kind": "discovery_only",
+      "response_sha256": "f0805394ae64ef90d6e9423837bec1b195e04ed0527424ae14a0b54d73a48388",
+      "required_review": [
+        "打开原始文件或原报道",
+        "逐条对应陈述与证据",
+        "判定等级与限定",
+        "同步摘要、关系及时间线"
+      ]
+    },
+    "status": "needs_human_review",
+    "id": "47a6f147186d2ce252c8d9dc179c03b5b4e36cfa53e87d256e9c4f22679299c7",
+    "discovered_at": "2026-12-25T05:52:48.132640+00:00"
   }
 ]

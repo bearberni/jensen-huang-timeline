@@ -4,7 +4,7 @@
     "metric_hold": 392,
     "primary_review": 15,
     "known_link": 6,
-    "discovery_only": 231,
+    "discovery_only": 236,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6567,6 +6567,56 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZQSWxFWE9qSXBsUldNSnVSMm9ieXdPQjh4MzZpeUZqWmVzbGIxX0hQanBSOTdYaWdqR3RhekhQaC1qbFRfOFRyS0p1Q25LVjRzWnBaVjVuZ25mTm9ZcnlVYnhNczFvM3FUY3l4cklnMGphR0s1SFA5THVsVVFvYzJfZVNTVUdlMkhxbWxZVVZXRE53b2Z1YkwwTUViNnVmNTQ4dy1lQkRKSUVi?oc=5",
       "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again - AppleInsider",
+      "editorial_approval": false
+    },
+    {
+      "index": 657,
+      "id": "5b8d250ff1ef5a2fac5ccf34a6060bb174ede6855168faba8c81347bca5d8d4d",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5",
+      "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
+      "editorial_approval": false
+    },
+    {
+      "index": 658,
+      "id": "20828faf5543ba008bb1ce2fa462a4c49d52e737eb07a27fc4fd014793bf682e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHFhUTJ2WmZNV0NCbHRSMU1uUzk3Q3R2YkxHRi1Ta0prQW1Nd293eTd3Mk1ibU0wazBoZ2I4aFFTVHVhYjVUaVpaNEdMVFk5d2VIOUVhRXJOYmR2ZEEyZDFla1FaMjhlUjhhSkczd25QS01CanRlZFdfUW1TNVRPdVF2ZXdMRWxMLUE2YzdlQjNpM3ZTX0ZvVGx3MjdIMUVYOV9jcm5kVWpPSVJ2c1ZMdE13TXFBQTgyT19CcjZMVXY3cVFoY2dRZE5vaGszNjlSODMwMNIB1AFBVV95cUxPSFhpcG03a19tTUlFQ2RIMzFFWjQwbW9TZS1SNDUxUkM5ZFZHeHV0ejNoVWtlVklKbDVlQVh1T1h4eElELVl2d1FfVXNQdnpJTklfa3NsbTM3cGdRQkczWm96Tk8zNjJseGJKRXR3OFdaUWszUWF0TDEza0pBSjhYSFFQTE53czJ5dUdKMC1PTldQdFRIU1BMbDVRLWFaYWNqNUQ4NU8zTnRzWEoyd25fRFUydGZpelNlM0tSVzNGN2c4TUwzaVl1MHYta05DdmczVzlxbA?oc=5",
+      "title": "Singapore files charges against Megaspeed, darkening firm’s cloud of controversy - South China Morning Post",
+      "editorial_approval": false
+    },
+    {
+      "index": 659,
+      "id": "2214d3449eaa8c1ab4b1322f30f5c0e6e61daf5c53759836ad973484a540c782",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
+      "title": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation - Law Commentary",
+      "editorial_approval": false
+    },
+    {
+      "index": 660,
+      "id": "f3d0705fbd4bd6ec1bdb444ccca38e1ee9342547d7836b286693e824bc4fec5e",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeHRmZWRXU0ZoM3c4b3JlNEhGdWJhLXc1NGJvelg3N3FVY2tiQ28zT1ptOGpkekIwY2l0MW9mMVd4aE5xZ0s5V1hCY19zYXhmMnZjQ191amgtNl9SQUZrRzM1RGZPZHpoWjdQOF82NDBCRDlHa3M5bExoNWtqa2JBVUhxR2FYQU1MRG95NExWVFN1NFNYNV8ycUhfODdEV2t1Yjc5MHV1RlBQaFJLeDFGY3l4M2RhSnFsaGhJcUhzYk5jU0RMYmhaRUdIYjBkdVNLUmlmRHRkRHQ2a2J5M3JTTVNBdlIyVHlXeFk3a1pEV3N6b2s4NEtWTUxXOXVxUmNo0gGGAkFVX3lxTE92b1U4Tzd5cG5jMTNQa01tZXdyYnEyMHdsWXdmQjNmTWtkdGY0Z2RHbm95NDZuNHJGbUdPWXJ3RFVyQ29nNTZWeW44TkdtS0ZwVVdKcV9hRVhqQXNUYlJjdEo5OENscmwtODYxSFNQUWhDcDhZQmxTNHpKTEIzRV9abE1pSUlVWlNDNV9lWW1ZTzlFZGxKTnpHeGxjaVl4THVwTHQ1dmx0S0liREdsQWRDazc5OV82TEtJcU9Xc1RmUlVhV1piRWFjbWIxUEJyQ0I2REpkRHlGWmE3TjZKbHVSV1ltamZJUEhfejBhbm1PNk8wVi1pUkpTLWttck1GdDd0NzRCQmc?oc=5",
+      "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress - Livemint",
+      "editorial_approval": false
+    },
+    {
+      "index": 661,
+      "id": "47a6f147186d2ce252c8d9dc179c03b5b4e36cfa53e87d256e9c4f22679299c7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0pyTV9pTF9Hdk9vWG5sSlowLVVOM1BKNEk1bW1xYTBDQU5RTmVOdEVfSFFQdk5NWHBlLThESXpZcmFJMXg3WnZqTXFUT1Y3eVh3VmJLWUIyVFNGSW14MjBkZWl1RUFtNEFKakxqaW1lVG4tSHZ0bDNQZmF6cUUzSGN0VWJ5d0FoWm9NWnJQTDN4TU55RVlIMVE2SWFxTG0zYWk0TGl4RUhzZUZjbXIwd3FBQThNU01DeC1sRlNQQmczUHZxSWEweg?oc=5",
+      "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes - The Standard (HK)",
       "editorial_approval": false
     }
   ]
