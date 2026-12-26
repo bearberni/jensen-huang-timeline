@@ -4,7 +4,7 @@
     "metric_hold": 392,
     "primary_review": 15,
     "known_link": 6,
-    "discovery_only": 236,
+    "discovery_only": 244,
     "changed_review": 8,
     "source_review": 4
   },
@@ -6617,6 +6617,86 @@
       "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0pyTV9pTF9Hdk9vWG5sSlowLVVOM1BKNEk1bW1xYTBDQU5RTmVOdEVfSFFQdk5NWHBlLThESXpZcmFJMXg3WnZqTXFUT1Y3eVh3VmJLWUIyVFNGSW14MjBkZWl1RUFtNEFKakxqaW1lVG4tSHZ0bDNQZmF6cUUzSGN0VWJ5d0FoWm9NWnJQTDN4TU55RVlIMVE2SWFxTG0zYWk0TGl4RUhzZUZjbXIwd3FBQThNU01DeC1sRlNQQmczUHZxSWEweg?oc=5",
       "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes - The Standard (HK)",
+      "editorial_approval": false
+    },
+    {
+      "index": 662,
+      "id": "8090de5b23a581879be584631f6c4da276ab3cd551b5501e0cf1509e56d656d7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWVmamVmRVFqOWRXbFdrbjVlSm02OUhzbzlud19VTmE0VXFDLTh5TzZYMzBWYm11Tk5rUVpyQjVGNXNFeENnQ203N3hHWnVWbkFTUjdmTHVTTXQ3ek91R200S19VczBJeTM5Y1BfV2kzT2w1SFF1c2ZSdWk5NVhfRGI0WGZ5SDE3YjJQYkF3cmVPcUE?oc=5",
+      "title": "Megaspeed criminal charges Singapore: what to know about the Nvidia chip smuggling case - Israel Hayom",
+      "editorial_approval": false
+    },
+    {
+      "index": 663,
+      "id": "b39736bc50e2c1c88fe83c0ff30b35cb8530bcd2c0a975787fb76ee11be8d57b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXRENjVvenY0VFBSODJsTUlZR3FPNUJHaUlMZ3RIdUZxOVhrWkZGQkw2NGFVOWJXX0tzRzYzOUhWMjJvVDdKZzdFcHI5bFk3RllsX3N6OGFvOG1kc2EzU2lWZmhMRnB3NkNIbWJXX24wMHU5NUlka0hpN3pFY1FIM1I1TVhnQzRWMkhyZnF6UVU3OEExWUxIdVFTREpzbHZ0N0paMjB3NHFaRmZWRGIydWtMenQ4RUVWNm1GQ0lHa3BWQVNOMHZvejBmR0s0Y2JOSXc3cHFDa2NJR2dOdjhkX3NLSG92YW1RdGc?oc=5",
+      "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - The Motley Fool",
+      "editorial_approval": false
+    },
+    {
+      "index": 664,
+      "id": "c6401f0b457983abbdf7385db23a260d63920fae3ba38d6d97aebc78c49d627b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC",
+      "editorial_approval": false
+    },
+    {
+      "index": 665,
+      "id": "b2be6ad6b3ba75f28ee88c873b592314c08d90c5cb3463f7f111bdb4a02c7db8",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUhDVExJY3JLNWdFMGdCN1JTYVRsdnJFcDZWWVNvNzhPcXFLalYzRXlla1kwNF9KMEI3d2pJSTFvSVVSWUZJdXgwUkczelQ4WU9YUEZpa3JlbGxQUnB5bWhZajRVQXVFUW1qVVJBeXV3R084dml2V1ZwTGx6V2t6c2ZJRm4zelhyMmxzV01CVmwyNTMwRHV2TFpkX0Zib01zZU5mZ3RMVWU?oc=5",
+      "title": "Singapore to Bring Criminal Charges in Megaspeed Probe - Bloomberg.com",
+      "editorial_approval": false
+    },
+    {
+      "index": 666,
+      "id": "e6abf52c09db81182f5d4cd8aaaab4901db0af45940b65215eee4b6855eb738b",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUhnV1M3QXkxbi1CVTI2RFVRVFlzWVk4MG4taktWZlJyWS1TdkF4Nm5mRXN3OEdmUTFIVHFlXy14WkN1akZfTjJ2ck80aTdYbUtvc3g3UXY0ZTNoWlBhYVpaQkVYa1pwVWNYVG43cUt2Y2hCLWRzRFBJbFFfNEZNRTBvUDk?oc=5",
+      "title": "Nvidia Board Discloses to Senator It Consulted Trump’s National Security Officials Over Jensen Huang’s Return: Report - Benzinga",
+      "editorial_approval": false
+    },
+    {
+      "index": 667,
+      "id": "17ccbe7b1a43cdaa06ecc606935e26b86ba8f56c340e68f6d245da78b7ed31db",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblpiSmY1Z05ZZ21mMFF3WEY3clQtbjNEUlB2OWd3cG95Z09nMC1ud0hEQmN2azdZOG45dEVCYzNEZlRDTkx0QkJqUnlvOVg4ZHg5ekVpMUZCdnQtaDFST3NmV3NzbENvbEFGOXFlSmFpV29nVEw1M091UjFYZE50R2RSaWg0Z1RyVEZ6TnctelVIckJFZ3lDaEZlNzJjekhHMExB?oc=5",
+      "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Yahoo Finance",
+      "editorial_approval": false
+    },
+    {
+      "index": 668,
+      "id": "bba3cd6fb4326f36c9c6acab90f1e80530434b07b30e3f32968e3556d8490c88",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5",
+      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore - WSJ",
+      "editorial_approval": false
+    },
+    {
+      "index": 669,
+      "id": "dbb8c05dd006e311464fcb62bec15aa97db74a04c0c0fdfa0134aa33c6b4b8d7",
+      "decision": "discovery_only",
+      "rule": "SOURCE003",
+      "action": "搜索/RSS 中转不是正式证据；找到原文后再核对新增陈述。",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdmMwX1ZJOThMN1BsLWtkUmltd1N6X250eUNuRXlPVTRKNml5QU92b0pUclhhN0sza0JTREJmN25aMV9DSGJXSVEtd1BDSXpzWjNRenlfVVl2eGFkaHZhSDhtRTVTUlpJYkpJR2gweWRxT3BELTRHR19pSjN5X2RhRjRCODBzZG1LLU84UzN3TmtXMktGOTh1S2JQc1lHV2N3U3JxOUU2dTZrNVVpLUVRRThIUWdwRVcxX2VCeVZyR1RFeFVrUUNqOUdMSW42RFhjbG1zOXNOa0xJd9IB3wFBVV95cUxNci1QVlBfNmJyTDZlS3ZEd1loeVhoc3V1TC1sY0E5SmRBOGlMdU1fdUZzbTY5bmlVYWp5MS10dzJxMFFtWVo5X3lsbWJVUHNkd1ZDRVFQdnExaUJSY2cyc3I0R2RrQ3gwNGZxWjBWYkkwLURYaXF4T1BTbGlRODl6eTN2WUt5eGJQbGxTdk9jV2w0U09FZGFXbFZJY2NLOUpKaXlhUEZIODkwd3dhWWtURlB6YjZQX09ORV9CTk5WSng5TFl6c2Y3SERxZm5hQ3pOaGJaOWJjMGhLYmpDOHAw?oc=5",
+      "title": "Jensen Huang outlines Nvidia's compliance overhaul to tighten AI chip tracking and export controls - Firstpost",
       "editorial_approval": false
     }
   ]
